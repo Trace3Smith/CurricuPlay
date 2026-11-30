@@ -15898,633 +15898,6 @@
     "complexity": "foundation"
   },
   {
-    "id": "pacing-1-mask",
-    "grade": "1",
-    "word": "mask",
-    "clue": "You wear this over your face to look like someone else.",
-    "skill": "Ending blend -sk",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -sk",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Monday 7; Phonics row",
-      "unit": "Dec 7–11; Monday 7; Phonics row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-9. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-9",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-nest",
-    "grade": "1",
-    "word": "nest",
-    "clue": "A bird builds this to keep its eggs safe.",
-    "skill": "Ending blend -st",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -st",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Monday 7; Phonics row",
-      "unit": "Dec 7–11; Monday 7; Phonics row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-10. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-10",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-desk",
-    "grade": "1",
-    "word": "desk",
-    "clue": "A table at school where you sit and work.",
-    "skill": "Ending blend -sk",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -sk",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Tuesday 8; Phonics row",
-      "unit": "Dec 7–11; Tuesday 8; Phonics row",
-      "earliestEligible": "2026-12-08",
-      "periods": [
-        {
-          "start": "2026-12-08",
-          "end": "2026-12-08"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-11. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-11",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-jump",
-    "grade": "1",
-    "word": "jump",
-    "clue": "To push off the ground with both feet and go up.",
-    "skill": "Ending blend -mp",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -mp",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Wednesday 9; Phonics row",
-      "unit": "Dec 7–11; Wednesday 9; Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-12. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-12",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-pond",
-    "grade": "1",
-    "word": "pond",
-    "clue": "A small, calm body of water where frogs and ducks live.",
-    "skill": "Ending blend -nd",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -nd",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Wednesday 9; Phonics row",
-      "unit": "Dec 7–11; Wednesday 9; Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-13. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-13",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-tent",
-    "grade": "1",
-    "word": "tent",
-    "clue": "A cloth shelter you sleep in when you go camping.",
-    "skill": "Ending blend -nt",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Ending blend -nt",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Wednesday 9; Phonics row",
-      "unit": "Dec 7–11; Wednesday 9; Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-14. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-14",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-want",
-    "grade": "1",
-    "word": "want",
-    "clue": "I ___ a glass of water because I am thirsty.",
-    "skill": "Super Words: any, many, most, want",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Super Words: any, many, most, want",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-15. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-15",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-many",
-    "grade": "1",
-    "word": "many",
-    "clue": "How ___ fish are in the tank? Let's count them.",
-    "skill": "Super Words: any, many, most, want",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Super Words: any, many, most, want",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-16. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-16",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-1-most",
-    "grade": "1",
-    "word": "most",
-    "clue": "Of all the kids in class, who has the ___ stickers?",
-    "skill": "Super Words: any, many, most, want",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "1",
-      "subject": "Literacy",
-      "target": "Super Words: any, many, most, want",
-      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-      "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 1-sb-17. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-1-sb-17",
-    "complexity": "foundation"
-  },
-  {
-    "id": "pacing-2-knee",
-    "grade": "2",
-    "word": "knee",
-    "clue": "The joint in the middle of your leg that lets it bend. (Silent k.)",
-    "skill": "Silent letters kn",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters kn",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "unit": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-10. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-10",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-knife",
-    "grade": "2",
-    "word": "knife",
-    "clue": "A tool with a sharp edge for cutting food. (Silent k.)",
-    "skill": "Silent letters kn",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters kn",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "unit": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-11. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-11",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-wrap",
-    "grade": "2",
-    "word": "wrap",
-    "clue": "To cover a present with paper. (Silent w.)",
-    "skill": "Silent letters wr",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters wr",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "unit": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-12. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-12",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-lamb",
-    "grade": "2",
-    "word": "lamb",
-    "clue": "A baby sheep. (Silent b.)",
-    "skill": "Silent letters mb",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters mb",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-13. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-13",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-thumb",
-    "grade": "2",
-    "word": "thumb",
-    "clue": "The short, thick finger on the side of your hand. (Silent b.)",
-    "skill": "Silent letters mb",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters mb",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-14. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-14",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-sign",
-    "grade": "2",
-    "word": "sign",
-    "clue": "A board with words on it, like a stop ___. (Silent g.)",
-    "skill": "Silent letters gn",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Silent letters gn",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-15. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-15",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-warm",
-    "grade": "2",
-    "word": "warm",
-    "clue": "Not hot and not cold. Put on a coat to stay ___.",
-    "skill": "High-frequency words: after, one, warm, your",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "High-frequency words: after, one, warm, your",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Monday 7 (Session 16), High-Frequency Words row",
-      "unit": "Dec 7–11, Monday 7 (Session 16), High-Frequency Words row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-16. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-16",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-after",
-    "grade": "2",
-    "word": "after",
-    "clue": "We go home ___ school ends.",
-    "skill": "High-frequency words: after, one, warm, your",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "High-frequency words: after, one, warm, your",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Monday 7 (Session 16), High-Frequency Words row",
-      "unit": "Dec 7–11, Monday 7 (Session 16), High-Frequency Words row",
-      "earliestEligible": "2026-12-07",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-07"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-17. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-17",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-horizon",
-    "grade": "2",
-    "word": "horizon",
-    "clue": "The line far away where the land and the sky seem to meet.",
-    "skill": "Unit vocabulary: den, store, horizon",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Unit vocabulary: den, store, horizon",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-      "unit": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-      "earliestEligible": "2026-12-09",
-      "periods": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-09"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-18. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-18",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-unlock",
-    "grade": "2",
-    "word": "unlock",
-    "clue": "To open something with a key. (Prefix un-.)",
-    "skill": "Prefix un- (opposite of)",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Prefix un- (opposite of)",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 7–11, I Can",
-      "unit": "Dec 7–11, I Can",
-      "earliestEligible": "2026-12-11",
-      "periods": [
-        {
-          "start": "2026-12-07",
-          "end": "2026-12-11"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-19. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-19",
-    "complexity": "academic"
-  },
-  {
     "id": "pacing-3-adaptation",
     "grade": "3",
     "word": "adaptation",
@@ -18373,336 +17746,6 @@
     "complexity": "foundation"
   },
   {
-    "id": "pacing-2-farm",
-    "grade": "2",
-    "word": "farm",
-    "clue": "Cows, pigs, and hens live on a ___.",
-    "skill": "r-controlled vowel ar",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "r-controlled vowel ar",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-20. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-20",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-star",
-    "grade": "2",
-    "word": "star",
-    "clue": "At night I saw a bright ___ twinkle in the sky.",
-    "skill": "r-controlled vowel ar",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "r-controlled vowel ar",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-21. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-21",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-shark",
-    "grade": "2",
-    "word": "shark",
-    "clue": "A ___ is a big fish with sharp teeth.",
-    "skill": "r-controlled vowel ar",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "r-controlled vowel ar",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-22. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-22",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-garden",
-    "grade": "2",
-    "word": "garden",
-    "clue": "We planted carrots and beans in our ___.",
-    "skill": "Multisyllabic words with r-controlled vowels",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Multisyllabic words with r-controlled vowels",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, I Can",
-      "unit": "Dec 14–18, I Can",
-      "earliestEligible": "2026-12-18",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-18"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-23. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-23",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-more",
-    "grade": "2",
-    "word": "more",
-    "clue": "May I please have ___ milk?",
-    "skill": "High-frequency words: more, now, only, our",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "High-frequency words: more, now, only, our",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-24. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-24",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-now",
-    "grade": "2",
-    "word": "now",
-    "clue": "It is time to go home right ___.",
-    "skill": "High-frequency words: more, now, only, our",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "High-frequency words: more, now, only, our",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-25. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-25",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-only",
-    "grade": "2",
-    "word": "only",
-    "clue": "I have ___ one sister and no brothers.",
-    "skill": "High-frequency words: more, now, only, our",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "High-frequency words: more, now, only, our",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
-      "earliestEligible": "2026-12-14",
-      "periods": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "category": "source-listed",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-26. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-26",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-seedling",
-    "grade": "2",
-    "word": "seedling",
-    "clue": "A tiny new plant that just grew from a seed is a ___.",
-    "skill": "Unit 3 vocabulary: seedling, nearby, signal",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Unit 3 vocabulary: seedling, nearby, signal",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "earliestEligible": "2026-12-15",
-      "periods": [
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-15"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-27. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-27",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-nearby",
-    "grade": "2",
-    "word": "nearby",
-    "clue": "The park is ___, so we can walk there.",
-    "skill": "Unit 3 vocabulary: seedling, nearby, signal",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Unit 3 vocabulary: seedling, nearby, signal",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "earliestEligible": "2026-12-15",
-      "periods": [
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-15"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-28. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-28",
-    "complexity": "academic"
-  },
-  {
-    "id": "pacing-2-signal",
-    "grade": "2",
-    "word": "signal",
-    "clue": "The coach blew a whistle as a ___ to start the race.",
-    "skill": "Unit 3 vocabulary: seedling, nearby, signal",
-    "picture": null,
-    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
-    "kind": "curriculum",
-    "reviewStatus": "approved",
-    "curriculum": {
-      "grade": "2",
-      "subject": "Literacy",
-      "target": "Unit 3 vocabulary: seedling, nearby, signal",
-      "source": "DCSS 2nd Grade ELA Pacing Calendar",
-      "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-      "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-      "earliestEligible": "2026-12-15",
-      "periods": [
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-15"
-        }
-      ],
-      "category": "skill-practice",
-      "timing": "documented",
-      "review": "approved",
-      "note": "Teacher-approved 2026-12 batch item 2-sb-29. Original ClassThread clue."
-    },
-    "evidenceId": "paced-2026-12-2-sb-29",
-    "complexity": "academic"
-  },
-  {
     "id": "pacing-3-revise",
     "grade": "3",
     "word": "revise",
@@ -19987,6 +19030,204 @@
       "note": "Teacher-approved 2026-12 batch item 3-sb-w2. Original ClassThread clue."
     },
     "evidenceId": "paced-2026-12-3-sb-w2",
+    "complexity": "academic"
+  },
+  {
+    "id": "pacing-1-could",
+    "grade": "1",
+    "word": "could",
+    "clue": "I wish I ___ fly like a bird.",
+    "skill": "Super Words: could, great, said, would",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "1",
+      "subject": "Literacy",
+      "target": "Super Words: could, great, said, would",
+      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+      "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "unit": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "earliestEligible": "2026-12-04",
+      "periods": [
+        {
+          "start": "2026-11-30",
+          "end": "2026-12-04"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 1-sb-w7. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-1-sb-w7",
+    "complexity": "foundation"
+  },
+  {
+    "id": "pacing-1-great",
+    "grade": "1",
+    "word": "great",
+    "clue": "Wow, you did a ___ job!",
+    "skill": "Super Words: could, great, said, would",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "1",
+      "subject": "Literacy",
+      "target": "Super Words: could, great, said, would",
+      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+      "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "unit": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "earliestEligible": "2026-12-04",
+      "periods": [
+        {
+          "start": "2026-11-30",
+          "end": "2026-12-04"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 1-sb-w8. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-1-sb-w8",
+    "complexity": "foundation"
+  },
+  {
+    "id": "pacing-1-said",
+    "grade": "1",
+    "word": "said",
+    "clue": "“Hello!” Mom ___ when I came home.",
+    "skill": "Super Words: could, great, said, would",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "1",
+      "subject": "Literacy",
+      "target": "Super Words: could, great, said, would",
+      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+      "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "unit": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "earliestEligible": "2026-12-04",
+      "periods": [
+        {
+          "start": "2026-11-30",
+          "end": "2026-12-04"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 1-sb-w9. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-1-sb-w9",
+    "complexity": "foundation"
+  },
+  {
+    "id": "pacing-1-would",
+    "grade": "1",
+    "word": "would",
+    "clue": "___ you like some juice?",
+    "skill": "Super Words: could, great, said, would",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "1",
+      "subject": "Literacy",
+      "target": "Super Words: could, great, said, would",
+      "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+      "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+      "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "unit": "Nov 16–20; Monday 16; High-Frequency Words row",
+      "earliestEligible": "2026-12-04",
+      "periods": [
+        {
+          "start": "2026-11-30",
+          "end": "2026-12-04"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 1-sb-w10. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-1-sb-w10",
+    "complexity": "foundation"
+  },
+  {
+    "id": "pacing-1-kicked",
+    "grade": "1",
+    "word": "kicked",
+    "clue": "Yesterday I ___ the ball across the field.",
+    "skill": "Ending -ed (action already happened)",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "1",
+      "subject": "Literacy",
+      "target": "Ending -ed (action already happened)",
+      "source": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+      "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+      "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+      "unit": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+      "earliestEligible": "2026-12-03",
+      "periods": [
+        {
+          "start": "2026-12-03",
+          "end": "2026-12-03"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 1-sb-w11. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-1-sb-w11",
+    "complexity": "foundation"
+  },
+  {
+    "id": "pacing-5-flashback",
+    "grade": "5",
+    "word": "flashback",
+    "clue": "A part of a story that jumps back in time to show something that happened earlier.",
+    "skill": "Reading: Unit 3 vocabulary (story structure)",
+    "picture": null,
+    "source": "DCSS FY27 Literacy: teacher-approved paced batch 2026-12",
+    "kind": "curriculum",
+    "reviewStatus": "approved",
+    "curriculum": {
+      "grade": "5",
+      "subject": "Literacy",
+      "target": "Reading: Unit 3 vocabulary (story structure)",
+      "source": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+      "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+      "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+      "unit": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+      "earliestEligible": "2026-12-11",
+      "periods": [
+        {
+          "start": "2026-12-07",
+          "end": "2026-12-11"
+        }
+      ],
+      "category": "skill-practice",
+      "timing": "documented",
+      "review": "approved",
+      "note": "Teacher-approved 2026-12 batch item 5-sb-w1. Original ClassThread clue."
+    },
+    "evidenceId": "paced-2026-12-5-sb-w1",
     "complexity": "academic"
   },
   {

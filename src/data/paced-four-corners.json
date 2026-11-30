@@ -14717,7 +14717,12 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "K-fc-3",
-  "taughtOn": "2026-12-03"
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 12",
+   "quote": "Day 12 ( Life Cycle Read 1): Model noticing how sequence words move the story of a tree's life forward."
+  }
  },
  {
   "id": "fc-paced-2026-12-K-which-animal-has-feathers",
@@ -14804,92 +14809,6 @@
   "reviewQuestion": false,
   "batchItemId": "K-fc-5",
   "taughtOn": "2026-12-07"
- },
- {
-  "id": "fc-paced-2026-12-K-which-one-is-made-from-a-tree",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which one is made from a tree?",
-  "answer": "A paper bag",
-  "choices": [
-   "A glass cup",
-   "A metal spoon",
-   "A paper bag",
-   "A plastic bottle"
-  ],
-  "correctIndex": 2,
-  "explanation": "Paper is made from wood, which comes from trees.",
-  "standard": null,
-  "session": "Week of Dec 7–11; Thursday 10",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Week of Dec 7–11; Thursday 10",
-   "quote": "Reading: Things from Trees (Visual Text)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-6).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-fc-6",
-  "taughtOn": "2026-12-10"
- },
- {
-  "id": "fc-paced-2026-12-K-which-one-does-not-come-from-a-tree",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "Which one does NOT come from a tree?",
-  "answer": "A rock",
-  "choices": [
-   "An apple",
-   "A rock",
-   "Paper",
-   "A pinecone"
-  ],
-  "correctIndex": 1,
-  "explanation": "A rock is an Earth material; apples, paper, and pinecones all come from trees.",
-  "standard": null,
-  "session": "Week of Dec 7–11; Thursday 10",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Week of Dec 7–11; Thursday 10",
-   "quote": "Reading: Things from Trees (Visual Text)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-7).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-fc-7",
-  "taughtOn": "2026-12-10"
  },
  {
   "id": "fc-paced-2026-12-1-which-sentence-uses-is-or-are-the-right-",
@@ -15028,92 +14947,6 @@
    "section": "11/30 | Science, Learning Target",
    "quote": "Identify the seasons.(Wed-Thurs)"
   }
- },
- {
-  "id": "fc-paced-2026-12-1-which-word-ends-with-the-st-blend",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word ends with the st blend?",
-  "answer": "Nest",
-  "choices": [
-   "Desk",
-   "Nest",
-   "Tent",
-   "Hand"
-  ],
-  "correctIndex": 1,
-  "explanation": "Nest ends with s and t blended together: /st/.",
-  "standard": "1.F.P.1-3",
-  "session": null,
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "1",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-  "evidence": {
-   "document": "linked-1-literacy-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-   "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-   "section": "Dec 7–11; Monday 7; Phonics row",
-   "quote": "Ending Blends -sk, -st"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-fc-5).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "1-fc-5",
-  "taughtOn": "2026-12-07"
- },
- {
-  "id": "fc-paced-2026-12-1-which-word-ends-with-the-mp-blend",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word ends with the mp blend?",
-  "answer": "Lamp",
-  "choices": [
-   "Pond",
-   "Mask",
-   "Lamp",
-   "Tent"
-  ],
-  "correctIndex": 2,
-  "explanation": "Lamp ends with m and p blended together: /mp/.",
-  "standard": "1.F.P.1-3",
-  "session": null,
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "1",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-  "evidence": {
-   "document": "linked-1-literacy-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-   "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-   "section": "Dec 7–11; Wednesday 9; Phonics row",
-   "quote": "Ending Blends -mp, -nd, -nt"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-fc-6).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "1-fc-6",
-  "taughtOn": "2026-12-09"
  },
  {
   "id": "fc-paced-2026-12-1-which-word-is-the-contraction-for-do-not",
@@ -15336,177 +15169,6 @@
    "section": "Reading 11/30 - 12/4, Vocabulary & Strategy",
    "quote": "Unit Words - shelter, shady, valley, burrowing, nonliving, nectar, protect"
   }
- },
- {
-  "id": "fc-paced-2026-12-2-which-word-has-a-silent-w",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word has a silent w?",
-  "answer": "wrist",
-  "choices": [
-   "wind",
-   "wrist",
-   "wet",
-   "swim"
-  ],
-  "correctIndex": 1,
-  "explanation": "In wrist, you do not hear the w; the wr makes the r sound.",
-  "standard": null,
-  "session": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-   "quote": "Introduce Silent Letters (wr, kn)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-5).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-5",
-  "taughtOn": "2026-12-07"
- },
- {
-  "id": "fc-paced-2026-12-2-which-word-has-a-silent-g",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "Which word has a silent g?",
-  "answer": "gnat",
-  "choices": [
-   "gate",
-   "goat",
-   "gnat",
-   "grin"
-  ],
-  "correctIndex": 2,
-  "explanation": "In gnat, the g is silent; you only hear the n sound.",
-  "standard": null,
-  "session": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-   "quote": "Introduce Silent Letters (gn, mb, sc)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-6).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-6",
-  "taughtOn": "2026-12-09"
- },
- {
-  "id": "fc-paced-2026-12-2-what-does-the-prefix-un-mean-in-the-word",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "What does the prefix un- mean in the word \"unhappy\"?",
-  "answer": "Not",
-  "choices": [
-   "Not",
-   "Again",
-   "Before",
-   "Very"
-  ],
-  "correctIndex": 0,
-  "explanation": "Un- means not, so unhappy means not happy.",
-  "standard": null,
-  "session": "Dec 7–11, I Can",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, I Can",
-   "quote": "I can decode words with the prefixes un- and dis-."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-7).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-7"
- },
- {
-  "id": "fc-paced-2026-12-2-where-is-the-horizon",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Where is the horizon?",
-  "answer": "Far away, where the land and sky seem to meet",
-  "choices": [
-   "Under the ground",
-   "Far away, where the land and sky seem to meet",
-   "At the bottom of a river",
-   "Inside a cactus"
-  ],
-  "correctIndex": 1,
-  "explanation": "The horizon is the faraway line where the land and sky seem to touch.",
-  "standard": null,
-  "session": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-   "quote": "den, store, horizon"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-8).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-8",
-  "taughtOn": "2026-12-09"
  },
  {
   "id": "fc-paced-2026-12-3-it-rains-on-saturday-one-kid-is-sad-beca",
@@ -16650,135 +16312,6 @@
   "batchItemId": "5-fc-8"
  },
  {
-  "id": "fc-paced-2026-12-K-which-word-starts-with-the-v-sound",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word starts with the /v/ sound?",
-  "answer": "Van",
-  "choices": [
-   "Mop",
-   "Sun",
-   "Van",
-   "Bat"
-  ],
-  "correctIndex": 2,
-  "explanation": "Van starts with /v/, like violin.",
-  "standard": null,
-  "session": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-   "quote": "Introduce Letter Vv / Xx"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-8).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-fc-8",
-  "taughtOn": "2026-12-14"
- },
- {
-  "id": "fc-paced-2026-12-K-which-word-starts-with-the-y-sound",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word starts with the /y/ sound?",
-  "answer": "Yarn",
-  "choices": [
-   "Hat",
-   "Yarn",
-   "Dog",
-   "Pen"
-  ],
-  "correctIndex": 1,
-  "explanation": "Yarn starts with /y/, like yo-yo.",
-  "standard": null,
-  "session": "Dec 14–18; Wednesday 16; ML Unit 3 Session 23",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Dec 14–18; Wednesday 16; ML Unit 3 Session 23",
-   "quote": "Introduce Letter Yy"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-9).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-fc-9",
-  "taughtOn": "2026-12-16"
- },
- {
-  "id": "fc-paced-2026-12-K-why-are-we-thankful-for-trees",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Why are we thankful for trees?",
-  "answer": "They give us shade and fruit",
-  "choices": [
-   "They give us shade and fruit",
-   "They can talk to us",
-   "They drive cars",
-   "They make it rain candy"
-  ],
-  "correctIndex": 0,
-  "explanation": "Trees help us in many ways, like giving shade and fruit.",
-  "standard": null,
-  "session": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-   "quote": "Reading: Be Thankful for Trees (Anchor Text, read 1 of 4)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-10).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-fc-10",
-  "taughtOn": "2026-12-14"
- },
- {
   "id": "fc-paced-2026-12-K-which-one-needs-food-and-water-to-live",
   "subject": "Science",
   "difficulty": 1,
@@ -17073,219 +16606,6 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "1-fc-14"
- },
- {
-  "id": "fc-paced-2026-12-2-which-word-has-the-r-controlled-vowel-ar",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Which word has the r-controlled vowel ar?",
-  "answer": "barn",
-  "choices": [
-   "bran",
-   "barn",
-   "ban",
-   "bean"
-  ],
-  "correctIndex": 1,
-  "explanation": "In \"barn,\" the letters a and r work together to make the /ar/ sound, like in \"car.\"",
-  "standard": null,
-  "session": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 14–18, Monday 14 (Session 21), Phonics row",
-   "quote": "Introduce r-Controlled Vowel: ar"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-10).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-10",
-  "taughtOn": "2026-12-14"
- },
- {
-  "id": "fc-paced-2026-12-2-if-a-store-is-nearby-where-is-it",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "If a store is nearby, where is it?",
-  "answer": "Close to here",
-  "choices": [
-   "Very far away",
-   "Close to here",
-   "Under the water",
-   "Up in the sky"
-  ],
-  "correctIndex": 1,
-  "explanation": "Nearby means close by, not far away.",
-  "standard": null,
-  "session": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-   "quote": "seedling, nearby, signal"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-11).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-11",
-  "taughtOn": "2026-12-15"
- },
- {
-  "id": "fc-paced-2026-12-2-which-of-these-is-a-signal",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "Which of these is a signal?",
-  "answer": "A traffic light turning red",
-  "choices": [
-   "A traffic light turning red",
-   "A pile of sand",
-   "A sleeping cat",
-   "A glass of water"
-  ],
-  "correctIndex": 0,
-  "explanation": "A signal is a sign, sound, or light that sends a message. A red light tells drivers to stop.",
-  "standard": null,
-  "session": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-   "quote": "seedling, nearby, signal"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-12).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-12",
-  "taughtOn": "2026-12-15"
- },
- {
-  "id": "fc-paced-2026-12-2-which-change-can-be-undone",
-  "subject": "Science",
-  "difficulty": 2,
-  "question": "Which change can be undone?",
-  "answer": "Freezing water into ice",
-  "choices": [
-   "Baking a cake",
-   "Boiling an egg",
-   "Freezing water into ice",
-   "Toasting bread"
-  ],
-  "correctIndex": 2,
-  "explanation": "Ice can melt back into water, so freezing can be undone. A baked cake, a boiled egg, and toast cannot go back to how they were.",
-  "standard": "S2P1.c",
-  "session": null,
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-  "evidence": {
-   "document": "support-6-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-   "sourceTitle": "2nd Science/Social Studies Pacing Support",
-   "section": "Dec 14–18 weekly block, Week Focus",
-   "quote": "Reversible and irreversible changes from heating and cooling: melting ice, freezing water, baking, boiling an egg (S2P1.c)."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-13).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-13"
- },
- {
-  "id": "fc-paced-2026-12-2-when-cookie-dough-is-baked-in-a-hot-oven",
-  "subject": "Science",
-  "difficulty": 2,
-  "question": "When cookie dough is baked in a hot oven, can the cookies be turned back into dough?",
-  "answer": "No, the change cannot be undone",
-  "choices": [
-   "Yes, by cooling them",
-   "Yes, by adding water",
-   "No, the change cannot be undone",
-   "Yes, by freezing them"
-  ],
-  "correctIndex": 2,
-  "explanation": "Heating changed the dough into something new. Baking is a change that cannot be reversed.",
-  "standard": "S2P1.c",
-  "session": null,
-  "questionType": "four-corners",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-  "evidence": {
-   "document": "support-6-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-   "sourceTitle": "2nd Science/Social Studies Pacing Support",
-   "section": "Dec 14–18 weekly block, Week Focus",
-   "quote": "Reversible and irreversible changes from heating and cooling: melting ice, freezing water, baking, boiling an egg (S2P1.c)."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-14).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-fc-14"
  },
  {
   "id": "fc-paced-2026-12-3-max-says-to-his-sister-let-s-sell-lemona",
@@ -18164,6 +17484,388 @@
   }
  },
  {
+  "id": "fc-paced-2026-12-K-which-word-means-more-than-one-leaf",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "Which word means more than one leaf?",
+  "answer": "Leaves",
+  "choices": [
+   "Leaves",
+   "Leaf",
+   "Tree",
+   "Root"
+  ],
+  "correctIndex": 0,
+  "explanation": "Leaves means more than one leaf: one leaf, two leaves.",
+  "standard": null,
+  "session": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "K",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1X7_R3JE9U-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+   "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-fc-w3).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "K-fc-w3",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+   "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-1-the-shell-belongs-to-the-crab-which-word",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "The shell belongs to the crab. Which words show that?",
+  "answer": "the crab's shell",
+  "choices": [
+   "the crabs",
+   "the crab's shell",
+   "the crab and shell",
+   "the shell is big"
+  ],
+  "correctIndex": 1,
+  "explanation": "Adding ’s to crab shows the shell belongs to the crab.",
+  "standard": "1.L.GC.1-2",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "1",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1YcVXbDTUr-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Thursday, Learning Targets",
+   "quote": "Show who something belongs to."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-fc-w2).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "1-fc-w2",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Thursday, Learning Targets",
+   "quote": "Show who something belongs to."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-2-which-word-correctly-finishes-the-senten",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "Which word correctly finishes the sentence: \"I saw ___ owl in the tree.\"",
+  "answer": "an",
+  "choices": [
+   "a",
+   "an",
+   "and",
+   "at"
+  ],
+  "correctIndex": 1,
+  "explanation": "Use \"an\" before a word that starts with a vowel sound, like owl.",
+  "standard": "2.L.GC.1.11",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria",
+   "quote": "identify the articles a, an, and the."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-w3).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-fc-w3",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria",
+   "quote": "recognize which article makes sense in a sentence."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-2-long-ago-which-materials-did-the-muscoge",
+  "subject": "Social Studies",
+  "difficulty": 1,
+  "question": "Long ago, which materials did the Muscogee (Creek) people use to build their homes?",
+  "answer": "Wood, cane, and clay",
+  "choices": [
+   "Wood, cane, and clay",
+   "Bricks and glass",
+   "Steel and concrete",
+   "Plastic and metal"
+  ],
+  "correctIndex": 0,
+  "explanation": "They used natural resources found nearby, like wood, river cane, and clay.",
+  "standard": "SS2H2",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Wednesday, I Do",
+   "quote": "Use historical illustrations to teach how wood, cane, clay, and other materials were used to build homes."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-w4).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-fc-w4",
+  "taughtOn": "2026-12-02",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Wednesday, I Do",
+   "quote": "Use historical illustrations to teach how wood, cane, clay, and other materials were used to build homes."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-2-the-cherokee-homelands-in-northern-georg",
+  "subject": "Social Studies",
+  "difficulty": 1,
+  "question": "The Cherokee homelands in northern Georgia had lots of which natural features?",
+  "answer": "Mountains, forests, and rivers",
+  "choices": [
+   "Mountains, forests, and rivers",
+   "Sandy beaches and ocean waves",
+   "Flat deserts with cactus",
+   "Glaciers and ice"
+  ],
+  "correctIndex": 0,
+  "explanation": "Northern Georgia has mountains, forests, valleys, and rivers.",
+  "standard": "SS2G2.d",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-07",
+  "alignedWeeks": [
+   "2026-12-07"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Tuesday, I Do",
+   "quote": "Teach about the northern regions, including mountains, forests, valleys, and rivers."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-w5).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-fc-w5",
+  "taughtOn": "2026-12-08",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Tuesday, I Do",
+   "quote": "Teach about the northern regions, including mountains, forests, valleys, and rivers."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-2-long-ago-cherokee-people-made-which-of-t",
+  "subject": "Social Studies",
+  "difficulty": 1,
+  "question": "Long ago, Cherokee people made which of these by hand to carry, cook, and store things?",
+  "answer": "Baskets and pottery",
+  "choices": [
+   "Baskets and pottery",
+   "Plastic bags",
+   "Metal cans",
+   "Cardboard boxes"
+  ],
+  "correctIndex": 0,
+  "explanation": "Cherokee people wove baskets and made clay pottery from natural resources.",
+  "standard": "SS2H2",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-07",
+  "alignedWeeks": [
+   "2026-12-07"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Thursday, We Do",
+   "quote": "Examine images of historical Cherokee tools, pottery, and baskets. Predict their purposes."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-w6).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-fc-w6",
+  "taughtOn": "2026-12-10",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Thursday, We Do",
+   "quote": "Examine images of historical Cherokee tools, pottery, and baskets. Predict their purposes."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-2-sequoyah-is-famous-in-georgia-history-fo",
+  "subject": "Social Studies",
+  "difficulty": 2,
+  "question": "Sequoyah is famous in Georgia history for creating what?",
+  "answer": "A way to write the Cherokee language",
+  "choices": [
+   "A way to write the Cherokee language",
+   "The first map of Georgia",
+   "The city of Savannah",
+   "A new kind of corn"
+  ],
+  "correctIndex": 0,
+  "explanation": "Sequoyah created a writing system (syllabary) so Cherokee people could read and write their own language.",
+  "standard": "SS2H1.b",
+  "session": null,
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-14",
+  "alignedWeeks": [
+   "2026-12-14"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, Tuesday, I Do",
+   "quote": "Explain how Sequoyah developed a writing system for the Cherokee language."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-fc-w7).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-fc-w7",
+  "taughtOn": "2026-12-15",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, Tuesday, I Do",
+   "quote": "Explain how Sequoyah developed a writing system for the Cherokee language."
+  }
+ },
+ {
+  "id": "fc-paced-2026-12-5-which-prefix-turns-the-word-legal-into-a",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "Which prefix turns the word \"legal\" into a word that means \"not legal\"?",
+  "answer": "il-",
+  "choices": [
+   "il-",
+   "re-",
+   "pre-",
+   "ir-"
+  ],
+  "correctIndex": 0,
+  "explanation": "Il- means \"not,\" so illegal means not legal. Ir- also means \"not,\" but it goes before words that start with r, like irregular.",
+  "standard": null,
+  "session": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+  "questionType": "four-corners",
+  "teacherRead": true,
+  "grade": "5",
+  "weekIntroduced": "2026-12-07",
+  "alignedWeeks": [
+   "2026-12-07"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-07-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+   "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+   "section": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+   "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 5-fc-w1).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "5-fc-w1",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+   "section": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+   "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+  }
+ },
+ {
   "id": "fc-paced-2027-01-K-which-word-starts-with-the-g-sound",
   "subject": "Literacy",
   "difficulty": 1,
@@ -18802,7 +18504,12 @@
   "requiresExternalClassroomMaterial": false,
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
-  "batchItemId": "2-fc-4"
+  "batchItemId": "2-fc-4",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Jan 4",
+   "section": "SS 1.4-1.8, Monday, I Do",
+   "quote": "Review the locations, homes, tools, food, and accomplishments of both cultures."
+  }
  },
  {
   "id": "fc-paced-2027-01-3-which-animal-is-best-suited-to-live-in-a",

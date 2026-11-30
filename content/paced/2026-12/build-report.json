@@ -1,8 +1,8 @@
 {
  "batch": "2026-12",
- "jeopardy": 109,
- "fourCorners": 84,
- "spellingBeeNew": 125,
+ "jeopardy": 110,
+ "fourCorners": 76,
+ "spellingBeeNew": 102,
  "spellingBeeResolved": [],
  "skipped": [
   {
@@ -27,35 +27,51 @@
   },
   {
    "id": "K-sb-5",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-6",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-7",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-8",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-9",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-10",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-11",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter Q and Z words until the Dec 7 class plan is posted): The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known."
   },
   {
    "id": "K-sb-12",
    "reason": "remove"
+  },
+  {
+   "id": "K-jp-8",
+   "reason": "held: Nov 29 review (Hold 'Things from Trees' items until the Dec 7 class plan is posted): Things from Trees is part of district Session 19. If the class stays about 3 sessions behind, Session 19 would fall on Tue Dec 15, which is in the next week, so a simple date edit would not work."
+  },
+  {
+   "id": "K-jp-9",
+   "reason": "held: Nov 29 review (Hold 'Things from Trees' items until the Dec 7 class plan is posted): Things from Trees is part of district Session 19. If the class stays about 3 sessions behind, Session 19 would fall on Tue Dec 15, which is in the next week, so a simple date edit would not work."
+  },
+  {
+   "id": "K-fc-6",
+   "reason": "held: Nov 29 review (Hold 'Things from Trees' items until the Dec 7 class plan is posted): Things from Trees is part of district Session 19. If the class stays about 3 sessions behind, Session 19 would fall on Tue Dec 15, which is in the next week, so a simple date edit would not work."
+  },
+  {
+   "id": "K-fc-7",
+   "reason": "held: Nov 29 review (Hold 'Things from Trees' items until the Dec 7 class plan is posted): Things from Trees is part of district Session 19. If the class stays about 3 sessions behind, Session 19 would fall on Tue Dec 15, which is in the next week, so a simple date edit would not work."
   },
   {
    "id": "1-sb-0",
@@ -96,6 +112,50 @@
   {
    "id": "1-fc-1",
    "reason": "held: Nov 22 review (Hold scr/spl/spr/str items: the class has not reached them): The class plan for the week of Nov 30 teaches Unit 3 sessions 6–10 (br, gr, -ed/-ing, sn, sw). That is the district's Nov 16 content, so the class is about one teaching week behind, and three-letter blends (district sessions 11–15) aren't in the plan yet."
+  },
+  {
+   "id": "1-sb-9",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-10",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-11",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-12",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-13",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-14",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-15",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-16",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-sb-17",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-fc-5",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
+  },
+  {
+   "id": "1-fc-6",
+   "reason": "held: Nov 29 review (Hold Dec 7 ending-blend words and Super Words any/many/most/want): The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan."
   },
   {
    "id": "2-sb-0",
@@ -166,8 +226,84 @@
    "reason": "held: Nov 22 review (Hold the district Nov 30 ELA items (class is one week behind)): The Nov 30 plan teaches Unit 3 Sessions 6-10 (long o, super words know/new/over/people, words shelter through protect). The district calendar has those sessions in the week of Nov 16 and Sessions 11-15 (long u, because/word/work/write, predators/scales, re-/pre-) in the week of Nov 30. The plan's writing week (compare fiction vs. informational text, adjectives, irregular verbs) matches the district's Week 2 lessons, not Week 3 (adverbs, fennec fox vs. Gila monster)."
   },
   {
+   "id": "2-sb-10",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-11",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-12",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-13",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-14",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-15",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-16",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-17",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-18",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-sb-19",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-jp-7",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-jp-8",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-jp-9",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-jp-10",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-jp-11",
+   "reason": "remove"
+  },
+  {
    "id": "2-jp-14",
    "reason": "remove"
+  },
+  {
+   "id": "2-fc-5",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-fc-6",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-fc-7",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
+  },
+  {
+   "id": "2-fc-8",
+   "reason": "held: Nov 29 review (Hold the district Dec 7 ELA items (class will still be a week behind)): The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind."
   },
   {
    "id": "2-fc-9",
@@ -211,7 +347,7 @@
   },
   {
    "id": "K-sb-13",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-14",
@@ -219,35 +355,127 @@
   },
   {
    "id": "K-sb-15",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-16",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-17",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-18",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-19",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-20",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
   },
   {
    "id": "K-sb-21",
-   "reason": "held: Kindergarten photo not made yet (image generation)"
+   "reason": "held: Kindergarten photo not made yet (image generation) | Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
+  },
+  {
+   "id": "K-jp-12",
+   "reason": "held: Nov 29 review (Hold 'Be Thankful for Trees' items until a Dec 14 class plan is posted): These items are tied to the Be Thankful for Trees anchor text in Sessions 21-22. If the class stays about 3 sessions behind, those sessions would fall on Thu Dec 17 and Fri Dec 18."
+  },
+  {
+   "id": "K-jp-13",
+   "reason": "held: Nov 29 review (Hold 'Be Thankful for Trees' items until a Dec 14 class plan is posted): These items are tied to the Be Thankful for Trees anchor text in Sessions 21-22. If the class stays about 3 sessions behind, those sessions would fall on Thu Dec 17 and Fri Dec 18."
+  },
+  {
+   "id": "K-fc-8",
+   "reason": "held: Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
+  },
+  {
+   "id": "K-fc-9",
+   "reason": "held: Nov 29 review (Hold letter V, X and Y items until a Dec 14 class plan is posted): If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught."
+  },
+  {
+   "id": "K-fc-10",
+   "reason": "held: Nov 29 review (Hold 'Be Thankful for Trees' items until a Dec 14 class plan is posted): These items are tied to the Be Thankful for Trees anchor text in Sessions 21-22. If the class stays about 3 sessions behind, those sessions would fall on Thu Dec 17 and Fri Dec 18."
+  },
+  {
+   "id": "2-sb-20",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-21",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-22",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-23",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-24",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-25",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-26",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-27",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-28",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-sb-29",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-jp-15",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-jp-16",
+   "reason": "remove"
   },
   {
    "id": "2-jp-17",
    "reason": "remove"
+  },
+  {
+   "id": "2-jp-20",
+   "reason": "held: Nov 29 review (Hold the Dec 14 Science (matter) items): The class plan teaches Social Studies, not Science, all the way to winter break: Muscogee (Creek) Nov 30, Cherokee Dec 7, and Sequoyah Dec 14. There is no Science section in the plan doc for these weeks."
+  },
+  {
+   "id": "2-fc-10",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-fc-11",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-fc-12",
+   "reason": "held: Nov 29 review (Also hold the district Dec 14 ELA items (optional, same reason)): If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet."
+  },
+  {
+   "id": "2-fc-13",
+   "reason": "held: Nov 29 review (Hold the Dec 14 Science (matter) items): The class plan teaches Social Studies, not Science, all the way to winter break: Muscogee (Creek) Nov 30, Cherokee Dec 7, and Sequoyah Dec 14. There is no Science section in the plan doc for these weeks."
+  },
+  {
+   "id": "2-fc-14",
+   "reason": "held: Nov 29 review (Hold the Dec 14 Science (matter) items): The class plan teaches Social Studies, not Science, all the way to winter break: Muscogee (Creek) Nov 30, Cherokee Dec 7, and Sequoyah Dec 14. There is no Science section in the plan doc for these weeks."
   },
   {
    "id": "3-jp-17",

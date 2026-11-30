@@ -2066,8 +2066,13 @@
   "checks": [
    "General-knowledge fact: Muscogee (Creek) and Cherokee towns were usually built near rivers and streams. The district line gives the topic (where they lived, how they used local resources), not this fact."
   ],
-  "plan": "unchecked",
-  "planEvidence": null
+  "plan": "confirmed",
+  "planEvidence": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Jan 4",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "locator": "SS 1.4-1.8, Monday, I Do",
+   "quote": "Review the locations, homes, tools, food, and accomplishments of both cultures."
+  }
  },
  {
   "id": "3-sb-0",

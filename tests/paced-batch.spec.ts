@@ -137,16 +137,17 @@ test('Nov 9 review: exact days, the Grade 2 government items, and new items unde
 test('December batch: approved Nov 30, Dec 7 and Dec 14 items ship; removed and Kindergarten photo words do not', () => {
   const dec = decApprovals.decisions as Record<string, string>, hold = decApprovals.held as Record<string, string>;
   const qs = [...pacedJeopardy, ...pacedCorners].filter(q => q.packId === DEC);
-  expect(pacedJeopardy.filter(q => q.packId === DEC).length).toBe(109);
-  expect(pacedCorners.filter(q => q.packId === DEC).length).toBe(84);
+  expect(pacedJeopardy.filter(q => q.packId === DEC).length).toBe(110);
+  expect(pacedCorners.filter(q => q.packId === DEC).length).toBe(76);
   for (const q of qs) { expect(dec[q.batchItemId]).toBe('approve'); expect(hold[q.batchItemId]).toBeUndefined(); }
   expect(new Set(qs.map(q => q.weekIntroduced))).toEqual(new Set(['2026-11-30', '2026-12-07', '2026-12-14']));
   const words = pacingBank.filter(w => w.evidenceId.startsWith('paced-2026-12-'));
-  expect(words.length).toBe(125);
+  expect(words.length).toBe(102);
   expect(words.some(w => w.grade === 'K')).toBe(false);
   for (const id of ['K-sb-2', 'K-sb-4', 'K-sb-12', 'K-sb-14']) expect(dec[id]).toBe('remove');
-  // 24 Kindergarten items held (23 photo words, K-jp-w1 for images) plus 36 Nov 30 review holds.
-  expect(Object.keys(hold)).toHaveLength(60);
+  // 26 Kindergarten items held for pictures (25 photo words, K-jp-w1), 36 Nov 22 review holds and
+  // 55 more from the Nov 29 re-check (15 of its 70 were already photo holds).
+  expect(Object.keys(hold)).toHaveLength(115);
   // Georgia First People: 2-jp-6 released for Nov 30 (class teaches it now); 2-jp-14 and 2-fc-9 removed.
   expect(hold['2-jp-6']).toBeUndefined();
   expect(qs.find(q => q.batchItemId === '2-jp-6')!.taughtOn).toBe('2026-11-30');
@@ -211,7 +212,33 @@ test('Nov 30 review: new days, holds and re-dated copies for the week of Nov 30'
   expect(words.map(w => w.word)).toEqual(expect.arrayContaining(['brick', 'swing', 'people', 'boat', 'nectar', 'illustration']));
   for (const id of ['K-jp-w1', 'K-sb-w1']) { expect(hold[id]).toBeDefined(); expect(ids).not.toContain(id); }
   // Kept on hold in November.
-  for (const id of ['1-sb-26', '2-jp-16', '4-fc-11']) expect(novHold[id]).toBeDefined();
+  for (const id of ['2-jp-16', '4-fc-11']) expect(novHold[id]).toBeDefined();
+});
+
+test('Nov 29 re-check: class-pace holds, re-dated copies and new Nov 30 – Dec 14 items', () => {
+  const dec = decApprovals.decisions as Record<string, string>, hold = decApprovals.held as Record<string, string>;
+  const novDec = novApprovals.decisions as Record<string, string>, novHold = novApprovals.held as Record<string, string>;
+  const qs = [...pacedJeopardy, ...pacedCorners].filter(q => q.packId === DEC);
+  const ids = qs.map(q => q.batchItemId);
+  const item = (id: string) => qs.find(q => q.batchItemId === id)!;
+  const words = pacingBank.filter(w => w.evidenceId.startsWith('paced-2026-12-'));
+  // Held until a class plan reaches them; photo words keep both reasons.
+  for (const id of ['K-jp-8', 'K-fc-6', 'K-fc-8', 'K-jp-12', '1-fc-5', '2-jp-7', '2-fc-5', '2-jp-15', '2-fc-10', '2-jp-20', '2-fc-13', '2-fc-14']) {
+    expect(hold[id]).toContain('Nov 29 review'); expect(ids).not.toContain(id);
+  }
+  for (const id of ['1-sb-9', '2-sb-10', '2-sb-20']) expect(words.map(w => w.evidenceId)).not.toContain(`paced-2026-12-${id}`);
+  for (const id of ['K-sb-5', 'K-sb-13']) { expect(hold[id]).toContain('photo'); expect(hold[id]).toContain('Nov 29 review'); }
+  // Re-dated: the old copies are removed and the new ones ship on the class plan's day.
+  for (const id of ['1-sb-26', '1-sb-27', '1-sb-28', '1-sb-29']) { expect(novDec[id]).toBe('remove'); expect(novHold[id]).toBeUndefined(); }
+  for (const id of ['2-jp-11', '2-jp-16']) { expect(dec[id]).toBe('remove'); expect(ids).not.toContain(id); }
+  expect(item('2-jp-w4').taughtOn).toBe('2026-12-04');
+  expect(item('2-jp-w5').taughtOn).toBe('2026-12-03');
+  expect(words.find(w => w.evidenceId === 'paced-2026-12-1-sb-w7')!.word).toBe('could');
+  expect(words.find(w => w.evidenceId === 'paced-2026-12-1-sb-w7')!.curriculum.earliestEligible).toBe('2026-12-04');
+  // New items ship.
+  for (const id of ['K-fc-w3', 'K-jp-w2', '1-jp-w5', '1-fc-w2', '2-fc-w3', '2-jp-w11', '5-jp-w1', '5-fc-w1']) expect(ids).toContain(id);
+  expect(item('2-fc-w7').taughtOn).toBe('2026-12-15');
+  expect(words.map(w => w.word)).toEqual(expect.arrayContaining(['kicked', 'flashback']));
 });
 
 test('January batch: approved Jan 5 week items ship from Tue Jan 5; Kindergarten photo words do not', () => {

@@ -7243,7 +7243,12 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "K-jp-0",
-  "taughtOn": "2026-12-03"
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 12",
+   "quote": "Day 12 ( Life Cycle Read 1): Model noticing how sequence words move the story of a tree's life forward."
+  }
  },
  {
   "id": "paced-2026-12-K-an-acorn-is-planted-in-the-soil-a-tiny-n",
@@ -7504,76 +7509,6 @@
   "taughtOn": "2026-12-07"
  },
  {
-  "id": "paced-2026-12-K-paper-pencils-and-wooden-blocks-are-all-",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Paper, pencils, and wooden blocks are all made from something that grows outside. What is it?",
-  "answer": "Trees.",
-  "standard": null,
-  "session": "Week of Dec 7–11; Thursday 10",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Week of Dec 7–11; Thursday 10",
-   "quote": "Reading: Things from Trees (Visual Text)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-jp-8).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-jp-8",
-  "taughtOn": "2026-12-10"
- },
- {
-  "id": "paced-2026-12-K-when-people-cut-a-tree-to-make-a-table-o",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "When people cut a tree to make a table or a chair, what do we call the material from the tree?",
-  "answer": "Wood.",
-  "standard": null,
-  "session": "Week of Dec 7–11; Thursday 10",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-08.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Week of Dec 7–11; Thursday 10",
-   "quote": "Reading: Things from Trees (Visual Text)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-jp-9).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-jp-9",
-  "taughtOn": "2026-12-10"
- },
- {
   "id": "paced-2026-12-K-one-box-has-3-balls-another-box-has-7-ba",
   "subject": "Math",
   "difficulty": 1,
@@ -7713,7 +7648,7 @@
   "lessonPlanCheck": {
    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
    "section": "11/30 | Writing, Tuesday, I Do",
-   "quote": "Model gathering words say: A squid can change colors."
+   "quote": "Model gathering words say: squids have tubed shaped bodies. They have two fins. One on each side."
   }
  },
  {
@@ -8102,7 +8037,12 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "2-jp-4",
-  "taughtOn": "2026-12-02"
+  "taughtOn": "2026-12-02",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Math 11/30 - 12/4, Success Criteria",
+   "quote": "find how many minutes passed between a start and end time."
+  }
  },
  {
   "id": "paced-2026-12-2-ana-has-3-dimes-and-4-nickels-a-pencil-c",
@@ -8137,7 +8077,12 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "2-jp-5",
-  "taughtOn": "2026-12-01"
+  "taughtOn": "2026-12-01",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Math 11/30 - 12/4, Whole Group Instruction, Tuesday",
+   "quote": "Tuesday: Lesson 10 (Solving Word Problems Involving Money) review"
+  }
  },
  {
   "id": "paced-2026-12-2-long-ago-before-georgia-became-a-colony-",
@@ -8172,180 +8117,12 @@
   "materialReviewNote": "Self-contained classroom question.",
   "reviewQuestion": false,
   "batchItemId": "2-jp-6",
-  "taughtOn": "2026-11-30"
- },
- {
-  "id": "paced-2026-12-2-say-the-word-knock-which-letter-at-the-b",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Say the word \"knock.\" Which letter at the beginning is silent?",
-  "answer": "K (k-n-o-c-k).",
-  "standard": null,
-  "session": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Monday 7 (Session 16), Phonics row",
-   "quote": "Introduce Silent Letters (wr, kn)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-7).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-7",
-  "taughtOn": "2026-12-07"
- },
- {
-  "id": "paced-2026-12-2-say-the-word-climb-which-letter-at-the-e",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "Say the word \"climb.\" Which letter at the end is silent?",
-  "answer": "B (c-l-i-m-b).",
-  "standard": null,
-  "session": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
-   "quote": "Introduce Silent Letters (gn, mb, sc)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-8).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-8",
-  "taughtOn": "2026-12-09"
- },
- {
-  "id": "paced-2026-12-2-the-prefix-dis-means-not-what-does-disli",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "The prefix dis- means \"not.\" What does \"dislike\" mean?",
-  "answer": "To not like something.",
-  "standard": null,
-  "session": "Dec 7–11, I Can",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, I Can",
-   "quote": "I can decode words with the prefixes un- and dis-."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-9).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-9"
- },
- {
-  "id": "paced-2026-12-2-what-do-we-call-a-hidden-home-where-a-wi",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "What do we call a hidden home where a wild animal, like a fox, rests and raises its babies?",
-  "answer": "A den.",
-  "standard": null,
-  "session": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
-   "quote": "den, store, horizon"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-10).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-10",
-  "taughtOn": "2026-12-09"
- },
- {
-  "id": "paced-2026-12-2-an-author-writes-a-book-full-of-facts-ab",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "An author writes a book full of facts about how camels live in the desert. Is the author's main purpose to persuade, to inform, or to entertain?",
-  "answer": "To inform.",
-  "standard": null,
-  "session": "Dec 7–11, I Can",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-07",
-  "alignedWeeks": [
-   "2026-12-07"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 7–11, I Can",
-   "quote": "I can identify the author's main purpose of a text."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-11).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-11"
+  "taughtOn": "2026-11-30",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Monday, I Do",
+   "quote": "Introduce Indigenous people and explain that the Muscogee and Cherokee lived in the area now called Georgia long before it became a state."
+  }
  },
  {
   "id": "paced-2026-12-2-in-the-number-472-what-is-the-value-of-t",
@@ -9644,76 +9421,6 @@
   "batchItemId": "5-jp-11"
  },
  {
-  "id": "paced-2026-12-K-on-a-hot-sunny-day-we-can-sit-under-a-bi",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "On a hot, sunny day, we can sit under a big tree to stay cool. What does the tree give us?",
-  "answer": "Shade.",
-  "standard": null,
-  "session": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Dec 14–18; Monday 14; ML Unit 3 Session 21",
-   "quote": "Reading: Be Thankful for Trees (Anchor Text, read 1 of 4)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-jp-12).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-jp-12",
-  "taughtOn": "2026-12-14"
- },
- {
-  "id": "paced-2026-12-K-apples-oranges-and-peaches-grow-on-trees",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "Apples, oranges, and peaches grow on trees. What kind of food are they?",
-  "answer": "Fruit.",
-  "standard": null,
-  "session": "Dec 14–18; Tuesday 15; ML Unit 3 Session 22",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "K",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-  "evidence": {
-   "document": "kinder-ela-calendar-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
-   "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
-   "section": "Dec 14–18; Tuesday 15; ML Unit 3 Session 22",
-   "quote": "Reading: Be Thankful for Trees (read 2 of 4)"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-jp-13).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "K-jp-13",
-  "taughtOn": "2026-12-15"
- },
- {
   "id": "paced-2026-12-K-this-brown-coin-is-worth-1-cent-what-is-",
   "subject": "Math",
   "difficulty": 1,
@@ -10060,75 +9767,6 @@
   "batchItemId": "1-jp-17"
  },
  {
-  "id": "paced-2026-12-2-what-do-we-call-a-baby-plant-that-has-ju",
-  "subject": "Literacy",
-  "difficulty": 1,
-  "question": "What do we call a baby plant that has just started to grow from a seed?",
-  "answer": "A seedling.",
-  "standard": null,
-  "session": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-  "evidence": {
-   "document": "spelling-bee-2026-10-09-3.json",
-   "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-   "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
-   "section": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
-   "quote": "seedling, nearby, signal"
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-15).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-15",
-  "taughtOn": "2026-12-15"
- },
- {
-  "id": "paced-2026-12-2-a-writer-ends-a-paragraph-with-one-last-",
-  "subject": "Literacy",
-  "difficulty": 2,
-  "question": "A writer ends a paragraph with one last sentence that sums up the main idea. What is that last sentence called?",
-  "answer": "A concluding statement (a conclusion).",
-  "standard": "K-12.P.EICC.4.g",
-  "session": null,
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1jD5VaZyPImoY-nk9g99MenC14NPPzkmauYsqodrPbOs/edit",
-  "evidence": {
-   "document": "support-4-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/1jD5VaZyPImoY-nk9g99MenC14NPPzkmauYsqodrPbOs/edit",
-   "sourceTitle": "2nd Grade writing units",
-   "section": "Unit 3 Week 5 (Week of December 14), Weekly 'I Can' Statements",
-   "quote": "I can write and share a published explanatory paragraph with a strong concluding statement."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-16).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-16"
- },
- {
   "id": "paced-2026-12-2-write-the-number-four-hundred-sixty-two-",
   "subject": "Math",
   "difficulty": 1,
@@ -10197,40 +9835,6 @@
   "reviewQuestion": false,
   "batchItemId": "2-jp-19",
   "taughtOn": "2026-12-14"
- },
- {
-  "id": "paced-2026-12-2-you-leave-an-ice-cube-on-a-plate-in-a-wa",
-  "subject": "Science",
-  "difficulty": 1,
-  "question": "You leave an ice cube on a plate in a warm room, and it turns into water. What is this change called?",
-  "answer": "Melting.",
-  "standard": "S2P1.c",
-  "session": null,
-  "questionType": "short-answer",
-  "teacherRead": true,
-  "grade": "2",
-  "weekIntroduced": "2026-12-14",
-  "alignedWeeks": [
-   "2026-12-14"
-  ],
-  "source": "ClassThread paced content (2026-12)",
-  "packId": "classthread-paced-2026-12",
-  "packName": "ClassThread paced content (2026-12)",
-  "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-  "evidence": {
-   "document": "support-6-2026-11-15.json",
-   "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
-   "sourceTitle": "2nd Science/Social Studies Pacing Support",
-   "section": "Dec 14–18 weekly block, Week Focus",
-   "quote": "Reversible and irreversible changes from heating and cooling: melting ice, freezing water, baking, boiling an egg (S2P1.c)."
-  },
-  "reviewStatus": "approved",
-  "approvalBasis": "teacher-review",
-  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-20).",
-  "requiresExternalClassroomMaterial": false,
-  "materialReviewNote": "Self-contained classroom question.",
-  "reviewQuestion": false,
-  "batchItemId": "2-jp-20"
  },
  {
   "id": "paced-2026-12-3-read-this-sentence-i-want-to-sell-lemona",
@@ -11061,6 +10665,524 @@
    "sourceTitle": "Sweetwater Grade 3 lesson plan, week of Nov 30",
    "section": "ELA 11/30, CER Exit Ticket",
    "quote": "How is the wolf's perspective different in Little Roja Riding Hood and The Wolf's Side of the Story?"
+  }
+ },
+ {
+  "id": "paced-2026-12-K-one-seed-two-what-word-do-we-say-for-mor",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "One seed, two ___. What word do we say for more than one seed?",
+  "answer": "Seeds.",
+  "standard": null,
+  "session": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "K",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1X7_R3JE9U-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+   "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item K-jp-w2).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "K-jp-w2",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "section": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+   "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+  }
+ },
+ {
+  "id": "paced-2026-12-1-add-ed-to-the-word-pick-what-new-word-do",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "Add -ed to the word “pick.” What new word do you make?",
+  "answer": "Picked.",
+  "standard": "1.F.P.1-3",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "1",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1YcVXbDTUr-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+   "quote": "Read and write words with ed and ing at the end of a word."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-jp-w3).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "1-jp-w3",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+   "quote": "Read and write words with ed and ing at the end of a word."
+  }
+ },
+ {
+  "id": "paced-2026-12-1-an-octopus-can-change-the-color-of-its-s",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "An octopus can change the color of its skin so a shark cannot see it. What do we call hiding like this?",
+  "answer": "Camouflage.",
+  "standard": "1.L.V.1-3",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "1",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1YcVXbDTUr-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Thursday, I Do",
+   "quote": "Do a think aloud on an octopus changing colors to camouflage themselves from sharks."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-jp-w4).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "1-jp-w4",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Thursday, I Do",
+   "quote": "Do a think aloud on an octopus changing colors to camouflage themselves from sharks."
+  }
+ },
+ {
+  "id": "paced-2026-12-1-how-many-arms-does-an-octopus-have",
+  "subject": "Literacy",
+  "difficulty": 1,
+  "question": "How many arms does an octopus have?",
+  "answer": "Eight.",
+  "standard": "1.T.T.2",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "1",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1YcVXbDTUr-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Wednesday, Learning Targets",
+   "quote": "Write a fact about an octopus."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 1-jp-w5).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "1-jp-w5",
+  "taughtOn": "2026-12-02",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "section": "11/30 | Writing, Wednesday, Learning Targets",
+   "quote": "Write a fact about an octopus."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-a-writer-ends-a-paragraph-with-one-last-",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "A writer ends a paragraph with one last sentence that sums up the main idea. What is that last sentence called?",
+  "answer": "A concluding statement (a conclusion).",
+  "standard": "K-12.P.EICC.4.g",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Writing 11/30 - 12/4, Friday, I do",
+   "quote": "Demonstrate how to write a clear concluding statement for the shared paragraph."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w4).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w4",
+  "taughtOn": "2026-12-04",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Writing 11/30 - 12/4, Friday, We do",
+   "quote": "Discuss whether the paragraph has a clear ending."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-an-author-writes-a-book-full-of-facts-ab",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "An author writes a book full of facts about how camels live in the desert. Is the author's main purpose to persuade, to inform, or to entertain?",
+  "answer": "To inform.",
+  "standard": "2.T.C.1.a",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Reading 11/30 - 12/4, Thursday (session 9), Learning Target",
+   "quote": "Today I will read a text fluently and use clues to identify the author's purpose and target audience."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w5).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w5",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Reading 11/30 - 12/4, Thursday (session 9), Success Criteria",
+   "quote": "identify the author's purpose for writing the text."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-finish-the-sentence-with-a-cause-and-eff",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "Finish the sentence with a cause-and-effect word: \"A camel stores fat in its hump, ___ it can go a long time without food.\"",
+  "answer": "So (also accept: and as a result / therefore).",
+  "standard": "K-2.L.GC.1",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Writing 11/30 - 12/4, Thursday, I do",
+   "quote": "Introduce cause-and-effect words: because, so, as a result, in order to, and therefore."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w6).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w6",
+  "taughtOn": "2026-12-03",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "Writing 11/30 - 12/4, Thursday, I do",
+   "quote": "Introduce cause-and-effect words: because, so, as a result, in order to, and therefore."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-long-ago-the-muscogee-creek-homelands-in",
+  "subject": "Social Studies",
+  "difficulty": 2,
+  "question": "Long ago, the Muscogee (Creek) homelands in Georgia included parts of two of Georgia's regions. Name one of them.",
+  "answer": "The Piedmont or the Coastal Plain.",
+  "standard": "SS2G2.d",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Tuesday, I Do",
+   "quote": "Introduce historic Muscogee homelands in Georgia, including areas of the Piedmont and Coastal Plain."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w7).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w7",
+  "taughtOn": "2026-12-01",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Tuesday, I Do",
+   "quote": "Introduce historic Muscogee homelands in Georgia, including areas of the Piedmont and Coastal Plain."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-name-one-thing-the-muscogee-creek-people",
+  "subject": "Social Studies",
+  "difficulty": 2,
+  "question": "Name one thing the Muscogee (Creek) people were known for doing well long ago.",
+  "answer": "Any one: farming, making pottery, building, or organizing their communities.",
+  "standard": "SS2H2",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-11-30",
+  "alignedWeeks": [
+   "2026-11-30"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Friday, I Do",
+   "quote": "Discuss accomplishments in farming, pottery, community organization, and building."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w8).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w8",
+  "taughtOn": "2026-12-04",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "section": "SS 11/30 - 12/4, Friday, I Do",
+   "quote": "Discuss accomplishments in farming, pottery, community organization, and building."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-long-ago-many-cherokee-communities-lived",
+  "subject": "Social Studies",
+  "difficulty": 1,
+  "question": "Long ago, many Cherokee communities lived in one general part of Georgia. Which part was it?",
+  "answer": "Northern Georgia (the mountains).",
+  "standard": "SS2G2.d",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-07",
+  "alignedWeeks": [
+   "2026-12-07"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Monday, I Do",
+   "quote": "Introduce the Cherokee and explain that their homelands included northern Georgia and areas beyond present-day Georgia."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w9).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w9",
+  "taughtOn": "2026-12-07",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "section": "SS 12.7-12.11, Monday, I Do",
+   "quote": "Introduce the Cherokee and explain that their homelands included northern Georgia and areas beyond present-day Georgia."
+  }
+ },
+ {
+  "id": "paced-2026-12-2-new-echota-was-an-important-cherokee-tow",
+  "subject": "Social Studies",
+  "difficulty": 2,
+  "question": "New Echota was an important Cherokee town. In which state is New Echota located?",
+  "answer": "Georgia.",
+  "standard": "SS2G2.a",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-14",
+  "alignedWeeks": [
+   "2026-12-14"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, Wednesday, We Do",
+   "quote": "Locate Tennessee, Alabama, Georgia, and New Echota on a map."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w10).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w10",
+  "taughtOn": "2026-12-16",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, CER Exit Ticket, Wednesday",
+   "quote": "In which state is New Echota located?"
+  }
+ },
+ {
+  "id": "paced-2026-12-2-sequoyah-s-writing-system-helped-cheroke",
+  "subject": "Social Studies",
+  "difficulty": 3,
+  "question": "Sequoyah's writing system helped Cherokee people print their own newspaper. What was the newspaper called?",
+  "answer": "The Cherokee Phoenix.",
+  "standard": "SS2H1.b",
+  "session": null,
+  "questionType": "short-answer",
+  "teacherRead": true,
+  "grade": "2",
+  "weekIntroduced": "2026-12-14",
+  "alignedWeeks": [
+   "2026-12-14"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, Friday, I Do",
+   "quote": "Introduce the Cherokee Phoenix newspaper and explain how the syllabary helped people read, write, and share information."
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 2-jp-w11).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "2-jp-w11",
+  "taughtOn": "2026-12-18",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "section": "SS 12.14-12.18, Friday, I Do",
+   "quote": "Introduce the Cherokee Phoenix newspaper and explain how the syllabary helped people read, write, and share information."
+  }
+ },
+ {
+  "id": "paced-2026-12-5-a-story-is-about-a-grown-woman-but-in-th",
+  "subject": "Literacy",
+  "difficulty": 2,
+  "question": "A story is about a grown woman, but in the middle the author suddenly shows a scene from when she was a little girl. What do we call a scene that jumps back to an earlier time?",
+  "answer": "A flashback.",
+  "standard": null,
+  "session": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+  "questionType": "short-answer",
+  "teacherRead": false,
+  "grade": "5",
+  "weekIntroduced": "2026-12-07",
+  "alignedWeeks": [
+   "2026-12-07"
+  ],
+  "source": "ClassThread paced content (2026-12)",
+  "packId": "classthread-paced-2026-12",
+  "packName": "ClassThread paced content (2026-12)",
+  "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+  "evidence": {
+   "document": "lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-07-r1129.json",
+   "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+   "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+   "section": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+   "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+  },
+  "reviewStatus": "approved",
+  "approvalBasis": "teacher-review",
+  "reviewNote": "Approved by the teacher on the 2026-12 review page (item 5-jp-w1).",
+  "requiresExternalClassroomMaterial": false,
+  "materialReviewNote": "Self-contained classroom question.",
+  "reviewQuestion": false,
+  "batchItemId": "5-jp-w1",
+  "lessonPlanCheck": {
+   "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+   "section": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+   "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
   }
  },
  {

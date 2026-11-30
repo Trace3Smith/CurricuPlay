@@ -21,7 +21,7 @@
       "sourceListed": 12,
       "skillPractice": 30,
       "general": 45,
-      "excluded": 77
+      "excluded": 73
     },
     {
       "grade": "2",
@@ -31,7 +31,7 @@
       "sourceListed": 18,
       "skillPractice": 22,
       "general": 44,
-      "excluded": 80
+      "excluded": 60
     },
     {
       "grade": "3",
@@ -61,7 +61,7 @@
       "sourceListed": 3,
       "skillPractice": 38,
       "general": 45,
-      "excluded": 82
+      "excluded": 83
     }
   ]
 }

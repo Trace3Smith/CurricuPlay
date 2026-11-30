@@ -1,0 +1,2000 @@
+{
+ "bundle": "classthread-batch-2026-11-30b",
+ "weekOf": "2026-11-30",
+ "generated": "2026-11-29",
+ "exportedAt": "2026-11-30T10:28:15.337Z",
+ "targetBatches": [
+  "2026-11",
+  "2026-12",
+  "2027-01"
+ ],
+ "requiresBranch": "paced-review-2026-11-30",
+ "dryRunScript": "\"\"\"Dry-run / apply of classthread-batch-2026-11-30b (Nov 29 re-check) — mirrors bundle.howToApply. Run on a branch where paced-review-2026-11-30 is already merged.\"\"\"\nimport json,sys,os\nR=sys.argv[1]; B=json.load(open(sys.argv[2])); dec=B.get('approvals',{}).get('decisions') or None\nok=lambda i: (dec is None) or dec.get(i)=='approve'\nL=lambda p: json.load(open(os.path.join(R,p))); W=lambda p,d: open(os.path.join(R,p),'w').write(json.dumps(d,indent=1,ensure_ascii=False)+'\\n')\nassert os.path.exists(os.path.join(R,'content/paced/2027-01/review.json')), 'Merge branch paced-review-2026-11-30 first'\nfor s in B['snapshots']:\n    assert not os.path.exists(os.path.join(R,s['path'])), s['path']\n    os.makedirs(os.path.dirname(os.path.join(R,s['path'])),exist_ok=True)\n    W(s['path'],{k:s[k] for k in ('url','title','retrievedAt','scope','content')})\nA={b:L(f'content/paced/{b}/approvals.json') for b in ('2026-11','2026-12','2027-01')}\nfor c in B['changes']:\n    a=A[c['batch']]; approved=ok(c['id']); removed=(dec or {}).get(c['id'])=='remove'\n    if c['kind']=='keep':\n        if removed:\n            for i in c['ids']: a['decisions'][i]='remove'; a.get('held',{}).pop(i,None)\n        continue\n    if not approved: continue\n    if c['kind']=='edit':\n        for i,s in c['set'].items(): a.setdefault('edits',{}).setdefault(i,{}).update(s)\n    elif c['kind']=='hold':\n        for i in c['hold']: a.setdefault('held',{})[i]='Nov 29 review ('+c['title']+'): '+c['why'][:200]\n    elif c['kind']=='release':\n        for i in c['release']: a.get('held',{}).pop(i,None)\n        for i,s in (c.get('set') or {}).items(): a.setdefault('edits',{}).setdefault(i,{}).update(s)\n    elif c['kind']=='remove':\n        for i in c['ids']: a['decisions'][i]='remove'; a.get('held',{}).pop(i,None)\nrv=L('content/paced/2026-12/review.json'); have={x['id'] for x in rv}\nfor x in B['newItems']:\n    if not ok(x['id']): continue\n    assert x['id'] not in have, x['id']\n    row={k:v for k,v in x.items() if k not in('batch','added','closerLook','holdReason')}; rv.append(row); A['2026-12']['decisions'][x['id']]='approve'\n    if x.get('holdReason'): A['2026-12'].setdefault('held',{})[x['id']]=x['holdReason']\nW('content/paced/2026-12/review.json',rv)\nfor b,checks in B['planChecks'].items():\n    r=L(f'content/paced/{b}/review.json'); m={x['id']:x for x in r}\n    for i,c in checks.items():\n        if i in m: m[i]['planEvidence']=c['evidence']; m[i]['plan']='confirmed'\n    W(f'content/paced/{b}/review.json',r)\nfor b,a in A.items(): a['reviewedOn']='2026-11-29'; W(f'content/paced/{b}/approvals.json',a)\nprint('applied')\n",
+ "howToApply": [
+  "Base: a new branch from main (main = 'Games export: include the Scoreboard save'). FIRST merge branch paced-review-2026-11-30 ('Apply the Nov 30 teacher review; add the January batch (Jan 5 week)' — Trace approved it Nov 23 but it was never merged). The only conflict is src/data/paced-four-corners.json: take main's copy (it has the sight-word and decoding packs), then run build-paced-batch.py 2026-11, 2026-12 and 2027-01. Tested in the cloud on Nov 29: validate-paced-batch passes.",
+  "Write each snapshots[] entry to its path (fields url, title, retrievedAt, scope, content; content is one string). None of these paths exist yet.",
+  "changes[]: each change names its batch (2026-11 = held Nov 16 items, 2026-12 = Nov 30 / Dec 7 / Dec 14 items; ids repeat between batches, so always use change.batch). Apply to content/paced/<batch>/approvals.json only if approvals.decisions[change.id] == 'approve': 'edit' -> merge change.set into 'edits'; 'hold' -> add every id in change.hold to 'held' with reason 'Nov 29 review (<title>): <why>'; 'release' -> delete change.release ids from 'held' and merge change.set into 'edits'; 'remove' -> decisions[id] = 'remove' for each id (and drop it from 'held'); 'keep' -> nothing, but if a keep change is REMOVED, set decisions[id] = 'remove' for its ids. Unmarked changes: do nothing.",
+  "newItems[] (batch 2026-12; weeks Nov 30, Dec 7 and Dec 14; ids '<g>-<game>-wN'): if approved, append the row (drop 'batch', 'closerLook', 'holdReason', 'added') to content/paced/2026-12/review.json and set decisions[id] = 'approve' (add holdReason to 'held' if present). Several are re-dated copies of items a 'remove' change takes out (1-sb-w7..w10, 2-jp-w4, 2-jp-w5, 2-fc-w7); if Trace approved the copy but not the remove (or the reverse), apply exactly what he marked and tell him (a copy without its remove would be a duplicate).",
+  "planChecks is {batch: {id: check}}: set planEvidence = check.evidence and plan = 'confirmed' on those rows (record only).",
+  "Approvals marked auto:true came from Trace's standing auto-approve rule (Nov 23): everything not flagged for a closer look is pre-approved. Treat them as approved.",
+  "Apply any note that asks for a wording fix as an edit (or hold it and tell Trace if unclear). dryRunScript is the Python used to test this bundle (python3 apply.py <repo> <bundle>, after the merge); it follows these steps.",
+  "Then: python3 scripts/build-paced-batch.py 2026-11 && python3 scripts/build-paced-batch.py 2026-12 && python3 scripts/build-paced-batch.py 2027-01 && python3 scripts/validate-paced-batch.py (also validate-spelling-bee-pacing, validate-four-corners, validate-content, validate-spelling-bee); update tests/paced-batch.spec.ts counts if needed, run the tests, push a preview branch, and wait for Trace's OK before merging. Dry run on Nov 29 (merge + this bundle, everything approved): all three batches built and all five validators passed."
+ ],
+ "approvals": {
+  "reviewedOn": "2026-11-30",
+  "reviewer": "teacher (project owner)",
+  "decisions": {
+   "c2-K-q-z-hold": "approve",
+   "c2-K-things-from-trees-hold": "approve",
+   "c2-K-v-x-y-hold": "approve",
+   "c2-K-thankful-trees-hold": "approve",
+   "c2-1-superwords-could-great-said-would": "approve",
+   "c2-1-superwords-all-small-their-keep": "approve",
+   "c2-1-three-letter-blends-keep": "approve",
+   "c2-1-dec7-ending-blends-hold": "approve",
+   "c2-1-squid-quote-refresh": "approve",
+   "c2-2-nov30-ela-keephold": "approve",
+   "c2-2-dec7-ela-hold": "approve",
+   "c2-2-dec14-ela-hold": "approve",
+   "c2-2-concluding-remove": "approve",
+   "c2-2-purpose-remove": "approve",
+   "c2-2-science-hold": "approve",
+   "c2-2-foxes-keep": "approve",
+   "K-fc-w3": "approve",
+   "K-jp-w2": "approve",
+   "1-sb-w7": "approve",
+   "1-sb-w8": "approve",
+   "1-sb-w9": "approve",
+   "1-sb-w10": "approve",
+   "1-sb-w11": "approve",
+   "1-jp-w3": "approve",
+   "1-jp-w4": "approve",
+   "1-jp-w5": "approve",
+   "1-fc-w2": "approve",
+   "2-jp-w4": "approve",
+   "2-jp-w5": "approve",
+   "2-fc-w3": "approve",
+   "2-jp-w6": "approve",
+   "2-jp-w7": "approve",
+   "2-fc-w4": "approve",
+   "2-jp-w8": "approve",
+   "2-jp-w9": "approve",
+   "2-fc-w5": "approve",
+   "2-fc-w6": "approve",
+   "2-fc-w7": "approve",
+   "2-jp-w10": "approve",
+   "2-jp-w11": "approve",
+   "5-sb-w1": "approve",
+   "5-jp-w1": "approve",
+   "5-fc-w1": "approve"
+  },
+  "notes": {},
+  "autoApproved": [
+   "c2-1-superwords-all-small-their-keep",
+   "c2-1-three-letter-blends-keep",
+   "c2-1-squid-quote-refresh",
+   "c2-2-foxes-keep",
+   "1-jp-w3",
+   "1-jp-w4",
+   "2-fc-w3",
+   "2-jp-w7",
+   "2-fc-w4",
+   "2-jp-w8"
+  ],
+  "unmarked": []
+ },
+ "changes": [
+  {
+   "id": "c2-K-q-z-hold",
+   "batch": "2026-12",
+   "grade": "K",
+   "ids": [
+    "K-sb-5",
+    "K-sb-6",
+    "K-sb-7",
+    "K-sb-8",
+    "K-sb-9",
+    "K-sb-10",
+    "K-sb-11"
+   ],
+   "kind": "hold",
+   "title": "Hold letter Q and Z words until the Dec 7 class plan is posted",
+   "item": "Spelling Bee Q words (queen, quilt, quarter, question mark) and Z words (zebra, zipper, zero)",
+   "before": "Q words unlock Mon Dec 7 and Z words Wed Dec 9, the district dates for Sessions 16 and 18. They are also waiting for photos.",
+   "after": "Also held for pacing until a Kindergarten plan for Dec 7 shows which day Sessions 16 and 18 are taught. Next Sunday's check can re-date them.",
+   "set": {},
+   "hold": [
+    "K-sb-5",
+    "K-sb-6",
+    "K-sb-7",
+    "K-sb-8",
+    "K-sb-9",
+    "K-sb-10",
+    "K-sb-11"
+   ],
+   "release": [],
+   "why": "The class plan ends the week of Nov 30 on Session 12, while the district is on Session 15. If the class stays about 3 sessions behind, it will not reach Q on Monday or Z on Wednesday. No Kindergarten plan for Dec 7 is posted yet, so the day is not known.",
+   "plan": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Friday",
+    "quote": "Friday-   Letter U unit 3 session 12 pages 66-70"
+   },
+   "checks": [
+    "If the class stays about 3 sessions behind (Session 12 on Fri Dec 4), the next week would run Sessions 13-17: Q (Session 16) on Thu Dec 10, Q practice Fri Dec 11, and Z (Session 18) not until Mon Dec 14. This is a projection, not a posted plan.",
+    "The district calendar (edited Nov 28) still lists 'Introduce Letter Qq' Mon Dec 7 and 'Introduce Letter Zz' Wed Dec 9, unchanged since Nov 22.",
+    "The photo hold stays either way. This hold only keeps the dates from being wrong once photos exist.",
+    "There are no Kindergarten Jeopardy or Four Corners Q/Z letter items, so only Spelling Bee is affected."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-K-things-from-trees-hold",
+   "batch": "2026-12",
+   "grade": "K",
+   "ids": [
+    "K-jp-8",
+    "K-jp-9",
+    "K-fc-6",
+    "K-fc-7"
+   ],
+   "kind": "hold",
+   "title": "Hold 'Things from Trees' items until the Dec 7 class plan is posted",
+   "item": "Jeopardy 'Paper, pencils, and wooden blocks are made from…' (trees) and 'cut a tree to make a table…' (wood); Four Corners 'Which one is made from a tree?' and 'Which one does NOT come from a tree?'",
+   "before": "Unlock Thu Dec 10, the district date for Session 19 (Reading: Things from Trees).",
+   "after": "Held until a Kindergarten plan shows when Session 19 is taught.",
+   "set": {},
+   "hold": [
+    "K-jp-8",
+    "K-jp-9",
+    "K-fc-6",
+    "K-fc-7"
+   ],
+   "release": [],
+   "why": "Things from Trees is part of district Session 19. If the class stays about 3 sessions behind, Session 19 would fall on Tue Dec 15, which is in the next week, so a simple date edit would not work.",
+   "plan": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Friday",
+    "quote": "Friday-   Letter U unit 3 session 12 pages 66-70"
+   },
+   "checks": [
+    "Projection only: Session 12 on Fri Dec 4 + 7 school days puts Session 19 on Tue Dec 15.",
+    "If the Dec 7 plan shows the class catching up, release these with no date change.",
+    "These are general facts about trees, so showing them a few days early would do little harm. Choose 'keep' if you prefer to leave them on Dec 10."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-K-v-x-y-hold",
+   "batch": "2026-12",
+   "grade": "K",
+   "ids": [
+    "K-sb-13",
+    "K-sb-15",
+    "K-sb-16",
+    "K-sb-17",
+    "K-sb-18",
+    "K-sb-19",
+    "K-sb-20",
+    "K-sb-21",
+    "K-fc-8",
+    "K-fc-9"
+   ],
+   "kind": "hold",
+   "title": "Hold letter V, X and Y items until a Dec 14 class plan is posted",
+   "item": "Spelling Bee van, violin, vest, x-ray, xylophone, yo-yo, yarn, yogurt; Four Corners '/v/ sound' (Van) and '/y/ sound' (Yarn)",
+   "before": "V/X items unlock Mon Dec 14 (Session 21) and Y items Wed Dec 16 (Session 23), on the district dates.",
+   "after": "Held until a Kindergarten plan shows when Sessions 21 and 23 are taught.",
+   "set": {},
+   "hold": [
+    "K-sb-13",
+    "K-sb-15",
+    "K-sb-16",
+    "K-sb-17",
+    "K-sb-18",
+    "K-sb-19",
+    "K-sb-20",
+    "K-sb-21",
+    "K-fc-8",
+    "K-fc-9"
+   ],
+   "release": [],
+   "why": "If the class stays about 3 sessions behind, V/X (Session 21) would come around Thu Dec 17 and Y (Session 23) would not come before winter break. The Four Corners letter items are not photo-held, so they would show up before the letters are taught.",
+   "plan": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Friday",
+    "quote": "Friday-   Letter U unit 3 session 12 pages 66-70"
+   },
+   "checks": [
+    "Projection only: Session 21 = Thu Dec 17, Session 22 = Fri Dec 18, Session 23 = after break. The Jan 5 week in the district calendar is review (Sessions 26-30), so Y may never get its own day for this class. Worth asking the Kindergarten team.",
+    "The district calendar still lists 'Introduce Letter Vv / Xx' Mon Dec 14 and 'Introduce Letter Yy' Wed Dec 16, unchanged since Nov 22.",
+    "Spelling Bee words keep their photo hold too."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-K-thankful-trees-hold",
+   "batch": "2026-12",
+   "grade": "K",
+   "ids": [
+    "K-jp-12",
+    "K-fc-10",
+    "K-jp-13"
+   ],
+   "kind": "hold",
+   "title": "Hold 'Be Thankful for Trees' items until a Dec 14 class plan is posted",
+   "item": "Jeopardy 'sit under a big tree to stay cool' (shade) and 'Apples, oranges, and peaches grow on trees' (fruit); Four Corners 'Why are we thankful for trees?'",
+   "before": "Unlock Mon Dec 14 (Session 21) and Tue Dec 15 (Session 22), on the district dates.",
+   "after": "Held until a Kindergarten plan shows when Sessions 21 and 22 are taught.",
+   "set": {},
+   "hold": [
+    "K-jp-12",
+    "K-fc-10",
+    "K-jp-13"
+   ],
+   "release": [],
+   "why": "These items are tied to the Be Thankful for Trees anchor text in Sessions 21-22. If the class stays about 3 sessions behind, those sessions would fall on Thu Dec 17 and Fri Dec 18.",
+   "plan": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Friday",
+    "quote": "Friday-   Letter U unit 3 session 12 pages 66-70"
+   },
+   "checks": [
+    "Projection only, from the Nov 30 plan's session numbers.",
+    "Same week as the district dates, so if the Dec 14 plan names the days, these can be released with a date edit instead of re-dated copies.",
+    "General-knowledge facts (shade, fruit). 'Keep' is also reasonable if you'd rather not hold them."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-1-superwords-could-great-said-would",
+   "batch": "2026-11",
+   "grade": "1",
+   "ids": [
+    "1-sb-26",
+    "1-sb-27",
+    "1-sb-28",
+    "1-sb-29"
+   ],
+   "kind": "remove",
+   "title": "Move held Super Words could/great/said/would to the Nov 30 week",
+   "item": "Spelling Bee Super Words could, great, said, would (held in the Nov 16 batch)",
+   "before": "Held in the Nov 16 batch (weekOf Nov 16), waiting for the class plan to list these Super Words.",
+   "after": "The old Nov 16 copies are removed and identical copies (1-sb-w7..w10) go into the Nov 30 week. The plan gives no day, so they unlock Friday Dec 4 (the Foundations test day, when students write their Super Words).",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "The Nov 30 Foundations plan now lists Super Words would, great, could, said (on Nov 22 it still showed the older list). Releasing the old items would date them Nov 16, which crosses weeks, so remove + re-create.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "checks": [
+    "The plan names the week but no day; Friday's target is 'Write my super words correctly.' A teacher may prefer Monday Nov 30 so students can practise all week.",
+    "Same shape as last week's br/gr/sn/sw move."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-1-superwords-all-small-their-keep",
+   "batch": "2026-12",
+   "grade": "1",
+   "ids": [
+    "1-sb-6",
+    "1-sb-7",
+    "1-sb-8"
+   ],
+   "kind": "keep",
+   "title": "Keep Super Words all/small/their on hold",
+   "item": "Spelling Bee Super Words all, small, their (Nov 30 week, held)",
+   "before": "Held: the class plan did not list these Super Words.",
+   "after": "No change: they stay held.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "This week's Super Words in the class plan are would, great, could, said. all/small/their are the district's next set, so the class will probably reach them the week of Dec 7, but no Dec 7 plan is posted yet.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "checks": [
+    "Re-check when the Dec 7 tab is posted; if it lists all, small, their, remove + re-date into the Dec 7 week."
+   ],
+   "closerLook": false
+  },
+  {
+   "id": "c2-1-three-letter-blends-keep",
+   "batch": "2026-12",
+   "grade": "1",
+   "ids": [
+    "1-sb-0",
+    "1-sb-1",
+    "1-sb-2",
+    "1-sb-3",
+    "1-sb-4",
+    "1-fc-0",
+    "1-fc-1"
+   ],
+   "kind": "keep",
+   "title": "Keep scr/spl/spr/str items on hold",
+   "item": "Spelling Bee scrub, splash, split, spring, string; Four Corners spl-blend and str-blend questions",
+   "before": "Held: the class has not reached three-letter blends.",
+   "after": "No change: they stay held.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "Now that Thursday and Friday are filled in, the whole Nov 30 week is confirmed as sessions 6–10: Thursday (session 9) is still sn/sw plus -ed/-ing and Friday (session 10) is a test day. No three-letter blends this week.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+    "quote": "Read and write words with sn and sw."
+   },
+   "checks": [
+    "Friday (session 10) is marked 'None-Test Day'.",
+    "The class will most likely start scr/spl/spr/str (district sessions 11–15) the week of Dec 7; no Dec 7 plan is posted yet."
+   ],
+   "closerLook": false
+  },
+  {
+   "id": "c2-1-dec7-ending-blends-hold",
+   "batch": "2026-12",
+   "grade": "1",
+   "ids": [
+    "1-sb-9",
+    "1-sb-10",
+    "1-sb-11",
+    "1-sb-12",
+    "1-sb-13",
+    "1-sb-14",
+    "1-sb-15",
+    "1-sb-16",
+    "1-sb-17",
+    "1-fc-5",
+    "1-fc-6"
+   ],
+   "kind": "hold",
+   "title": "Hold Dec 7 ending-blend words and Super Words any/many/most/want",
+   "item": "Spelling Bee mask, nest, desk, jump, pond, tent, want, many, most; Four Corners 'Which word ends with the st blend?' and '...mp blend?'",
+   "before": "Set to unlock Dec 7–9 on the district calendar dates (district Unit 3 sessions 16–20).",
+   "after": "Held until a class plan shows ending blends (-sk, -st, -mp, -nd, -nt) and these Super Words being taught.",
+   "set": {},
+   "hold": [
+    "1-sb-9",
+    "1-sb-10",
+    "1-sb-11",
+    "1-sb-12",
+    "1-sb-13",
+    "1-sb-14",
+    "1-sb-15",
+    "1-sb-16",
+    "1-sb-17",
+    "1-fc-5",
+    "1-fc-6"
+   ],
+   "release": [],
+   "why": "The class finishes sessions 6–10 on Fri Dec 4 (test day), so the week of Dec 7 should be sessions 11–15 (three-letter blends, still held). The district's sessions 16–20 content would then come about Dec 14, after these items' dates. There is no Dec 7 tab yet, so this is a forecast from the one-week lag, not a posted plan.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Lesson Title",
+    "quote": "Foundational Skills-  Unit 3 sessions 6-10"
+   },
+   "checks": [
+    "No Dec 7 tab in the plan doc as of Nov 29; based on the class running one week behind.",
+    "Dec 14 items (long a: cake, wave, gate; hand, camp; other, people, too, write; Four Corners long-a) follow district sessions 21+ and may also come too early; re-check next Sunday.",
+    "Dec 7 Literacy/Math/Social Studies items (dart, contractions, ocean light, they, true/false equations, Benjamin Franklin) are left as is: Writing says it is on track with the district."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-1-squid-quote-refresh",
+   "batch": "2026-12",
+   "grade": "1",
+   "ids": [
+    "1-jp-1"
+   ],
+   "kind": "keep",
+   "title": "Squid item still confirmed, but the plan line it cited changed",
+   "item": "Jeopardy 'This sea animal has a soft body, eight arms, and two long tentacles. What is it?' (A squid.)",
+   "before": "Confirmed by the Tuesday line 'A squid can change colors.', which has been removed from the plan.",
+   "after": "No change to the item or date; its plan check now cites the new Tuesday modeling line about the squid's body.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "Tuesday's Writing lesson still models squid facts (now its tube-shaped body and fins), and squid is a Writing vocabulary word this week.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Writing, Tuesday, I Do",
+    "quote": "Model gathering words say: squids have tubed shaped bodies. They have two fins. One on each side."
+   },
+   "checks": [
+    "Item and live app currently quote the old line; the new planChecks entry replaces it.",
+    "Squid is also in this week's Writing vocabulary: Octopus, squid, protects, camouflages."
+   ],
+   "closerLook": false
+  },
+  {
+   "id": "c2-2-nov30-ela-keephold",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-sb-0",
+    "2-sb-1",
+    "2-sb-2",
+    "2-sb-3",
+    "2-sb-4",
+    "2-sb-5",
+    "2-sb-6",
+    "2-sb-7",
+    "2-sb-8",
+    "2-sb-9",
+    "2-jp-0",
+    "2-jp-1",
+    "2-jp-2",
+    "2-jp-3",
+    "2-fc-0",
+    "2-fc-3",
+    "2-fc-4"
+   ],
+   "kind": "keep",
+   "title": "District Nov 30 ELA items stay on hold (Dec 7 ELA plan not posted yet)",
+   "item": "17 district-dated Nov 30 ELA items: long u (mule, glue, few, music, stew), write/work/word, predators/scales, prefix re-, adverb silently, fennec fox vs. Gila monster",
+   "before": "On hold since Nov 22 with Nov 30 - Dec 2 dates.",
+   "after": "No change. They stay hidden. When the Dec 7 ELA plan is posted and shows Sessions 11-15, replace them with Dec 7 copies (remove + re-dated new items), as the Nov 22 note says.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "Both Nov 30 plan docs (edited Nov 28) still teach Unit 3 Sessions 6-10 this week (long o, super words know/new/over/people, unit words through protect). These items are district Sessions 11-15. The team's rolling plan doc has only Social Studies filled in for Dec 7; there are no Phonics, Reading, Grammar, Writing or Math sections for Dec 7 yet, so we can't date them.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Phonics 11/30 - 12/4, Lesson #/Title",
+    "quote": "Magnetic Foundational Skills - Unit 3: Sessions 6-10 Heggerty - Week 15"
+   },
+   "checks": [
+    "Re-check next Sunday. If the Dec 7 plan shows Sessions 11-15, make Dec 7 copies with the plan's days."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-dec7-ela-hold",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-sb-10",
+    "2-sb-11",
+    "2-sb-12",
+    "2-sb-13",
+    "2-sb-14",
+    "2-sb-15",
+    "2-sb-16",
+    "2-sb-17",
+    "2-sb-18",
+    "2-sb-19",
+    "2-jp-7",
+    "2-jp-8",
+    "2-jp-9",
+    "2-jp-10",
+    "2-fc-5",
+    "2-fc-6",
+    "2-fc-7",
+    "2-fc-8"
+   ],
+   "kind": "hold",
+   "title": "Hold the district Dec 7 ELA items (class will still be a week behind)",
+   "item": "18 district-dated Dec 7 ELA items: silent letters (knee, knife, wrap, lamb, thumb, sign, knock, climb, wrist, gnat), warm/after, horizon, den, prefixes un-/dis- (unlock, dislike, unhappy)",
+   "before": "Live, showing up Dec 7 - Dec 11.",
+   "after": "Held. They stay hidden until the class plan reaches Sessions 16-20.",
+   "set": {},
+   "hold": [
+    "2-sb-10",
+    "2-sb-11",
+    "2-sb-12",
+    "2-sb-13",
+    "2-sb-14",
+    "2-sb-15",
+    "2-sb-16",
+    "2-sb-17",
+    "2-sb-18",
+    "2-sb-19",
+    "2-jp-7",
+    "2-jp-8",
+    "2-jp-9",
+    "2-jp-10",
+    "2-fc-5",
+    "2-fc-6",
+    "2-fc-7",
+    "2-fc-8"
+   ],
+   "release": [],
+   "why": "The class is on Sessions 6-10 the week of Nov 30, so the week of Dec 7 should be Sessions 11-15 (long u, write/work/word, predators/scales, re-). These items are district Sessions 16-20 and would show up a week before the class learns them. The Dec 7 ELA plan is not posted, so this is based on the class staying one week behind.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Phonics 11/30 - 12/4, Lesson #/Title",
+    "quote": "Magnetic Foundational Skills - Unit 3: Sessions 6-10 Heggerty - Week 15"
+   },
+   "checks": [
+    "Guess based on the class pace: the Dec 7 ELA sections are still blank. If the team catches up to the district on Dec 7, reject this hold.",
+    "2-jp-11 (author's purpose) is left out on purpose: see c2-2-purpose-remove."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-dec14-ela-hold",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-sb-20",
+    "2-sb-21",
+    "2-sb-22",
+    "2-sb-23",
+    "2-sb-24",
+    "2-sb-25",
+    "2-sb-26",
+    "2-sb-27",
+    "2-sb-28",
+    "2-sb-29",
+    "2-jp-15",
+    "2-fc-10",
+    "2-fc-11",
+    "2-fc-12"
+   ],
+   "kind": "hold",
+   "title": "Also hold the district Dec 14 ELA items (optional, same reason)",
+   "item": "14 district-dated Dec 14 ELA items: r-controlled ar (farm, star, shark, barn, garden), more/now/only, seedling, nearby, signal",
+   "before": "Live, showing up Dec 14 - Dec 18.",
+   "after": "Held until a Dec 14 ELA plan shows these sessions.",
+   "set": {},
+   "hold": [
+    "2-sb-20",
+    "2-sb-21",
+    "2-sb-22",
+    "2-sb-23",
+    "2-sb-24",
+    "2-sb-25",
+    "2-sb-26",
+    "2-sb-27",
+    "2-sb-28",
+    "2-sb-29",
+    "2-jp-15",
+    "2-fc-10",
+    "2-fc-11",
+    "2-fc-12"
+   ],
+   "release": [],
+   "why": "If the class stays one week behind, the week of Dec 14 will be Sessions 16-20 (silent letters), and these district Sessions 21-25 items would be early. No Dec 14 ELA plan is posted yet.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Phonics 11/30 - 12/4, Lesson #/Title",
+    "quote": "Magnetic Foundational Skills - Unit 3: Sessions 6-10 Heggerty - Week 15"
+   },
+   "checks": [
+    "Optional: you can also wait a week and decide when the Dec 7 plan is posted. Nothing shows up before Dec 14."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-concluding-remove",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-jp-16"
+   ],
+   "kind": "remove",
+   "title": "\"Concluding statement\" question moves from Dec 14 to Fri Dec 4",
+   "item": "Jeopardy: \"A writer ends a paragraph with one last sentence that sums up the main idea...\" (2026-12 batch 2-jp-16, not the held 2026-11 foxes item with the same id)",
+   "before": "Shows up Fri Dec 18 (week of Dec 14, from the district writing unit).",
+   "after": "The Dec 14 copy is deleted. New copy 2-jp-w4 (same question) shows up Fri Dec 4.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "The class writing plan for Friday Dec 4 already models a concluding statement. That is a different week, so the date can't just be edited.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Writing 11/30 - 12/4, Friday, I do",
+    "quote": "Demonstrate how to write a clear concluding statement for the shared paragraph."
+   },
+   "checks": [
+    "The district writing unit comes back to concluding statements in its Week 5 (Dec 14). Choose \"keep\" if you want it to show up then instead; if you keep it, it should be held with the other Dec 14 ELA items."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-purpose-remove",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-jp-11"
+   ],
+   "kind": "remove",
+   "title": "Author's purpose question moves from Dec 7 week to Thu Dec 3",
+   "item": "Jeopardy: \"An author writes a book full of facts about how camels live in the desert. Is the author's main purpose...\" (To inform)",
+   "before": "Shows up Fri Dec 11 (district Dec 7 week, I Can).",
+   "after": "The Dec 7 copy is deleted. New copy 2-jp-w5 (same question) shows up Thu Dec 3.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "The class reading plan teaches author's purpose on Thursday Dec 3 (Session 9). That is a different week, so the date can't just be edited.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Reading 11/30 - 12/4, Thursday (session 9), Learning Target",
+    "quote": "Today I will read a text fluently and use clues to identify the author's purpose and target audience."
+   },
+   "checks": [
+    "The district puts author's purpose in Dec 7 too, so it will come up again; either date is safe."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-science-hold",
+   "batch": "2026-12",
+   "grade": "2",
+   "ids": [
+    "2-jp-20",
+    "2-fc-13",
+    "2-fc-14"
+   ],
+   "kind": "hold",
+   "title": "Hold the Dec 14 Science (matter) items",
+   "item": "Jeopardy melting; Four Corners \"which change can be undone\" and baked cookies",
+   "before": "Live, showing up Fri Dec 18 (district Sci/SS doc: Science, matter, Nov 30 - Dec 18).",
+   "after": "Held until a class plan shows a Science (matter) unit.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "The class plan teaches Social Studies, not Science, all the way to winter break: Muscogee (Creek) Nov 30, Cherokee Dec 7, and Sequoyah Dec 14. There is no Science section in the plan doc for these weeks.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.14-12.18, Lesson#/Title",
+    "quote": "Unit 3: Georgia’s First People (Sequoyah and his contributions)"
+   },
+   "checks": [
+    "District conflict: the district Sci/SS doc has Science (matter) Nov 30 - Dec 18 and Georgia's First People in January. The class plan says \"District pacing: Yes, I'm on track\" but follows the other order. Matter will likely come after break. There are no Nov 30 or Dec 7 Science items."
+   ],
+   "closerLook": true
+  },
+  {
+   "id": "c2-2-foxes-keep",
+   "batch": "2026-11",
+   "grade": "2",
+   "ids": [
+    "2-jp-16"
+   ],
+   "kind": "keep",
+   "title": "Plural \"foxes\" stays on hold",
+   "item": "Jeopardy: \"One fox, two ___\" (2026-11 batch, held)",
+   "before": "On hold since Nov 16.",
+   "after": "No change.",
+   "set": {},
+   "hold": [],
+   "release": [],
+   "why": "The Nov 30 grammar plan is verbs with similar meanings (Monday) and the articles a, an, the (Thursday-Friday). No plural nouns. The Dec 7 grammar plan is not posted.",
+   "plan": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Grammar 11/30 - 12/4, Thursday (session 9), Learning Target",
+    "quote": "Today I will identify articles in sentences."
+   },
+   "checks": [
+    "Check again when the Dec 7 plan is posted."
+   ],
+   "closerLook": false
+  }
+ ],
+ "newItems": [
+  {
+   "id": "K-fc-w3",
+   "grade": "K",
+   "game": "fourCorners",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "Which word means more than one leaf?",
+    "choices": [
+     "Leaves",
+     "Leaf",
+     "Tree",
+     "Root"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leaves means more than one leaf: one leaf, two leaves.",
+    "standard": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+     "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+    }
+   },
+   "checks": [
+    "New since Nov 22: the writing block now has a plural-nouns mini-lesson for tree stories (Day 14). The plan does not say which weekday Day 14 is, so this unlocks Friday Dec 4.",
+    "'Leaves' is an irregular plural (f to v). The plan lists it, but a teacher may prefer a plain -s plural first."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+    "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "K-jp-w2",
+   "grade": "K",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "One seed, two ___. What word do we say for more than one seed?",
+    "answer": "Seeds.",
+    "standard": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "teacherRead": true,
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+     "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+    }
+   },
+   "checks": [
+    "Plural nouns from the plan's Day 14 tree-story list (leaves, branches, roots, acorns, seeds). Week only, so it unlocks Friday Dec 4.",
+    "Teacher reads it aloud; the answer is the plural word."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+    "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 14",
+    "quote": "Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-sb-w7",
+   "grade": "1",
+   "game": "spellingBee",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "word": "could",
+    "clue": "I wish I ___ fly like a bird.",
+    "skill": "Super Words: could, great, said, would",
+    "category": "source-listed",
+    "picture": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+     "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+     "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+     "quote": "could, great, said, would"
+    }
+   },
+   "checks": [
+    "Copy of held Nov 16 item 1-sb-26 moved to the week the class plan actually teaches it; district-calendar evidence kept (district taught it Nov 16, the class is running behind).",
+    "Plan names the week only, so it unlocks Friday Dec 4 (Super Words test day)."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-sb-w8",
+   "grade": "1",
+   "game": "spellingBee",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "word": "great",
+    "clue": "Wow, you did a ___ job!",
+    "skill": "Super Words: could, great, said, would",
+    "category": "source-listed",
+    "picture": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+     "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+     "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+     "quote": "could, great, said, would"
+    }
+   },
+   "checks": [
+    "Copy of held Nov 16 item 1-sb-27 moved to the week the class plan actually teaches it; district-calendar evidence kept (district taught it Nov 16, the class is running behind).",
+    "Plan names the week only, so it unlocks Friday Dec 4 (Super Words test day)."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-sb-w9",
+   "grade": "1",
+   "game": "spellingBee",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "word": "said",
+    "clue": "“Hello!” Mom ___ when I came home.",
+    "skill": "Super Words: could, great, said, would",
+    "category": "source-listed",
+    "picture": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+     "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+     "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+     "quote": "could, great, said, would"
+    }
+   },
+   "checks": [
+    "Copy of held Nov 16 item 1-sb-28 moved to the week the class plan actually teaches it; district-calendar evidence kept (district taught it Nov 16, the class is running behind).",
+    "Plan names the week only, so it unlocks Friday Dec 4 (Super Words test day)."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-sb-w10",
+   "grade": "1",
+   "game": "spellingBee",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": false,
+   "item": {
+    "word": "would",
+    "clue": "___ you like some juice?",
+    "skill": "Super Words: could, great, said, would",
+    "category": "source-listed",
+    "picture": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+     "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+     "locator": "Nov 16–20; Monday 16; High-Frequency Words row",
+     "quote": "could, great, said, would"
+    }
+   },
+   "checks": [
+    "Copy of held Nov 16 item 1-sb-29 moved to the week the class plan actually teaches it; district-calendar evidence kept (district taught it Nov 16, the class is running behind).",
+    "Plan names the week only, so it unlocks Friday Dec 4 (Super Words test day)."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Vocabulary & Strategy",
+    "quote": "Super Words: would, great, could, said"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-sb-w11",
+   "grade": "1",
+   "game": "spellingBee",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "word": "kicked",
+    "clue": "Yesterday I ___ the ball across the field.",
+    "skill": "Ending -ed (action already happened)",
+    "category": "skill-practice",
+    "picture": null,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+     "quote": "Read and write words with ed and ing at the end of a word."
+    }
+   },
+   "checks": [
+    "New word for Thursday session 9 (-ed/-ing). Uses ck, which Grade 1 already learned.",
+    "The -ed in 'kicked' sounds like /t/; a teacher may prefer an -ed word like 'rested' or 'melted'."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+    "quote": "Read and write words with ed and ing at the end of a word."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-jp-w3",
+   "grade": "1",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "Add -ed to the word “pick.” What new word do you make?",
+    "answer": "Picked.",
+    "standard": "1.F.P.1-3",
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "teacherRead": true,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+     "quote": "Read and write words with ed and ing at the end of a word."
+    }
+   },
+   "checks": [
+    "New item for Thursday session 9 (-ed/-ing); pairs with last week's -ing item 'jump + -ing'."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Foundations, Thursday (session 9), Learning Targets",
+    "quote": "Read and write words with ed and ing at the end of a word."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "1-jp-w4",
+   "grade": "1",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "An octopus can change the color of its skin so a shark cannot see it. What do we call hiding like this?",
+    "answer": "Camouflage.",
+    "standard": "1.L.V.1-3",
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "teacherRead": true,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Thursday, I Do",
+     "quote": "Do a think aloud on an octopus changing colors to camouflage themselves from sharks."
+    }
+   },
+   "checks": [
+    "'camouflages' is a Writing vocabulary word this week; Thursday models an octopus changing colors to hide from sharks.",
+    "Camouflage items exist only for Grade 3; this is a new Grade 1 item."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Writing, Thursday, I Do",
+    "quote": "Do a think aloud on an octopus changing colors to camouflage themselves from sharks."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "1-jp-w5",
+   "grade": "1",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-02",
+   "review": "2027-01-02",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "How many arms does an octopus have?",
+    "answer": "Eight.",
+    "standard": "1.T.T.2",
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-02",
+    "teacherRead": true,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Wednesday, Learning Targets",
+     "quote": "Write a fact about an octopus."
+    }
+   },
+   "checks": [
+    "General-knowledge fact: an octopus has eight arms; the plan says to write a fact about an octopus but does not list the facts.",
+    "Nearby squid item also mentions eight arms; fine to play on a different day."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Writing, Wednesday, Learning Targets",
+    "quote": "Write a fact about an octopus."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "1-fc-w2",
+   "grade": "1",
+   "game": "fourCorners",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "The shell belongs to the crab. Which words show that?",
+    "choices": [
+     "the crabs",
+     "the crab's shell",
+     "the crab and shell",
+     "the shell is big"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adding ’s to crab shows the shell belongs to the crab.",
+    "standard": "1.L.GC.1-2",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Thursday, Learning Targets",
+     "quote": "Show who something belongs to."
+    },
+    "taughtOn": "2026-12-03",
+    "weekOf": "2026-11-30"
+   },
+   "checks": [
+    "Thursday Writing target is showing who something belongs to (possessive 's); the plan doesn't say how it is taught, so a teacher should check the wording."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+    "locator": "11/30 | Writing, Thursday, Learning Targets",
+    "quote": "Show who something belongs to."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-jp-w4",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "A writer ends a paragraph with one last sentence that sums up the main idea. What is that last sentence called?",
+    "answer": "A concluding statement (a conclusion).",
+    "standard": "K-12.P.EICC.4.g",
+    "teacherRead": true,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-04",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Writing 11/30 - 12/4, Friday, I do",
+     "quote": "Demonstrate how to write a clear concluding statement for the shared paragraph."
+    }
+   },
+   "checks": [
+    "Replaces 2026-12 item 2-jp-16 (weekOf Dec 14, same question). Only if c2-2-concluding-remove is approved."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Writing 11/30 - 12/4, Friday, We do",
+    "quote": "Discuss whether the paragraph has a clear ending."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-jp-w5",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "An author writes a book full of facts about how camels live in the desert. Is the author's main purpose to persuade, to inform, or to entertain?",
+    "answer": "To inform.",
+    "standard": "2.T.C.1.a",
+    "teacherRead": true,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Reading 11/30 - 12/4, Thursday (session 9), Learning Target",
+     "quote": "Today I will read a text fluently and use clues to identify the author's purpose and target audience."
+    }
+   },
+   "checks": [
+    "Replaces 2026-12 item 2-jp-11 (weekOf Dec 7, same question). Only if c2-2-purpose-remove is approved.",
+    "Standard 2.T.C.1.a is the plan's Thursday reading standard."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Reading 11/30 - 12/4, Thursday (session 9), Success Criteria",
+    "quote": "identify the author's purpose for writing the text."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-fc-w3",
+   "grade": "2",
+   "game": "fourCorners",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 1,
+    "question": "Which word correctly finishes the sentence: \"I saw ___ owl in the tree.\"",
+    "choices": [
+     "a",
+     "an",
+     "and",
+     "at"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use \"an\" before a word that starts with a vowel sound, like owl.",
+    "standard": "2.L.GC.1.11",
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria",
+     "quote": "identify the articles a, an, and the."
+    }
+   },
+   "checks": [
+    "\"the\" is left out of the choices on purpose, so only \"an\" is correct."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria",
+    "quote": "recognize which article makes sense in a sentence."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "2-jp-w6",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Literacy",
+   "showsUp": "2026-12-03",
+   "review": "2027-01-03",
+   "dayNamed": true,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "Finish the sentence with a cause-and-effect word: \"A camel stores fat in its hump, ___ it can go a long time without food.\"",
+    "answer": "So (also accept: and as a result / therefore).",
+    "standard": "K-2.L.GC.1",
+    "teacherRead": true,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-03",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Writing 11/30 - 12/4, Thursday, I do",
+     "quote": "Introduce cause-and-effect words: because, so, as a result, in order to, and therefore."
+    }
+   },
+   "checks": [
+    "General-knowledge fact: a camel's hump stores fat it can live on when food is scarce. Check the example sentence fits your class."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "Writing 11/30 - 12/4, Thursday, I do",
+    "quote": "Introduce cause-and-effect words: because, so, as a result, in order to, and therefore."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-jp-w7",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-01",
+   "review": "2027-01-01",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 2,
+    "question": "Long ago, the Muscogee (Creek) homelands in Georgia included parts of two of Georgia's regions. Name one of them.",
+    "answer": "The Piedmont or the Coastal Plain.",
+    "standard": "SS2G2.d",
+    "teacherRead": true,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-01",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "SS 11/30 - 12/4, Tuesday, I Do",
+     "quote": "Introduce historic Muscogee homelands in Georgia, including areas of the Piedmont and Coastal Plain."
+    }
+   },
+   "checks": [],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "SS 11/30 - 12/4, Tuesday, I Do",
+    "quote": "Introduce historic Muscogee homelands in Georgia, including areas of the Piedmont and Coastal Plain."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "2-fc-w4",
+   "grade": "2",
+   "game": "fourCorners",
+   "week": "2026-11-30",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-02",
+   "review": "2027-01-02",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 1,
+    "question": "Long ago, which materials did the Muscogee (Creek) people use to build their homes?",
+    "choices": [
+     "Wood, cane, and clay",
+     "Bricks and glass",
+     "Steel and concrete",
+     "Plastic and metal"
+    ],
+    "correctIndex": 0,
+    "explanation": "They used natural resources found nearby, like wood, river cane, and clay.",
+    "standard": "SS2H2",
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-02",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "SS 11/30 - 12/4, Wednesday, I Do",
+     "quote": "Use historical illustrations to teach how wood, cane, clay, and other materials were used to build homes."
+    }
+   },
+   "checks": [],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "SS 11/30 - 12/4, Wednesday, I Do",
+    "quote": "Use historical illustrations to teach how wood, cane, clay, and other materials were used to build homes."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "2-jp-w8",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-11-30",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-04",
+   "review": "2027-01-04",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 2,
+    "question": "Name one thing the Muscogee (Creek) people were known for doing well long ago.",
+    "answer": "Any one: farming, making pottery, building, or organizing their communities.",
+    "standard": "SS2H2",
+    "teacherRead": true,
+    "weekOf": "2026-11-30",
+    "taughtOn": "2026-12-04",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "SS 11/30 - 12/4, Friday, I Do",
+     "quote": "Discuss accomplishments in farming, pottery, community organization, and building."
+    }
+   },
+   "checks": [],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+    "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+    "locator": "SS 11/30 - 12/4, Friday, I Do",
+    "quote": "Discuss accomplishments in farming, pottery, community organization, and building."
+   },
+   "closerLook": false
+  },
+  {
+   "id": "2-jp-w9",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-12-07",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-07",
+   "review": "2027-01-07",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 1,
+    "question": "Long ago, many Cherokee communities lived in one general part of Georgia. Which part was it?",
+    "answer": "Northern Georgia (the mountains).",
+    "standard": "SS2G2.d",
+    "teacherRead": true,
+    "weekOf": "2026-12-07",
+    "taughtOn": "2026-12-07",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.7-12.11, Monday, I Do",
+     "quote": "Introduce the Cherokee and explain that their homelands included northern Georgia and areas beyond present-day Georgia."
+    }
+   },
+   "checks": [
+    "The class plan teaches Georgia’s First People now; the district Sci/SS doc puts this unit after break (Sequoyah in the Jan 25 week). The plan is the more specific source, but check with the team."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.7-12.11, Monday, I Do",
+    "quote": "Introduce the Cherokee and explain that their homelands included northern Georgia and areas beyond present-day Georgia."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-fc-w5",
+   "grade": "2",
+   "game": "fourCorners",
+   "week": "2026-12-07",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-08",
+   "review": "2027-01-08",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 1,
+    "question": "The Cherokee homelands in northern Georgia had lots of which natural features?",
+    "choices": [
+     "Mountains, forests, and rivers",
+     "Sandy beaches and ocean waves",
+     "Flat deserts with cactus",
+     "Glaciers and ice"
+    ],
+    "correctIndex": 0,
+    "explanation": "Northern Georgia has mountains, forests, valleys, and rivers.",
+    "standard": "SS2G2.d",
+    "weekOf": "2026-12-07",
+    "taughtOn": "2026-12-08",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.7-12.11, Tuesday, I Do",
+     "quote": "Teach about the northern regions, including mountains, forests, valleys, and rivers."
+    }
+   },
+   "checks": [
+    "The class plan teaches Georgia’s First People now; the district Sci/SS doc puts this unit after break (Sequoyah in the Jan 25 week). The plan is the more specific source, but check with the team."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.7-12.11, Tuesday, I Do",
+    "quote": "Teach about the northern regions, including mountains, forests, valleys, and rivers."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-fc-w6",
+   "grade": "2",
+   "game": "fourCorners",
+   "week": "2026-12-07",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-10",
+   "review": "2027-01-10",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 1,
+    "question": "Long ago, Cherokee people made which of these by hand to carry, cook, and store things?",
+    "choices": [
+     "Baskets and pottery",
+     "Plastic bags",
+     "Metal cans",
+     "Cardboard boxes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cherokee people wove baskets and made clay pottery from natural resources.",
+    "standard": "SS2H2",
+    "weekOf": "2026-12-07",
+    "taughtOn": "2026-12-10",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.7-12.11, Thursday, We Do",
+     "quote": "Examine images of historical Cherokee tools, pottery, and baskets. Predict their purposes."
+    }
+   },
+   "checks": [
+    "General-knowledge detail in the explanation (woven baskets, clay pots); the plan names tools, pottery, and baskets."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.7-12.11, Thursday, We Do",
+    "quote": "Examine images of historical Cherokee tools, pottery, and baskets. Predict their purposes."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-fc-w7",
+   "grade": "2",
+   "game": "fourCorners",
+   "week": "2026-12-14",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-15",
+   "review": "2027-01-15",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 2,
+    "question": "Sequoyah is famous in Georgia history for creating what?",
+    "choices": [
+     "A way to write the Cherokee language",
+     "The first map of Georgia",
+     "The city of Savannah",
+     "A new kind of corn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sequoyah created a writing system (syllabary) so Cherokee people could read and write their own language.",
+    "standard": "SS2H1.b",
+    "weekOf": "2026-12-14",
+    "taughtOn": "2026-12-15",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.14-12.18, Tuesday, I Do",
+     "quote": "Explain how Sequoyah developed a writing system for the Cherokee language."
+    }
+   },
+   "checks": [
+    "Same question as the Dec 7 item 2-fc-9 removed on Nov 22. The class now teaches Sequoyah's writing system on Tue Dec 15 (introduced briefly Fri Dec 11).",
+    "The class plan teaches Georgia’s First People now; the district Sci/SS doc puts this unit after break (Sequoyah in the Jan 25 week). The plan is the more specific source, but check with the team."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.14-12.18, Tuesday, I Do",
+    "quote": "Explain how Sequoyah developed a writing system for the Cherokee language."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-jp-w10",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-12-14",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-16",
+   "review": "2027-01-16",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 2,
+    "question": "New Echota was an important Cherokee town. In which state is New Echota located?",
+    "answer": "Georgia.",
+    "standard": "SS2G2.a",
+    "teacherRead": true,
+    "weekOf": "2026-12-14",
+    "taughtOn": "2026-12-16",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.14-12.18, Wednesday, We Do",
+     "quote": "Locate Tennessee, Alabama, Georgia, and New Echota on a map."
+    }
+   },
+   "checks": [
+    "General-knowledge fact: the plan asks this as the Wednesday exit ticket but doesn't write the answer. New Echota is in northwest Georgia, near Calhoun."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.14-12.18, CER Exit Ticket, Wednesday",
+    "quote": "In which state is New Echota located?"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "2-jp-w11",
+   "grade": "2",
+   "game": "jeopardy",
+   "week": "2026-12-14",
+   "subject": "Social Studies",
+   "showsUp": "2026-12-18",
+   "review": "2027-01-18",
+   "dayNamed": true,
+   "item": {
+    "subject": "Social Studies",
+    "difficulty": 3,
+    "question": "Sequoyah's writing system helped Cherokee people print their own newspaper. What was the newspaper called?",
+    "answer": "The Cherokee Phoenix.",
+    "standard": "SS2H1.b",
+    "teacherRead": true,
+    "weekOf": "2026-12-14",
+    "taughtOn": "2026-12-18",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 12.14-12.18, Friday, I Do",
+     "quote": "Introduce the Cherokee Phoenix newspaper and explain how the syllabary helped people read, write, and share information."
+    }
+   },
+   "checks": [
+    "Same district conflict as the other Sequoyah items (district puts Sequoyah in the Jan 25 week); the newspaper fact may go beyond what the plan states."
+   ],
+   "batch": "2026-12",
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.14-12.18, Friday, I Do",
+    "quote": "Introduce the Cherokee Phoenix newspaper and explain how the syllabary helped people read, write, and share information."
+   },
+   "closerLook": true
+  },
+  {
+   "id": "5-sb-w1",
+   "grade": "5",
+   "game": "spellingBee",
+   "batch": "2026-12",
+   "week": "2026-12-07",
+   "subject": "Literacy",
+   "showsUp": "2026-12-11",
+   "review": "2027-01-11",
+   "dayNamed": false,
+   "item": {
+    "word": "flashback",
+    "clue": "A part of a story that jumps back in time to show something that happened earlier.",
+    "skill": "Reading: Unit 3 vocabulary (story structure)",
+    "category": "skill-practice",
+    "picture": null,
+    "weekOf": "2026-12-07",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+     "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+     "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+    }
+   },
+   "checks": [
+    "Date is a guess: the unit organizer lists this vocabulary for Unit 3 Module 3 (Sessions 17-25, Session 25 is the unit assessment) but does not say which session teaches it.",
+    "The Nov 16 week covered Sessions 15-18 and its plan said district pacing needs adjustment; no ELA tab exists yet for Nov 30 or Dec 7, so the week of Dec 7 (unlocks Fri Dec 11) is used to stay safe.",
+    "Teacher should eyeball: if the class has not reached this by Dec 11, hold it.",
+    "Not in any of our banks yet (checked spelling, Jeopardy and Four Corners)."
+   ],
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+    "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "5-jp-w1",
+   "grade": "5",
+   "game": "jeopardy",
+   "batch": "2026-12",
+   "week": "2026-12-07",
+   "subject": "Literacy",
+   "showsUp": "2026-12-11",
+   "review": "2027-01-11",
+   "dayNamed": false,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "A story is about a grown woman, but in the middle the author suddenly shows a scene from when she was a little girl. What do we call a scene that jumps back to an earlier time?",
+    "answer": "A flashback.",
+    "standard": null,
+    "teacherRead": false,
+    "weekOf": "2026-12-07",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+     "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+     "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+    }
+   },
+   "checks": [
+    "Date is a guess: the unit organizer lists this vocabulary for Unit 3 Module 3 (Sessions 17-25, Session 25 is the unit assessment) but does not say which session teaches it.",
+    "The Nov 16 week covered Sessions 15-18 and its plan said district pacing needs adjustment; no ELA tab exists yet for Nov 30 or Dec 7, so the week of Dec 7 (unlocks Fri Dec 11) is used to stay safe.",
+    "Teacher should eyeball: if the class has not reached this by Dec 11, hold it.",
+    "General-knowledge definition of flashback; the plan names the word but gives no definition."
+   ],
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+    "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+   },
+   "closerLook": true
+  },
+  {
+   "id": "5-fc-w1",
+   "grade": "5",
+   "game": "fourCorners",
+   "batch": "2026-12",
+   "week": "2026-12-07",
+   "subject": "Literacy",
+   "showsUp": "2026-12-11",
+   "review": "2027-01-11",
+   "dayNamed": false,
+   "item": {
+    "subject": "Literacy",
+    "difficulty": 2,
+    "question": "Which prefix turns the word \"legal\" into a word that means \"not legal\"?",
+    "choices": [
+     "il-",
+     "re-",
+     "pre-",
+     "ir-"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il- means \"not,\" so illegal means not legal. Ir- also means \"not,\" but it goes before words that start with r, like irregular.",
+    "standard": null,
+    "weekOf": "2026-12-07",
+    "taughtOn": null,
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+     "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+     "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+     "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+    }
+   },
+   "checks": [
+    "Date is a guess: the unit organizer lists this vocabulary for Unit 3 Module 3 (Sessions 17-25, Session 25 is the unit assessment) but does not say which session teaches it.",
+    "The Nov 16 week covered Sessions 15-18 and its plan said district pacing needs adjustment; no ELA tab exists yet for Nov 30 or Dec 7, so the week of Dec 7 (unlocks Fri Dec 11) is used to stay safe.",
+    "Teacher should eyeball: if the class has not reached this by Dec 11, hold it.",
+    "The unit assessment covers roots/prefixes; the il-/ir- spelling rule in the explanation is general knowledge.",
+    "No il-/ir- prefix item exists in our banks."
+   ],
+   "plan": "confirmed",
+   "planEvidence": {
+    "sourceTitle": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+    "quote": "Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;"
+   },
+   "closerLook": true
+  }
+ ],
+ "snapshots": [
+  {
+   "path": "content/sources/lesson-plans/sweetwater-1X7_R3JE9U-2026-11-30-r1129.json",
+   "url": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+   "title": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[11/30 Phonics/Writing | Phonics, Weekly Sight Words] which, their, said, if, do, will (Review)\n[11/30 Phonics/Writing | Phonics, To do for the week, Monday] Monday:  Letter U  unit 3 session 8 pages 45-49\n[11/30 Phonics/Writing | Phonics, To do for the week, Tuesday] Tuesday:  Letter U Unit 3 session 9  pages 50-54\n[11/30 Phonics/Writing | Phonics, To do for the week, Wednesday] Wednesday- Review (updated ela, not a session for today)\n[11/30 Phonics/Writing | Phonics, To do for the week, Thursday] Thursday- Letter U  unit 3 session 11 pages 59-62\n[11/30 Phonics/Writing | Phonics, To do for the week, Friday] Friday-   Letter U unit 3 session 12 pages 66-70\n[11/30 Phonics/Writing | Writing, Lesson Title] Unit 3,  Sessions 11-15\n[11/30 Phonics/Writing | Writing, Teacher to do, Day 12] Day 12 ( Life Cycle Read 1): Model noticing how sequence words move the story of a tree's life forward.\n[11/30 Phonics/Writing | Writing, Teacher to do, Day 14] Mini-lesson on plural nouns in tree stories: leaves, branches, roots, acorns, seeds."
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-1YcVXbDTUr-2026-11-30-r1129.json",
+   "url": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+   "title": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[11/30 | Foundations, Lesson Title] Foundational Skills-  Unit 3 sessions 6-10\n[11/30 | Foundations, Wednesday (Session 8), Learning Targets] Read and write words with sn and sw.\n[11/30 | Foundations, Thursday (session 9), Learning Targets] Read and write words with sn and sw.\n[11/30 | Foundations, Thursday (session 9), Learning Targets] Read and write words with ed and ing at the end of a word.\n[11/30 | Foundations, Friday (session 10), Learning Targets] Write my super words correctly.\n[11/30 | Foundations, Friday (session 10), Retrieval Activator Strategy] None-Test Day\n[11/30 | Foundations, Vocabulary & Strategy] Super Words: would, great, could, said\n[11/30 | Writing, Monday, I Do] Model writing/drawing the food chain\n[11/30 | Writing, Tuesday, Learning Targets] I can use words like isn’t and can’t in my sentences.\n[11/30 | Writing, Tuesday, I Do] Model gathering words say: squids have tubed shaped bodies. They have two fins. One on each side.\n[11/30 | Writing, Wednesday, Learning Targets] Write a fact about an octopus.\n[11/30 | Writing, Thursday, Learning Targets] Show who something belongs to.\n[11/30 | Writing, Thursday, I Do] Do a think aloud on an octopus changing colors to camouflage themselves from sharks.\n[11/30 | Writing, Vocabulary & Strategy] Octopus, squid, protects, camouflages\n[11/30 | Science, Learning Target] Identify the seasons.(Wed-Thurs)"
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-14DeMn70_o-2026-11-30-r1129.json",
+   "url": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+   "title": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[Phonics 11/30 - 12/4, Lesson #/Title] Magnetic Foundational Skills - Unit 3: Sessions 6-10 Heggerty - Week 15\n[Reading 11/30 - 12/4, Thursday (session 9), Learning Target] Today I will read a text fluently and use clues to identify the author's purpose and target audience.\n[Reading 11/30 - 12/4, Thursday (session 9), Success Criteria] identify the author's purpose for writing the text.\n[Grammar 11/30 - 12/4, Thursday (session 9), Learning Target] Today I will identify articles in sentences.\n[Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria] identify the articles a, an, and the.\n[Grammar 11/30 - 12/4, Thursday (session 9), Success Criteria] recognize which article makes sense in a sentence.\n[Writing 11/30 - 12/4, Thursday, I do] Introduce cause-and-effect words: because, so, as a result, in order to, and therefore.\n[Writing 11/30 - 12/4, Friday, I do] Demonstrate how to write a clear concluding statement for the shared paragraph.\n[Writing 11/30 - 12/4, Friday, We do] Discuss whether the paragraph has a clear ending.\n[Math 11/30 - 12/4, Whole Group Instruction, Tuesday] Tuesday: Lesson 10 (Solving Word Problems Involving Money) review\n[Math 11/30 - 12/4, Whole Group Instruction, Wednesday] Wednesday: Lesson 11 (Tell and Write Time) review\n[Math 11/30 - 12/4, Success Criteria] find how many minutes passed between a start and end time.\n[SS 11/30 - 12/4, Lesson #/Title] Unit 3: Georgia’s First People (Muscogee Creek people)\n[SS 11/30 - 12/4, Monday, I Do] Introduce Indigenous people and explain that the Muscogee and Cherokee lived in the area now called Georgia long before it became a state.\n[SS 11/30 - 12/4, Tuesday, I Do] Introduce historic Muscogee homelands in Georgia, including areas of the Piedmont and Coastal Plain.\n[SS 11/30 - 12/4, Wednesday, I Do] Use historical illustrations to teach how wood, cane, clay, and other materials were used to build homes.\n[SS 11/30 - 12/4, Friday, I Do] Discuss accomplishments in farming, pottery, community organization, and building."
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1129.json",
+   "url": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "title": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[SS 12.7-12.11, Lesson#/Title] Unit 3: Georgia’s First People (Cherokee People)\n[SS 12.7-12.11, Monday, I Do] Introduce the Cherokee and explain that their homelands included northern Georgia and areas beyond present-day Georgia.\n[SS 12.7-12.11, Tuesday, I Do] Teach about the northern regions, including mountains, forests, valleys, and rivers.\n[SS 12.7-12.11, Thursday, We Do] Examine images of historical Cherokee tools, pottery, and baskets. Predict their purposes.\n[SS 12.7-12.11, Friday, I Do] Introduce accomplishments in farming, basketry, government, and written communication. Briefly introduce Sequoyah."
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1129.json",
+   "url": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "title": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[SS 12.14-12.18, Lesson#/Title] Unit 3: Georgia’s First People (Sequoyah and his contributions)\n[SS 12.14-12.18, Tuesday, I Do] Explain how Sequoyah developed a writing system for the Cherokee language.\n[SS 12.14-12.18, Wednesday, We Do] Locate Tennessee, Alabama, Georgia, and New Echota on a map.\n[SS 12.14-12.18, CER Exit Ticket, Wednesday] In which state is New Echota located?\n[SS 12.14-12.18, Friday, I Do] Introduce the Cherokee Phoenix newspaper and explain how the syllabary helped people read, write, and share information."
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2027-01-04-r1129.json",
+   "url": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+   "title": "Sweetwater Grade 2 lesson plan, week of Jan 4",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[SS 1.4-1.8, Lesson#/Title] Unit 3: Georgia’s First People (Comparing Then and Now)\n[SS 1.4-1.8, Monday, I Do] Review the locations, homes, tools, food, and accomplishments of both cultures."
+  },
+  {
+   "path": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-07-r1129.json",
+   "url": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+   "title": "Sweetwater Grade 5 lesson plan, week of Dec 7",
+   "retrievedAt": "2026-11-29",
+   "scope": "Excerpts only: lesson-content lines ClassThread items cite. No names, rosters, small-group links or student information.",
+   "content": "[ELA-Unit 3 tab (team unit organizer) | Grade / subject] Unit 3 Resource: Magnetic Literacy /Unit 3: Module 3 (Sessions 17–25)\n[ELA-Unit 3 tab (team unit organizer) | header] Unit begins: Nov. 16th\n[ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Priority learning and assessment evidence] Unit 3 Assessment (Session 25): Text evidence, inferences, personification, POV/perspective, character/setting comparison, and roots/prefixes.\n[ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build] Vocab: Flashback, mood, personification, perspective, direct quote; prefixes il-, ir-; root mem;\n[wk 11/16-11/20 | ELA, Lesson#/Title] Magnetic Unit 3/ Module 2 Assessment Session 15-18\n[wk 11/16-11/20 | ELA] District pacing:  No, adjustment needed"
+  }
+ ],
+ "planChecks": {
+  "2026-12": {
+   "K-sb-0": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Thursday",
+     "quote": "Thursday- Letter U  unit 3 session 11 pages 59-62"
+    }
+   },
+   "K-sb-1": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Thursday",
+     "quote": "Thursday- Letter U  unit 3 session 11 pages 59-62"
+    }
+   },
+   "K-sb-3": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Phonics, To do for the week, Thursday",
+     "quote": "Thursday- Letter U  unit 3 session 11 pages 59-62"
+    }
+   },
+   "K-jp-0": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 12",
+     "quote": "Day 12 ( Life Cycle Read 1): Model noticing how sequence words move the story of a tree's life forward."
+    }
+   },
+   "K-fc-3": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Kindergarten lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1X7_R3JE9U6waf09daz9au-Xwh8O683jAJxLZQTBQWP8/edit",
+     "locator": "11/30 Phonics/Writing | Writing, Teacher to do, Day 12",
+     "quote": "Day 12 ( Life Cycle Read 1): Model noticing how sequence words move the story of a tree's life forward."
+    }
+   },
+   "1-jp-1": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Tuesday, I Do",
+     "quote": "Model gathering words say: squids have tubed shaped bodies. They have two fins. One on each side."
+    }
+   },
+   "1-fc-3": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Monday, I Do",
+     "quote": "Model writing/drawing the food chain"
+    }
+   },
+   "1-jp-2": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Writing, Tuesday, Learning Targets",
+     "quote": "I can use words like isn’t and can’t in my sentences."
+    }
+   },
+   "1-jp-5": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Science, Learning Target",
+     "quote": "Identify the seasons.(Wed-Thurs)"
+    }
+   },
+   "1-fc-4": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Science, Learning Target",
+     "quote": "Identify the seasons.(Wed-Thurs)"
+    }
+   },
+   "1-sb-5": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 1 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/1YcVXbDTUrtpFAdddFUIukxvAf7Un_ZkR2nVAc4s0xFY/edit",
+     "locator": "11/30 | Foundations, Wednesday (Session 8), Learning Targets",
+     "quote": "Read and write words with sn and sw."
+    }
+   },
+   "2-jp-6": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "SS 11/30 - 12/4, Monday, I Do",
+     "quote": "Introduce Indigenous people and explain that the Muscogee and Cherokee lived in the area now called Georgia long before it became a state."
+    }
+   },
+   "2-jp-5": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Math 11/30 - 12/4, Whole Group Instruction, Tuesday",
+     "quote": "Tuesday: Lesson 10 (Solving Word Problems Involving Money) review"
+    }
+   },
+   "2-jp-4": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Nov 30",
+     "sourceUrl": "https://docs.google.com/document/d/14DeMn70_o-tEf0GSL-UDUZHQABvE8uDsZ3uZaYAB1NM/edit",
+     "locator": "Math 11/30 - 12/4, Success Criteria",
+     "quote": "find how many minutes passed between a start and end time."
+    }
+   }
+  },
+  "2027-01": {
+   "2-fc-4": {
+    "verdict": "confirmed",
+    "checkedOn": "2026-11-29",
+    "evidence": {
+     "sourceTitle": "Sweetwater Grade 2 lesson plan, week of Jan 4",
+     "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+     "locator": "SS 1.4-1.8, Monday, I Do",
+     "quote": "Review the locations, homes, tools, food, and accomplishments of both cultures."
+    }
+   }
+  }
+ },
+ "kPhotos": [
+  "No new Kindergarten words this week. The two new Kindergarten items (plural nouns) need no pictures."
+ ]
+}
