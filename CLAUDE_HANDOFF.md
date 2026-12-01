@@ -1,10 +1,26 @@
 # CurricuPlay (ClassThread) — handoff to Claude Code
 
-Last updated November 30, 2026: the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
+Last updated December 1, 2026: the multi-segment API routing fix is live on `main` (db3d991, released Nov 30). Before that: the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
 
 **Release flow (applies to every change):** work on a feature branch, push it for a GitHub/Vercel Preview, let Trace check the Preview, then fast-forward `main`. **A merge to `main` is a production release.** Never merge, force-push, or promote to production without Trace's explicit approval for that specific change. Approval for one release does not carry over to the next. Do not change other games' behavior, existing storage keys, security settings, or anything in FantasyEdge or Sideline Creator unless asked.
 
 Games are public at `/games/*` with no login: Quick Check, Jeopardy, Four Corners, Spelling Bee, and State Lingo Bingo. The Quick Check, State Lingo Bingo and paced content batch sections come first below. The Four Corners sections after it are the September 17 handoff, kept as written; their branch and test-count details are historical.
+
+## Hosted API routing fix (released Nov 30, 2026; `main` at db3d991)
+
+**Bug:** on classthread.app, Vercel returned its own `404 NOT_FOUND` for every API path with more than one segment (`/api/auth/email`, `/api/auth/google`, `/api/auth/verify`, `/api/auth/callback`, `/api/lessons/x`, …) before the request reached `api/[...path].ts`. Single-segment paths (`/api/session`, `/api/foundation`, `/api/auth`) worked. Plain (non-Next.js) Vercel functions treat `[...path]` as **one** segment, not a catch-all. Email and Google sign-in, and every lesson route, were unreachable in production.
+
+**Fix:** `vercel.json` rewrites `/api/(.*)` to `/api/[...path]`, listed **before** the app fallback rewrite. No server code changed. The function still sees the original request path and query in `req.url` (checked on a throwaway Preview that echoed `req.url`: `/api/lessons/x/versions` and `/api/auth/callback?code=abc` arrived unchanged), so `server/app.ts` routes as before.
+
+**Test:** `tests/api-runtime.spec.ts` checks that every multi-segment path is caught by that rewrite first (and `/classroom` still falls back to `index.html`), that `api/` holds only `[...path].ts`, and runs those paths through the built handler in plain Node. It fails against the old `vercel.json`.
+
+**Verified on production after release:** `/api/session` → 200 `configured: true`; GET `/api/auth/email` and `/api/lessons/x` → 401 app JSON ("Please sign in…"); POST `/api/auth/email` without an Origin header → 403 app JSON. GET on a POST-only route returns 401 because unmatched GETs fall through to the sign-in check (existing behavior).
+
+**Notes for later work:**
+- If another function file is ever added under `api/`, give it a rewrite that comes before the `/api/(.*)` rule, or the catch-all will swallow it (the test will fail until the test is updated too).
+- Production now has sign-in configured; Preview deployments still report `configured: false`, so on a Preview every API route except `/api/session` returns the same 503. To check routing on a Preview, look for the app's JSON rather than Vercel's `NOT_FOUND`.
+- `vercel deploy` from the CLI is refused for this project ("Not authorized"); Previews come from pushing a branch to GitHub. Protected Previews can be fetched with `vercel curl <path> --deployment <url>`.
+- Full suite at release: 383 passed, with only the two known slow timeouts (`content.spec.ts:16`, `trial.spec.ts:7`). On the first run `spelling-bee-classroom.spec.ts:20` ("2: classroom walkthrough…") also timed out once; it passed alone on the branch and on `main`, and on the full rerun. Treat it as possibly load-sensitive.
 
 ## Split It! Phase 1 (Preview Nov 24, 2026; on `main` since 2263b02)
 
