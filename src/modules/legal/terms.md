@@ -1,6 +1,6 @@
 ## Terms of Use
 
-**Last updated: November 30, 2026**
+**Last updated: December 1, 2026**
 
 These terms are an agreement between you and ClassThread for using classthread.app. By using ClassThread, you agree to them. Questions: **support@classthread.app**.
 

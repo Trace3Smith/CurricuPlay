@@ -27,7 +27,7 @@ for (const [name, title] of [['privacy', 'Privacy Policy'], ['terms', 'Terms of 
       await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible();
       await expect(page).toHaveTitle(`${title} · ClassThread`);
       // "Last updated" is at the top, straight under the title.
-      await expect(article.locator('h1 + p')).toHaveText('Last updated: November 30, 2026');
+      await expect(article.locator('h1 + p')).toHaveText('Last updated: December 1, 2026');
       const text = (await article.innerText()).replace(/\s+/g, ' ');
       for (const line of source(name).split('\n').map(plain).filter(Boolean)) expect(text, line).toContain(line.replace(/\s+/g, ' '));
       await expectFooter(page, article.getByRole('navigation', { name: 'Legal' }));

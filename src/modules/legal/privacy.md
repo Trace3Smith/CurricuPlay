@@ -1,6 +1,6 @@
 ## Privacy Policy
 
-**Last updated: November 30, 2026**
+**Last updated: December 1, 2026**
 
 ClassThread ("we," "us") runs classthread.app, a planning and classroom-games website for teachers. This policy explains what information we collect, how we use it, and the choices you have. Questions: **support@classthread.app**.
 
