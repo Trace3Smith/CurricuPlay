@@ -3,6 +3,7 @@ import { Link, Navigate, useSearchParams } from 'react-router-dom';
 import { api } from '../../app/api';
 import { useFoundation } from '../../app/FoundationProvider';
 import { safeReturnPath } from '../../../shared/contracts/foundation';
+import { LegalFooter } from '../legal/LegalPage';
 
 export default function SignIn() {
   const { session, loading, reload } = useFoundation();
@@ -49,5 +50,6 @@ export default function SignIn() {
       <p className="ct-small">Email codes also restore access to your existing account. Sign-in connects your identity only. Drive, email, and calendar access are separate.</p>
     </div>
     <Link className="ct-text-link" to="/games">Open Games on this device →</Link>
+    <LegalFooter />
   </section>;
 }

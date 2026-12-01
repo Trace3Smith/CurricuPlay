@@ -4,11 +4,12 @@ import { useFoundation } from './FoundationProvider';
 import './class-thread.css';
 
 const links = [['My Classroom', '/classroom', '⌂'], ['Plan', '/plan', '▤'], ['Teach', '/teach', '◷'], ['Games', '/games', '◇'], ['Assess', '/assess', '✓'], ['Manage', '/manage', '☷'], ['Create', '/create', '+'], ['Resources', '/resources', '▧'], ['Evidence', '/evidence', '◎'], ['Calendar', '/calendar', '▦']];
+const legalTitles: Record<string, string> = { '/privacy': 'Privacy Policy', '/terms': 'Terms of Use' };
 export default function Shell() {
   const { session, data, busy, error, notice, reload, mutate, signOut } = useFoundation();
   const location = useLocation();
   useEffect(() => { document.documentElement.dataset.surface = 'classroom'; }, []);
-  useEffect(() => { document.title = `${links.find(([, path]) => location.pathname.startsWith(path))?.[0] ?? 'Welcome'} · ClassThread`; }, [location.pathname]);
+  useEffect(() => { document.title = `${legalTitles[location.pathname] ?? links.find(([, path]) => location.pathname.startsWith(path))?.[0] ?? 'Welcome'} · ClassThread`; }, [location.pathname]);
   const selectedYear = data?.profile.selectedSchoolYearId ?? '';
   return <div className="ct">
     <a className="ct-skip" href="#classroom-content">Skip to content</a>

@@ -240,3 +240,14 @@ html[data-surface="classroom"] body{margin:0;background:var(--ds-background);col
 .ct-panel form>fieldset>.ct-button{margin-top:18px}
 @media(max-width:900px){.ct-resource-attachments{grid-template-columns:1fr}.ct-page-heading:has(.ct-inline-actions){align-items:flex-start;flex-direction:column}.ct-lesson-editor .ct-inline-actions{gap:14px;align-items:center}}
 .ct-bottom-actions{display:flex;flex-wrap:wrap;gap:var(--ds-space-md);justify-content:flex-end}
+.ct-legal{max-width:760px;margin:var(--ds-space-lg) auto var(--ds-space-xxl)}
+.ct-legal h1{margin-bottom:var(--ds-space-sm)}
+.ct-legal .ct-legal-updated{font-weight:700;color:var(--ds-on-background);margin-bottom:var(--ds-space-lg)}
+.ct-legal h2{margin:var(--ds-space-xl) 0 var(--ds-space-sm)}
+.ct-legal h3{margin:var(--ds-space-lg) 0 var(--ds-space-sm)}
+.ct-legal :is(p,li){font-size:var(--ds-body-md-size);line-height:var(--ds-body-md-line);color:var(--ds-on-background)}
+.ct-legal p{margin:var(--ds-space-sm) 0}
+.ct-legal ul{margin:var(--ds-space-sm) 0;padding-left:var(--ds-space-lg)}
+.ct-legal li+li{margin-top:var(--ds-space-xs)}
+.ct-legal-footer{margin-top:var(--ds-space-xl);padding-top:var(--ds-space-md);border-top:2px solid var(--ds-surface-muted);font-size:var(--ds-body-md-size);color:var(--ds-text-muted)}
+.ct-legal-footer a{display:inline-block;padding:var(--ds-space-sm) 0;font-weight:700;text-decoration:underline}

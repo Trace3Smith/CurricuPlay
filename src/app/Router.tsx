@@ -11,6 +11,7 @@ import AnswerKeyRoute from '../games/state-lingo-bingo/AnswerKeyRoute';
 import Resources from '../modules/resources/Resources';
 import ResourceDetail from '../modules/resources/ResourceDetail';
 import Plan from '../modules/lessons/Plan';
+import LegalPage from '../modules/legal/LegalPage';
 
 function Protected() {
   const { loading, session, data, error } = useFoundation();
@@ -35,6 +36,8 @@ export default function ClassThreadRouter() {
     <Route path="/games/*" element={<GamesEntry />} />
     <Route element={<FoundationProvider><Shell /></FoundationProvider>}>
       <Route path="/sign-in" element={<SignIn />} />
+      <Route path="/privacy" element={<LegalPage document="privacy" />} />
+      <Route path="/terms" element={<LegalPage document="terms" />} />
       <Route element={<Protected />}>
         <Route path="/classroom" element={<MyClassroom />} />
         <Route path="/manage" element={<Manage />} />

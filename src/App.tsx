@@ -16,6 +16,7 @@ import { categories, tiles, isBoardEligible } from './games/jeopardy/board';
 import { readLastOpened, spotlightGame, type HubGame } from './games/lastOpened';
 import './games/board-mode.css';
 import './games-hub.css';
+import { LegalFooter } from './modules/legal/LegalPage';
 import './games/jeopardy/jeopardy.css';
 // Current + Review boards fill each subject from Current first, then Review. Saved legacy boards keep their range.
 const boardSlots = (base: Pick<Filters, 'grade' | 'range' | 'asOf' | 'unused'>) => tiles.map(t => ({ id: t.id,
@@ -117,7 +118,7 @@ export default function App({ gamePath, reviewDirect, onNavigate, onExit, onBack
       <button className="review-entry" data-testid="open-scoreboard" onClick={() => onNavigate('/games/scoreboard')}>Teaching tools · Scoreboard</button>
       <button className="review-entry" onClick={() => onNavigate('/games/review', true)}>Teacher tools · Question Review</button>
       <button className="review-entry" onClick={onBackup}>Export browser Games data</button>{preservationNotice && <p role="status" className="content-notice">{preservationNotice}</p>}
-      <div className="home-note">Made for shared screens & curious minds.<span>Grades K–5 · Teacher-led play</span></div>
+      <div className="home-note">Made for shared screens & curious minds.<span>Grades K–5 · Teacher-led play</span><LegalFooter className="hub-legal" /></div>
       {(!bank.questions.length || questions.every(q => q.reviewStatus !== 'approved')) && <p className="content-notice" role="status">{bank.errors.length ? `Question bank needs correction: ${bank.errors.join(' ')}` : bank.questions.length ? `${bank.questions.length} generated questions await teacher review. The pacing guide is imported; use Question Review to approve questions and enable play.` : 'No approved local questions are available. Add reviewed curriculum-backed questions to enable play.'}</p>}
     </main>}
     {screen === 'setup' && <main className="setup">

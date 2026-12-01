@@ -30,10 +30,14 @@
 .app.hub .slb-home-art{width:calc(130 * var(--u));gap:calc(7 * var(--u))}
 .app.hub .slb-home-art i{height:calc(28 * var(--u));background:var(--ds-on-board)}.app.hub .slb-home-art i:nth-child(odd){background:var(--ds-secondary)}.app.hub .slb-home-art i:nth-child(5){background:var(--ds-highlight)}
 .app.hub .review-entry{margin:calc(32 * var(--u)) max(16px,calc(24 * var(--u))) 0 0}
-.app.hub .home>.home-note{flex:1 1 auto;margin-top:calc(32 * var(--u));flex-direction:column;align-items:flex-end;text-align:right;gap:0;font-size:var(--board-text);line-height:1.2;color:var(--ds-on-board)}
+.app.hub .home>.home-note{flex:1 1 auto;margin-top:calc(32 * var(--u));flex-direction:column;align-items:flex-end;text-align:right;gap:0;font-size:var(--board-text);line-height:1.05;color:var(--ds-on-board)}
 @media(prefers-reduced-motion:no-preference){.app.hub .play-tag{transition:background-color .15s,border-color .15s,color .15s}}
 @media(max-width:900px){.app.hub .game-cards{grid-template-columns:1fr 1fr}.app.hub .home>.home-note{flex-basis:100%;align-items:flex-start;text-align:left;margin-top:calc(24 * var(--u))}}
 @media(max-width:560px){.app.hub .game-cards{grid-template-columns:1fr}}
 .app.hub .si-home-art{display:inline-flex;align-items:center;gap:calc(10 * var(--u));font-family:var(--ds-font-board);font-size:calc(52 * var(--u));line-height:1}
 .app.hub .si-home-art b{padding:calc(4 * var(--u)) calc(10 * var(--u));border-bottom:calc(6 * var(--u)) solid var(--ds-highlight);color:var(--ds-on-board)}
 .app.hub .si-home-art i{width:calc(8 * var(--u));height:calc(72 * var(--u));border-radius:999px;background:var(--ds-on-board)}
+/* Privacy · Terms · support address: a third line of the home note, so the hub stays one screen tall.
+   The note's line-height (1.05) keeps its three lines within the 88px tool-button row beside them. */
+.app.hub .hub-legal a{color:var(--ds-on-board);font-weight:700;text-decoration:underline;text-underline-offset:.15em}
+.app.hub .hub-legal a:focus-visible{outline:3px solid var(--ds-highlight);outline-offset:3px}
