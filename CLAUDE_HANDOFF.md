@@ -1,10 +1,26 @@
 # CurricuPlay (ClassThread) — handoff to Claude Code
 
-Last updated December 1, 2026: the multi-segment API routing fix is live on `main` (db3d991, released Nov 30). Before that: the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
+Last updated December 1, 2026: the public Privacy and Terms pages are live on `main` (ca09fae, released Dec 1). Before that: the multi-segment API routing fix (db3d991, released Nov 30); the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
 
 **Release flow (applies to every change):** work on a feature branch, push it for a GitHub/Vercel Preview, let Trace check the Preview, then fast-forward `main`. **A merge to `main` is a production release.** Never merge, force-push, or promote to production without Trace's explicit approval for that specific change. Approval for one release does not carry over to the next. Do not change other games' behavior, existing storage keys, security settings, or anything in FantasyEdge or Sideline Creator unless asked.
 
 Games are public at `/games/*` with no login: Quick Check, Jeopardy, Four Corners, Spelling Bee, and State Lingo Bingo. The Quick Check, State Lingo Bingo and paced content batch sections come first below. The Four Corners sections after it are the September 17 handoff, kept as written; their branch and test-count details are historical.
+
+## Privacy and Terms pages (released Dec 1, 2026; `main` at ca09fae)
+
+**What:** public `/privacy` and `/terms` pages (Google's OAuth review reads them signed out), plus a **Privacy · Terms · support@classthread.app** footer on the sign-in page and the Games hub.
+
+- **Text:** `src/modules/legal/privacy.md` and `terms.md`, copied from `classthread-legal-pages-2026-11-30.md` with three wording fixes Trace approved Dec 1 so the policy matches the code: Supabase Auth keeps the Google name and picture; a third short-lived sign-in (PKCE) cookie; the app can update but not remove entries, so removal is by email. To change wording, edit the `.md` files only.
+- **Code:** `src/modules/legal/LegalPage.tsx` renders the Markdown (`##` → h1, `###` → h2, a bold-only line → h3, the `**Last updated: …**` line → `.ct-legal-updated` under the title, `- ` bullets, the support address as a mailto link) and exports `LegalFooter`. Routes sit in `src/app/Router.tsx` inside the Shell but outside `Protected`; `Shell.tsx` sets the tab titles "Privacy Policy · ClassThread" / "Terms of Use · ClassThread".
+- **Games hub:** the footer is a third line of the home note (`.hub-legal`, line-height 1.05) so the hub still fits one screen at 1920×1080, 1536×864 and 1280×720.
+
+**Test:** `tests/legal-pages.spec.ts` loads both pages signed out with sign-in configured and not, checks every line of the `.md` text appears, the "Last updated" line sits straight under the title, the footer links on sign-in and on the hub at all three screen sizes (no scrolling), the three Dec 1 corrections, and that the code still matches what the policy says (Google scopes `openid email profile`, the `classthread-auth` and `classthread-next` cookies, the 2 MB upload limit, no third-party scripts in `index.html`).
+
+**Verified on production after release (Dec 1):** `/privacy` and `/terms` load signed out with their titles and "Last updated: November 30, 2026"; the footer shows on both pages, on `/sign-in` and on `/games`.
+
+**Notes for later work:**
+- If the Google scopes, cookie names or upload limit change, update the Privacy Policy in the same change; the test will fail until you do.
+- Changing the "Last updated" date means editing both `.md` files and the expected text in `tests/legal-pages.spec.ts`.
 
 ## Hosted API routing fix (released Nov 30, 2026; `main` at db3d991)
 
