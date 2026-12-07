@@ -9,7 +9,8 @@ import { SPLIT_IT_KEY } from './keys';
 /**
  * Split It!: a team at the Smart Board underlines every vowel, checks, reads the notes (silent e, vowel teams,
  * consonant + le, y), draws the syllable lines, checks, then hears each syllable and the whole word.
- * Words come from src/data/split-it-words.json (drawn from the live 2026-27-decoding batch). A word is playable
+ * Words come from src/data/split-it-words.json (the live 2026-27-decoding batch, then the literacy coach's Word of
+ * the Day slides, Dec 4, 2026). A word is playable
  * from its unlock date. Order, no-repeats, Back / End / Keep going and history follow Quick Check.
  */
 export { SPLIT_IT_KEY };
@@ -42,17 +43,13 @@ export function validWord(w: unknown): w is SplitWord {
     JSON.stringify(vowels) === JSON.stringify(x.underline) && x.silentE.every(i => x.word[i] === 'e' && x.underline.includes(i)) &&
     x.yAsVowel === /y$/i.test(x.word) && [...x.consonantLe, ...x.vowelTeams].every(([a, b]) => a >= 0 && b < n) &&
     // A line never cuts a vowel team, and consonant + le always starts a syllable.
-    !x.vowelTeams.some(([a, b]) => x.splitAfterLetter.some(k => k > a && k <= b)) && x.consonantLe.every(([a]) => x.splitAfterLetter.includes(a));
+    !x.vowelTeams.some(([a, b]) => x.splitAfterLetter.some(k => k > a && k <= b)) && x.consonantLe.every(([a]) => x.splitAfterLetter.includes(a)) &&
+    // Every line can be explained: a vowel sound on each side, and never inside a digraph.
+    x.splitAfterLetter.every(k => lineRule(x, k) !== null);
 }
-const loaded = (rawBank as { words: unknown[] }).words;
-/** Fail closed: a bank with any inconsistent word is not played until it is fixed. */
-export const bank: SplitWord[] = loaded.every(validWord) && new Set(loaded.map(w => wordId(w as SplitWord))).size === loaded.length ? loaded as SplitWord[] : [];
-export const bankError = bank.length ? '' : 'The Split It! word list needs correcting before it can be played.';
-
-/** Words for the grade that are unlocked by the teaching date (Current + Review, never before the unlock date). */
-export const pool = (grade: SplitGrade, asOf: string, words: readonly SplitWord[] = bank) => words.filter(w => w.grade === grade && w.unlocks <= asOf);
 
 // ---- Teaching notes and rules (plain words, from the PL handouts) ----
+export const syllables = (w: SplitWord) => w.split.split('-');
 /** Vowel letters that are heard: every underlined vowel except silent e. A team's letters sit side by side, so the
  * nearest vowel on each side of a line is the end (or start) of the team and the letters between are consonants. */
 const heardVowels = (w: SplitWord) => w.underline.filter(i => !w.silentE.includes(i));
@@ -66,23 +63,83 @@ export function notes(w: SplitWord): string[] {
   if (w.yAsVowel) out.push('y at the end of a word is a vowel.');
   return out;
 }
-export interface LineRule { after: number; consonants: number; kind: 'one' | 'two' | 'more' | 'consonant-le'; text: string }
-/** Why each line goes where it does, worked out from the letters (the handout's rules in plain words). */
-export function lineRules(w: SplitWord): LineRule[] {
-  const sounds = heardVowels(w);
-  return w.splitAfterLetter.map(k => {
-    const cle = w.consonantLe.find(([a]) => a === k);
-    const left = Math.max(...sounds.filter(i => i < k)), right = Math.min(...sounds.filter(i => i >= k));
-    const consonants = right - left - 1;
-    if (cle) return { after: k, consonants, kind: 'consonant-le' as const, text: `Consonant + le “${w.word.slice(cle[0], cle[1] + 1)}” stays together: the line goes before it.` };
-    if (consonants === 1) return { after: k, consonants, kind: 'one' as const, text: `1 consonant (${w.word[k]}) between the vowels: the line goes before it.` };
-    const between = [...w.word.slice(left + 1, right)].join(', ');
-    if (consonants === 2) return { after: k, consonants, kind: 'two' as const, text: `2 consonants (${between}) between the vowels: the line goes between them.` };
-    const kept = w.word.slice(k, right);
-    return { after: k, consonants, kind: 'more' as const, text: `${consonants} consonants (${between}) between the vowels: the line goes between them${kept.length > 1 ? `, keeping “${kept}” together` : ''}.` };
-  });
+/** Digraphs stay together and count as one consonant (handout: “Keep ... digraphs together”). */
+export const DIGRAPHS = ['sh', 'th', 'ph', 'ch', 'ck', 'wh'] as const;
+export type LineKind = 'one' | 'one-after' | 'two' | 'more' | 'consonant-le' | 'vowel-vowel' | 'blend-or-word-part';
+export interface LineRule {
+  after: number; consonants: number; kind: LineKind; text: string;
+  /** Digraphs counted as one consonant for this line, and the y or w vowel team counted as part of the vowel. */
+  digraphs: string[]; teamYW?: string;
 }
-export const syllables = (w: SplitWord) => w.split.split('-');
+/** Consonants between two vowel sounds, with each digraph as one unit. */
+function consonantUnits(word: string, from: number, to: number, digraphs: boolean) {
+  const units: { text: string; start: number }[] = [];
+  for (let i = from; i < to;) {
+    const two = word.slice(i, i + 2).toLowerCase();
+    const size = digraphs && i + 1 < to && (DIGRAPHS as readonly string[]).includes(two) ? 2 : 1;
+    units.push({ text: word.slice(i, i + size), start: i });
+    i += size;
+  }
+  return units;
+}
+/** Why one line goes where it does, worked out from the letters (the handout's rules in plain words), or null if
+ * no rule explains it (a line with no vowel sound on one side, or one that splits a digraph). The first rules
+ * (1 consonant before it, 2 between, 3+ between, consonant + le) count letter by letter; only a line they cannot
+ * explain counts each digraph as one consonant and may use the newer rules. */
+function lineRule(w: SplitWord, k: number): LineRule | null {
+  const grouped = explain(w, k, true);
+  if (!grouped) return null; // no vowel sound on one side, or the line splits a digraph
+  const byLetter = explain(w, k, false);
+  return byLetter && firstRules.includes(byLetter.kind) ? byLetter : grouped;
+}
+const firstRules: readonly LineKind[] = ['one', 'two', 'more', 'consonant-le'];
+function explain(w: SplitWord, k: number, groupDigraphs: boolean): LineRule | null {
+  const sounds = heardVowels(w);
+  const before = sounds.filter(i => i < k), after = sounds.filter(i => i >= k);
+  if (!before.length || !after.length) return null;
+  let left = Math.max(...before);
+  const right = Math.min(...after);
+  // The y or w in a vowel team (ay, ow) is part of the vowel, not a consonant.
+  const team = w.vowelTeams.find(([a, b]) => a <= left && b > left && b < k && 'yw'.includes(w.word[b].toLowerCase()));
+  if (team) left = team[1];
+  const teamYW = team ? w.word.slice(team[0], team[1] + 1) : undefined;
+  const teamText = team ? `The ${w.word[team[1]]} in the vowel team “${teamYW}” is part of the vowel. ` : '';
+  const units = consonantUnits(w.word, left + 1, right, groupDigraphs);
+  const at = k === right ? units.length : units.findIndex(u => u.start === k);
+  if (at < 0) return null; // the line would split a digraph
+  const digraphs = units.filter(u => u.text.length === 2).map(u => u.text);
+  const digraphText = digraphs.map(d => ` Keep digraphs together: “${d}” counts as one consonant.`).join('');
+  const n = units.length, between = units.map(u => u.text).join(', ');
+  const rule = (kind: LineKind, text: string): LineRule => ({ after: k, consonants: n, kind, text: teamText + text + digraphText, digraphs, ...(teamYW ? { teamYW } : {}) });
+  const cle = w.consonantLe.find(([a]) => a === k);
+  if (cle) return rule('consonant-le', `Consonant + le “${w.word.slice(cle[0], cle[1] + 1)}” stays together: the line goes before it.`);
+  if (n === 0) {
+    const sound = (i: number) => { const t = w.vowelTeams.find(([a, b]) => a <= i && i <= b); return t ? w.word.slice(t[0], t[1] + 1) : w.word[i]; };
+    return rule('vowel-vowel', `2 vowel sounds side by side (“${sound(left)}”, “${sound(right)}”), not a team: the line goes between them.`);
+  }
+  if (n === 1) return at === 0
+    ? rule('one', `1 consonant (${between}) between the vowels: the line goes before it.`)
+    : rule('one-after', `1 consonant (${between}) between the vowels: the line goes after it. The handout says: “If the word doesn't make sense, draw a line after the consonant.”`);
+  if (at > 0 && at < n) {
+    if (n === 2) return rule('two', `2 consonants (${between}) between the vowels: the line goes between them.`);
+    const kept = w.word.slice(k, right);
+    return rule('more', `${n} consonants (${between}) between the vowels: the line goes between them${kept.length > 1 ? `, keeping “${kept}” together` : ''}.`);
+  }
+  // The line goes before or after all the consonants: a blend or a word part stays together, as the dictionary splits it.
+  if (at === 0) return rule('blend-or-word-part', `${n} consonants (${between}) between the vowels: the line goes before them, keeping the blend “${w.word.slice(k, right)}” together. The handout says: “Keep ... blends ... together.”`);
+  const part = syllables(w)[w.splitAfterLetter.filter(x => x < k).length];
+  return rule('blend-or-word-part', `${n} consonants (${between}) between the vowels: the line goes after them, keeping the word part “${part}” together.`);
+}
+/** Why each line goes where it does. Every line in a valid bank word has a rule. */
+export const lineRules = (w: SplitWord): LineRule[] => w.splitAfterLetter.map(k => lineRule(w, k)).filter((r): r is LineRule => !!r);
+
+const loaded = (rawBank as { words: unknown[] }).words;
+/** Fail closed: a bank with any inconsistent word is not played until it is fixed. */
+export const bank: SplitWord[] = loaded.every(validWord) && new Set(loaded.map(w => wordId(w as SplitWord))).size === loaded.length ? loaded as SplitWord[] : [];
+export const bankError = bank.length ? '' : 'The Split It! word list needs correcting before it can be played.';
+
+/** Words for the grade that are unlocked by the teaching date (Current + Review, never before the unlock date). */
+export const pool = (grade: SplitGrade, asOf: string, words: readonly SplitWord[] = bank) => words.filter(w => w.grade === grade && w.unlocks <= asOf);
 
 // ---- Game state ----
 export type Phase = 'vowels' | 'notes' | 'lines' | 'done';

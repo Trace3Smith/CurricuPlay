@@ -44,10 +44,23 @@ Games are public at `/games/*` with no login: Quick Check, Jeopardy, Four Corner
 
 A Smart Board syllable game for grades 1–5. Route `/games/split-it`; the sixth card on the Games hub. Code in `src/games/split-it/` (`engine.ts`, `SplitIt.tsx`, `ExerciseTimer.tsx`, `split-it.css`, `keys.ts`).
 
-- **Words:** `src/data/split-it-words.json`, Trace's word bank copied as is (63 words; costume, basketball and celebrate are left out on purpose).
+- **Words:** `src/data/split-it-words.json`, 266 entries.
   - Each word gives its grade, unlock date, split, every vowel position (including silent e, the e in -le, and y at the end), silent e, vowel teams and consonant-le.
-  - The words come from the live `2026-27-decoding` batch. A word unlocks on the day its split-the-word item is taught.
-  - The engine refuses the whole bank if any entry disagrees with itself (fail closed). `tests/split-it.spec.ts` checks every word against the decoding batch, and every line against the handout rules.
+  - The first 63 come from the live `2026-27-decoding` batch. A word unlocks on the day its split-the-word item is taught.
+  - **Word of the Day words (branch `split-it-new-words`, Preview Dec 7, 2026; not on `main` until Trace's OK):** 203 entries (96 words) from bundle `classthread-split-it-new-words-2026-12-06.json`, the literacy coach's Word of the Day slides (Dec 4, 2026). They carry an optional `syllableType` label that the game ignores. A trimmed, name-free snapshot is `content/sources/split-it-word-of-the-day-2026-12-04.json`, and the tests check these entries against it.
+    - Splits are the dictionary splits, even where they break the keep-blends rule (fan|tas|tic, cel|e|brate). The Nov 24 exclusions of costume, basketball and celebrate are lifted.
+    - Grades 1–2 get the 2-syllable words, unlocking by syllable type on the decoding schedule. Grades 3–5 get the 3-syllable words and grades 4–5 the 4-syllable words, from Dec 7.
+    - "understanding" is approved but held back (`heldInApp` in the snapshot): at 1280×720 its 13 letters would make 44.5px tiles, below the 48px tap minimum.
+    - The bundle left out 11 words: robot, music, beachcomber, bicycle, information, videogame, videophone, stereoscope, videogames, motorcycle, recyclable.
+  - The engine refuses the whole bank if any entry disagrees with itself (fail closed). That includes a line with no vowel sound on one side, and a line that splits a digraph. `tests/split-it.spec.ts` checks every decoding word against the decoding batch and every line against the handout rules.
+- **Line rules (`lineRules()`):**
+  - The first rules count letter by letter: 1 consonant → line before it; 2 → between; 3+ → between; consonant + le → before it. The 63 decoding words use only these, and their explanations are unchanged.
+  - A line the first rules can't explain counts each digraph (sh, th, ph, ch, ck, wh) as one consonant and may use the newer rules:
+    - 1 consonant, line after it (an|i|mal), quoting the handout's "draw a line after the consonant";
+    - two vowel sounds side by side that are not a team (ra|di|o);
+    - a blend kept together (cel|e|brate) or a word part kept together (re|mark|a|ble).
+  - The y or w ending a vowel team (ay, ow) always counts as part of the vowel (day|dream). So sunshine still reads "3 consonants (n, s, h)… keeping “sh” together", while sea|shell reads "1 consonant (sh)".
+  - A real word that splits a two-letter digraph spelling (up|hill, mis|hap) would be refused and would need an exception first.
 - **Steps per word:**
   1. Underline every vowel, then Check vowels.
   2. Notes: the number of vowel sounds and syllables, plus any silent e, vowel team, consonant + le, or y at the end.

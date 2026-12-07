@@ -1,0 +1,3277 @@
+{
+ "name": "Split It! words from the literacy coach's Word of the Day slides (Dec 4, 2026)",
+ "bundleFile": "classthread-split-it-new-words-2026-12-06.json",
+ "reviewedOn": "2026-12-06",
+ "source": "The literacy coach's Word of the Day slides (Dec 4, 2026): 2-, 3- and 4-syllable word slideshows, 36 words each, 6 per syllable type. Word lists only; no school assessment data.",
+ "decisions": [
+  "Use the dictionary splits even where they break the handout's keep-blends rule (fan|tas|tic, cel|e|brate); the Nov 24 exclusions of celebrate, costume and basketball are lifted.",
+  "Grades follow the live decoding schedule: 2-syllable words for grades 1-2 unlocking by syllable type (G1: vowel team Jan 15, r-controlled Mar 5, consonant-le Apr 16, no open syllables; G2: open Jan 15, r-controlled Mar 5, consonant-le Apr 16; types already taught Dec 7). 3-syllable words for grades 3-5 and 4-syllable words for grades 4-5 from Dec 7.",
+  "Words already in the bank for a grade are skipped for that grade only."
+ ],
+ "approvedCount": 97,
+ "approvedEntries": 205,
+ "words": [
+  {
+   "word": "rabbit",
+   "split": "rab-bit",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "napkin",
+   "split": "nap-kin",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "basket",
+   "split": "bas-ket",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "picnic",
+   "split": "pic-nic",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "magnet",
+   "split": "mag-net",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "sunset",
+   "split": "sun-set",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "tiger",
+   "split": "ti-ger",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    1,
+    3
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-01-15"
+    }
+   ]
+  },
+  {
+   "word": "paper",
+   "split": "pa-per",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    1,
+    3
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-01-15"
+    }
+   ]
+  },
+  {
+   "word": "pilot",
+   "split": "pi-lot",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    1,
+    3
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-01-15"
+    }
+   ]
+  },
+  {
+   "word": "hotel",
+   "split": "ho-tel",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    1,
+    3
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-01-15"
+    }
+   ]
+  },
+  {
+   "word": "cupcake",
+   "split": "cup-cake",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [
+    6
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "sunshine",
+   "split": "sun-shine",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5,
+    7
+   ],
+   "silentE": [
+    7
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "bedtime",
+   "split": "bed-time",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [
+    6
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "pancake",
+   "split": "pan-cake",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [
+    6
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "inside",
+   "split": "in-side",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    0,
+    3,
+    5
+   ],
+   "silentE": [
+    5
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "mistake",
+   "split": "mis-take",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [
+    6
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "rainbow",
+   "split": "rain-bow",
+   "splitAfterLetter": [
+    4
+   ],
+   "underline": [
+    1,
+    2,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "sailboat",
+   "split": "sail-boat",
+   "splitAfterLetter": [
+    4
+   ],
+   "underline": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-01-15"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "seashell",
+   "split": "sea-shell",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    2,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "digraph"
+   ],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-01-15"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "peanut",
+   "split": "pea-nut",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    2,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-01-15"
+    }
+   ]
+  },
+  {
+   "word": "daydream",
+   "split": "day-dream",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "team-y-w"
+   ],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-01-15"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "toothbrush",
+   "split": "tooth-brush",
+   "splitAfterLetter": [
+    5
+   ],
+   "underline": [
+    1,
+    2,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-01-15"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "garden",
+   "split": "gar-den",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "market",
+   "split": "mar-ket",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-03-05"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "carpet",
+   "split": "car-pet",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-03-05"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "corner",
+   "split": "cor-ner",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-03-05"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "winter",
+   "split": "win-ter",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-03-05"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "farmer",
+   "split": "far-mer",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-03-05"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-03-05"
+    }
+   ]
+  },
+  {
+   "word": "candle",
+   "split": "can-dle",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     3,
+     5
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "puzzle",
+   "split": "puz-zle",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     3,
+     5
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "turtle",
+   "split": "tur-tle",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     3,
+     5
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-04-16"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "table",
+   "split": "ta-ble",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    1,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     2,
+     4
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-04-16"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "apple",
+   "split": "ap-ple",
+   "splitAfterLetter": [
+    2
+   ],
+   "underline": [
+    0,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     2,
+     4
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-04-16"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "little",
+   "split": "lit-tle",
+   "splitAfterLetter": [
+    3
+   ],
+   "underline": [
+    1,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     3,
+     5
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "1",
+     "unlocks": "2027-04-16"
+    },
+    {
+     "grade": "2",
+     "unlocks": "2027-04-16"
+    }
+   ]
+  },
+  {
+   "word": "animal",
+   "split": "an-i-mal",
+   "splitAfterLetter": [
+    2,
+    3
+   ],
+   "underline": [
+    0,
+    2,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "fantastic",
+   "split": "fan-tas-tic",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "umbrella",
+   "split": "um-brel-la",
+   "splitAfterLetter": [
+    2,
+    6
+   ],
+   "underline": [
+    0,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "remember",
+   "split": "re-mem-ber",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    1,
+    3,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "adventure",
+   "split": "ad-ven-ture",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    0,
+    3,
+    6,
+    8
+   ],
+   "silentE": [
+    8
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "important",
+   "split": "im-por-tant",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    0,
+    3,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "banana",
+   "split": "ba-nan-a",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    1,
+    3,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "potato",
+   "split": "po-ta-to",
+   "splitAfterLetter": [
+    2,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "tomato",
+   "split": "to-ma-to",
+   "splitAfterLetter": [
+    2,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    5
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "volcano",
+   "split": "vol-ca-no",
+   "splitAfterLetter": [
+    3,
+    5
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "piano",
+   "split": "pi-an-o",
+   "splitAfterLetter": [
+    2,
+    4
+   ],
+   "underline": [
+    1,
+    2,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after",
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "radio",
+   "split": "ra-di-o",
+   "splitAfterLetter": [
+    2,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    4
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "celebrate",
+   "split": "cel-e-brate",
+   "splitAfterLetter": [
+    3,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    8
+   ],
+   "silentE": [
+    8
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "blend-or-word-part",
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "decorate",
+   "split": "dec-o-rate",
+   "splitAfterLetter": [
+    3,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "silentE": [
+    7
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "illustrate",
+   "split": "il-lus-trate",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    0,
+    3,
+    7,
+    9
+   ],
+   "silentE": [
+    9
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "imitate",
+   "split": "im-i-tate",
+   "splitAfterLetter": [
+    2,
+    3
+   ],
+   "underline": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "silentE": [
+    6
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "hesitate",
+   "split": "hes-i-tate",
+   "splitAfterLetter": [
+    3,
+    4
+   ],
+   "underline": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "silentE": [
+    7
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "generate",
+   "split": "gen-er-ate",
+   "splitAfterLetter": [
+    3,
+    5
+   ],
+   "underline": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "silentE": [
+    7
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "afternoon",
+   "split": "af-ter-noon",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    0,
+    3,
+    6,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     6,
+     7
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "daydreamer",
+   "split": "day-dream-er",
+   "splitAfterLetter": [
+    3,
+    8
+   ],
+   "underline": [
+    1,
+    5,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after",
+    "team-y-w"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "snowblower",
+   "split": "snow-blow-er",
+   "splitAfterLetter": [
+    4,
+    8
+   ],
+   "underline": [
+    2,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     2,
+     3
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "team-y-w"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "roadrunner",
+   "split": "road-run-ner",
+   "splitAfterLetter": [
+    4,
+    7
+   ],
+   "underline": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "rainforest",
+   "split": "rain-for-est",
+   "splitAfterLetter": [
+    4,
+    7
+   ],
+   "underline": [
+    1,
+    2,
+    5,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     1,
+     2
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "carpenter",
+   "split": "car-pen-ter",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "hamburger",
+   "split": "ham-bur-ger",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "butterfly",
+   "split": "but-ter-fly",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": true,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "gardener",
+   "split": "gar-den-er",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "wonderful",
+   "split": "won-der-ful",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "cornerstone",
+   "split": "cor-ner-stone",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    8,
+    10
+   ],
+   "silentE": [
+    10
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "triangle",
+   "split": "tri-an-gle",
+   "splitAfterLetter": [
+    3,
+    5
+   ],
+   "underline": [
+    2,
+    3,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     5,
+     7
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "rectangle",
+   "split": "rec-tan-gle",
+   "splitAfterLetter": [
+    3,
+    6
+   ],
+   "underline": [
+    1,
+    4,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     6,
+     8
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "example",
+   "split": "ex-am-ple",
+   "splitAfterLetter": [
+    2,
+    4
+   ],
+   "underline": [
+    0,
+    2,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     4,
+     6
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "obstacle",
+   "split": "ob-sta-cle",
+   "splitAfterLetter": [
+    2,
+    5
+   ],
+   "underline": [
+    0,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     5,
+     7
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "particle",
+   "split": "par-ti-cle",
+   "splitAfterLetter": [
+    3,
+    5
+   ],
+   "underline": [
+    1,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     5,
+     7
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "3",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "alligator",
+   "split": "al-li-ga-tor",
+   "splitAfterLetter": [
+    2,
+    4,
+    6
+   ],
+   "underline": [
+    0,
+    3,
+    5,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "calculator",
+   "split": "cal-cu-la-tor",
+   "splitAfterLetter": [
+    3,
+    5,
+    7
+   ],
+   "underline": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "caterpillar",
+   "split": "cat-er-pil-lar",
+   "splitAfterLetter": [
+    3,
+    5,
+    8
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "mathematics",
+   "split": "math-e-mat-ics",
+   "splitAfterLetter": [
+    4,
+    5,
+    8
+   ],
+   "underline": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [
+    "digraph",
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "independent",
+   "split": "in-de-pen-dent",
+   "splitAfterLetter": [
+    2,
+    4,
+    7
+   ],
+   "underline": [
+    0,
+    3,
+    5,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "closed",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "avocado",
+   "split": "av-o-ca-do",
+   "splitAfterLetter": [
+    2,
+    3,
+    5
+   ],
+   "underline": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "macaroni",
+   "split": "mac-a-ro-ni",
+   "splitAfterLetter": [
+    3,
+    4,
+    6
+   ],
+   "underline": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "helicopter",
+   "split": "hel-i-cop-ter",
+   "splitAfterLetter": [
+    3,
+    4,
+    7
+   ],
+   "underline": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "elevator",
+   "split": "el-e-va-tor",
+   "splitAfterLetter": [
+    2,
+    3,
+    5
+   ],
+   "underline": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "open",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "photography",
+   "split": "pho-tog-ra-phy",
+   "splitAfterLetter": [
+    3,
+    6,
+    8
+   ],
+   "underline": [
+    2,
+    4,
+    7,
+    10
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": true,
+   "syllableType": "open",
+   "needsRules": [
+    "digraph"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "geography",
+   "split": "ge-og-ra-phy",
+   "splitAfterLetter": [
+    2,
+    4,
+    6
+   ],
+   "underline": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": true,
+   "syllableType": "open",
+   "needsRules": [
+    "digraph",
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "videotape",
+   "split": "vid-e-o-tape",
+   "splitAfterLetter": [
+    3,
+    4,
+    5
+   ],
+   "underline": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "silentE": [
+    8
+   ],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "one-after",
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "kaleidoscope",
+   "split": "ka-lei-do-scope",
+   "splitAfterLetter": [
+    2,
+    5,
+    7
+   ],
+   "underline": [
+    1,
+    3,
+    4,
+    6,
+    9,
+    11
+   ],
+   "silentE": [
+    11
+   ],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     3,
+     4
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "silent-e",
+   "needsRules": [
+    "blend-or-word-part"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "believable",
+   "split": "be-liev-a-ble",
+   "splitAfterLetter": [
+    2,
+    6,
+    7
+   ],
+   "underline": [
+    1,
+    3,
+    4,
+    6,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     7,
+     9
+    ]
+   ],
+   "vowelTeams": [
+    [
+     3,
+     4
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "disagreement",
+   "split": "dis-a-gree-ment",
+   "splitAfterLetter": [
+    3,
+    4,
+    8
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    7,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     6,
+     7
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "blend-or-word-part",
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "disagreeing",
+   "split": "dis-a-gree-ing",
+   "splitAfterLetter": [
+    3,
+    4,
+    8
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     6,
+     7
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "blend-or-word-part",
+    "one-after",
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "reappearing",
+   "split": "re-ap-pear-ing",
+   "splitAfterLetter": [
+    2,
+    4,
+    8
+   ],
+   "underline": [
+    1,
+    2,
+    5,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after",
+    "vowel|vowel"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "disappearing",
+   "split": "dis-ap-pear-ing",
+   "splitAfterLetter": [
+    3,
+    5,
+    9
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    7,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     6,
+     7
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "overhearing",
+   "split": "o-ver-hear-ing",
+   "splitAfterLetter": [
+    1,
+    4,
+    8
+   ],
+   "underline": [
+    0,
+    2,
+    5,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [
+    [
+     5,
+     6
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "vowel-team",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "kindergarten",
+   "split": "kin-der-gar-ten",
+   "splitAfterLetter": [
+    3,
+    6,
+    9
+   ],
+   "underline": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "supermarket",
+   "split": "su-per-mar-ket",
+   "splitAfterLetter": [
+    2,
+    5,
+    8
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "watermelon",
+   "split": "wa-ter-mel-on",
+   "splitAfterLetter": [
+    2,
+    5,
+    8
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "territory",
+   "split": "ter-ri-to-ry",
+   "splitAfterLetter": [
+    3,
+    5,
+    7
+   ],
+   "underline": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": true,
+   "syllableType": "r-controlled",
+   "needsRules": [],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "understanding",
+   "split": "un-der-stand-ing",
+   "splitAfterLetter": [
+    2,
+    5,
+    10
+   ],
+   "underline": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "silentE": [],
+   "consonantLe": [],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "r-controlled",
+   "needsRules": [
+    "blend-or-word-part"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "remarkable",
+   "split": "re-mark-a-ble",
+   "splitAfterLetter": [
+    2,
+    6,
+    7
+   ],
+   "underline": [
+    1,
+    3,
+    6,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     7,
+     9
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "blend-or-word-part"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "adorable",
+   "split": "a-dor-a-ble",
+   "splitAfterLetter": [
+    1,
+    4,
+    5
+   ],
+   "underline": [
+    0,
+    2,
+    4,
+    7
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     5,
+     7
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "available",
+   "split": "a-vail-a-ble",
+   "splitAfterLetter": [
+    1,
+    5,
+    6
+   ],
+   "underline": [
+    0,
+    2,
+    3,
+    5,
+    8
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     6,
+     8
+    ]
+   ],
+   "vowelTeams": [
+    [
+     2,
+     3
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "unbreakable",
+   "split": "un-break-a-ble",
+   "splitAfterLetter": [
+    2,
+    7,
+    8
+   ],
+   "underline": [
+    0,
+    4,
+    5,
+    7,
+    10
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     8,
+     10
+    ]
+   ],
+   "vowelTeams": [
+    [
+     4,
+     5
+    ]
+   ],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "word": "unshakable",
+   "split": "un-shak-a-ble",
+   "splitAfterLetter": [
+    2,
+    6,
+    7
+   ],
+   "underline": [
+    0,
+    4,
+    6,
+    9
+   ],
+   "silentE": [],
+   "consonantLe": [
+    [
+     7,
+     9
+    ]
+   ],
+   "vowelTeams": [],
+   "yAsVowel": false,
+   "syllableType": "consonant-le",
+   "needsRules": [
+    "one-after"
+   ],
+   "placements": [
+    {
+     "grade": "4",
+     "unlocks": "2026-12-07"
+    },
+    {
+     "grade": "5",
+     "unlocks": "2026-12-07"
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  {
+   "word": "robot",
+   "reason": "Not approved."
+  },
+  {
+   "word": "music",
+   "reason": "Not approved."
+  },
+  {
+   "word": "beachcomber",
+   "reason": "Silent b: by sound it splits beach-comb-er, which none of the handout rules explain."
+  },
+  {
+   "word": "bicycle",
+   "reason": "The middle y says a vowel sound, but the game only treats y as a vowel at the end of a word. Needs a vowel-step change."
+  },
+  {
+   "word": "information",
+   "reason": "The -tion ending (i and o say \"shun\") is not in the handout; the vowel step would ask students to underline the i and o."
+  },
+  {
+   "word": "videogame",
+   "reason": "Not a standard single word (usually \"video game\"); 4 syllables only if split vid-e-o-game."
+  },
+  {
+   "word": "videophone",
+   "reason": "Rare word for students; also needs the digraph and vowel|vowel rules."
+  },
+  {
+   "word": "stereoscope",
+   "reason": "Rare word for students; also needs the vowel|vowel and blend rules."
+  },
+  {
+   "word": "videogames",
+   "reason": "Plural of videogame; same problem, and a near-duplicate."
+  },
+  {
+   "word": "motorcycle",
+   "reason": "The middle y says a vowel sound, but the game only treats y as a vowel at the end of a word. Needs a vowel-step change."
+  },
+  {
+   "word": "recyclable",
+   "reason": "The middle y says a vowel sound, but the game only treats y as a vowel at the end of a word. Needs a vowel-step change."
+  }
+ ],
+ "heldInApp": [
+  {
+   "word": "understanding",
+   "reason": "Approved, but its 13 letters do not fit the board at 1280×720 with 48px tap targets (tiles would be 44.5px). Held until the layout allows it."
+  }
+ ]
+}

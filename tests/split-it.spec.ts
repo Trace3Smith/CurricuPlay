@@ -2,11 +2,12 @@ import { test, expect, type Page } from '@playwright/test';
 import {
   back, bank, begin, checkLines, checkVowels, current, end, freshState, isSplitState, keepGoing, lineRules, loadState, mondayOf, next, notes, orderQueue, pool,
   scores, showLines, showVowels, splitGrades, startOver, toggleLine, toggleVowel, toLines, toSession, toSetup, validWord, winners, wordFor, wordId, marking, wrongCheck,
-  SPLIT_IT_KEY, type SplitState, type SplitWord,
+  SPLIT_IT_KEY, type LineRule, type SplitState, type SplitWord,
 } from '../src/games/split-it/engine';
 import { isGameSession } from '../src/assessment/engine';
 import rawBank from '../src/data/split-it-words.json' with { type: 'json' };
 import pacedCorners from '../src/data/paced-four-corners.json' with { type: 'json' };
+import wordOfTheDay from '../content/sources/split-it-word-of-the-day-2026-12-04.json' with { type: 'json' };
 
 const FRIDAY = '2026-11-20';
 const NOW = `${FRIDAY}T16:00:00.000Z`;
@@ -24,36 +25,107 @@ function solve(s: SplitState): SplitState {
 }
 const game = (grade: SplitState['grade'], teamCount = 0, asOf = FRIDAY) => begin({ ...freshState(), grade, teamCount, asOf }, pool(grade!, asOf), 'si-test', NOW, fixedRandom);
 
-test('Word bank: 63 consistent words from the live decoding batch; every line follows the handout rule', () => {
-  expect(bank).toHaveLength(63);
+const isFirstRule = (r: LineRule) => ['one', 'two', 'more', 'consonant-le'].includes(r.kind) && !r.digraphs.length && !r.teamYW;
+/** Lines counted letter by letter (the first rules): 1 consonant → before it; 2 → between; 3+ → between, not at either end. */
+function checkFirstRule(w: SplitWord, r: LineRule) {
+  const heard = w.underline.filter(i => !w.silentE.includes(i));
+  const left = Math.max(...heard.filter(i => i < r.after)), right = Math.min(...heard.filter(i => i >= r.after));
+  if (r.kind === 'one') expect(r.after, w.word).toBe(left + 1);
+  if (r.kind === 'two') expect(r.after, w.word).toBe(left + 2);
+  if (r.kind === 'more') { expect(r.after, w.word).toBeGreaterThan(left + 1); expect(r.after, w.word).toBeLessThan(right); }
+  if (r.kind === 'consonant-le') expect(w.consonantLe.map(([a]) => a), w.word).toContain(r.after);
+}
+const usedRules = (w: SplitWord) => new Set(lineRules(w).flatMap(r => [
+  ...(r.kind === 'one-after' ? ['one-after'] : []), ...(r.kind === 'vowel-vowel' ? ['vowel|vowel'] : []), ...(r.kind === 'blend-or-word-part' ? ['blend-or-word-part'] : []),
+  ...(r.digraphs.length ? ['digraph'] : []), ...(r.teamYW ? ['team-y-w'] : [])]));
+const held = wordOfTheDay.heldInApp.map(h => h.word);
+const placed = new Map(wordOfTheDay.words.filter(s => !held.includes(s.word)).flatMap(s => s.placements.map(p => [`${p.grade}:${s.word}`, { ...s, unlocks: p.unlocks }] as const)));
+
+test('Word bank: 266 consistent words, 63 from the live decoding batch and 203 from the Word of the Day slides; every line has a rule', () => {
+  expect(bank).toHaveLength(266);
   expect(rawBank.words.every(validWord)).toBe(true);
+  expect(placed.size).toBe(203);
+  expect(bank.filter(w => placed.has(wordId(w)))).toHaveLength(203);
+  // "understanding" is approved but held back: 13 letters don't fit the board at 1280×720 with 48px tap targets.
+  expect(held).toEqual(['understanding']);
+  expect(bank.some(w => held.includes(w.word))).toBe(false);
   for (const w of bank) {
+    const rules = lineRules(w);
+    expect(rules.map(r => r.after), w.word).toEqual(w.splitAfterLetter);
+    for (const r of rules) expect(r.text.length).toBeGreaterThan(20);
+    expect(notes(w)[0]).toBe(`${w.splitAfterLetter.length + 1} vowel sounds, so ${w.splitAfterLetter.length + 1} syllables.`);
+    const source = placed.get(wordId(w));
+    if (source) {
+      // The literacy coach's Word of the Day slides (Dec 4, 2026): the entry matches the approved word and its placement,
+      // and the game explains every line with the rules the review said the word needs.
+      const { needsRules, placements, ...entry } = source;
+      expect(placements.length).toBeGreaterThan(0);
+      expect({ ...w, grade: undefined }, w.word).toEqual({ ...entry, grade: undefined });
+      for (const rule of needsRules) expect([...usedRules(w)], w.word).toContain(rule);
+      for (const r of rules.filter(isFirstRule)) checkFirstRule(w, r);
+      continue;
+    }
     // The word is in that grade's live decoding items, and unlocks on the day one of them is taught.
     const items = decoding.filter(q => q.grade === w.grade && new RegExp(`\\b${w.word}\\b`, 'i').test(`${q.question} ${q.choices.join(' ')}`));
     expect(items.length, w.word).toBeGreaterThan(0);
     expect(items.map(q => q.taughtOn), w.word).toContain(w.unlocks);
-    // Each line: 1 consonant → before it; 2 → between; 3+ → between, not at either end; consonant + le → before it.
-    const heard = w.underline.filter(i => !w.silentE.includes(i));
-    for (const r of lineRules(w)) {
-      const left = Math.max(...heard.filter(i => i < r.after)), right = Math.min(...heard.filter(i => i >= r.after));
-      if (r.kind === 'one') expect(r.after, w.word).toBe(left + 1);
-      if (r.kind === 'two') expect(r.after, w.word).toBe(left + 2);
-      if (r.kind === 'more') { expect(r.after, w.word).toBeGreaterThan(left + 1); expect(r.after, w.word).toBeLessThan(right); }
-      if (r.kind === 'consonant-le') expect(w.consonantLe.map(([a]) => a), w.word).toContain(r.after);
-      expect(r.text.length).toBeGreaterThan(20);
-    }
-    expect(notes(w)[0]).toBe(`${w.splitAfterLetter.length + 1} vowel sounds, so ${w.splitAfterLetter.length + 1} syllables.`);
+    // The decoding words use only the first rules, counted letter by letter.
+    for (const r of rules) { expect(isFirstRule(r), w.word).toBe(true); checkFirstRule(w, r); }
   }
-  // Words left out of the bank on purpose stay out.
-  for (const word of ['costume', 'basketball', 'celebrate']) expect(bank.some(w => w.word === word)).toBe(false);
+  // Grades 1–2 get the 2-syllable words, 3–5 the 3-syllable words, 4–5 the 4-syllable words; none before Dec 7.
+  for (const [id, s] of placed) {
+    const n = s.splitAfterLetter.length + 1, grade = id.split(':')[0];
+    expect(n === 2 ? ['1', '2'] : n === 3 ? ['3', '4', '5'] : ['4', '5'], id).toContain(grade);
+    expect(s.unlocks >= '2026-12-07', id).toBe(true);
+  }
   expect(notes(bank.find(w => w.word === 'cupcake')!)).toContain('Silent e: the e at the end makes no sound, so it gets no line before it.');
   expect(notes(bank.find(w => w.word === 'rainbow')!)).toEqual(expect.arrayContaining(['Vowel team “ai”: two letters, one sound. No line between them.', 'Vowel team “ow”: two letters, one sound. No line between them.']));
   expect(notes(bank.find(w => w.word === 'unhappy')!)).toContain('y at the end of a word is a vowel.');
   expect(lineRules(bank.find(w => w.word === 'complete')!)[0].text).toBe('3 consonants (m, p, l) between the vowels: the line goes between them, keeping “pl” together.');
+  // "sunshine" still counts letter by letter, as before: the newer digraph count is only for lines the first rules can't explain.
+  expect(lineRules(bank.find(w => w.word === 'sunshine')!)[0].text).toBe('3 consonants (n, s, h) between the vowels: the line goes between them, keeping “sh” together.');
   // A broken entry is refused, so the game never marks a right answer wrong.
   const napkin = bank.find(w => w.word === 'napkin')!;
   for (const broken of [{ underline: [1] }, { splitAfterLetter: [2] }, { split: 'na-pkin' }, { silentE: [0] }, { vowelTeams: [[1, 4]] }, { unlocks: 'soon' }])
     expect(validWord({ ...napkin, ...broken } as SplitWord)).toBe(false);
+});
+
+const word = (name: string) => bank.find(w => w.word === name)!;
+const ruleTexts = (name: string) => lineRules(word(name)).map(r => [r.kind, r.text]);
+
+test('New rule: 1 consonant, line after it (an|i|mal)', () => {
+  expect(ruleTexts('animal')).toEqual([
+    ['one-after', '1 consonant (n) between the vowels: the line goes after it. The handout says: “If the word doesn\'t make sense, draw a line after the consonant.”'],
+    ['one', '1 consonant (m) between the vowels: the line goes before it.']]);
+});
+
+test('New rule: two vowels side by side that are not a team (ra|di|o)', () => {
+  expect(ruleTexts('radio')).toEqual([
+    ['one', '1 consonant (d) between the vowels: the line goes before it.'],
+    ['vowel-vowel', '2 vowel sounds side by side (“i”, “o”), not a team: the line goes between them.']]);
+  // A vowel team is never split: "ea" in sea|shell stays one sound.
+  expect(validWord({ ...word('seashell'), split: 'se-ashell', splitAfterLetter: [2] })).toBe(false);
+});
+
+test('New rule: a digraph counts as one consonant and stays together (sea|shell, math|e|mat|ics)', () => {
+  expect(lineRules(word('seashell'))).toEqual([{ after: 3, consonants: 1, kind: 'one', digraphs: ['sh'],
+    text: '1 consonant (sh) between the vowels: the line goes before it. Keep digraphs together: “sh” counts as one consonant.' }]);
+  expect(lineRules(word('mathematics'))[0]).toMatchObject({ kind: 'one-after', digraphs: ['th'] });
+  // A line inside a digraph is refused.
+  expect(validWord({ ...word('seashell'), split: 'seas-hell', splitAfterLetter: [4] })).toBe(false);
+});
+
+test('New rule: the y or w in a vowel team is part of the vowel (day|dream, snow|blow|er)', () => {
+  expect(lineRules(word('daydream'))).toEqual([{ after: 3, consonants: 2, kind: 'blend-or-word-part', digraphs: [], teamYW: 'ay',
+    text: 'The y in the vowel team “ay” is part of the vowel. 2 consonants (d, r) between the vowels: the line goes before them, keeping the blend “dr” together. The handout says: “Keep ... blends ... together.”' }]);
+  expect(lineRules(word('snowblower')).map(r => [r.kind, r.teamYW])).toEqual([['blend-or-word-part', 'ow'], ['vowel-vowel', 'ow']]);
+});
+
+test('New rule: a blend or a word part stays together where the dictionary splits it (cel|e|brate, re|mark|a|ble)', () => {
+  expect(ruleTexts('celebrate')[1]).toEqual(['blend-or-word-part', '2 consonants (b, r) between the vowels: the line goes before them, keeping the blend “br” together. The handout says: “Keep ... blends ... together.”']);
+  expect(ruleTexts('remarkable')[1]).toEqual(['blend-or-word-part', '2 consonants (r, k) between the vowels: the line goes after them, keeping the word part “mark” together.']);
+  // A line with no vowel sound after it (before a silent e) has no rule and is refused.
+  expect(validWord({ ...word('cupcake'), split: 'cup-cak-e', splitAfterLetter: [3, 6] })).toBe(false);
 });
 
 test('Pacing: never a word before its unlock date, every grade and school day; this week first, then review', () => {
@@ -326,28 +398,31 @@ for (const [width, height] of [[1920, 1080], [1536, 864], [1280, 720]]) test(`Fi
   await page.getByRole('button', { name: 'Movement on' }).click();
   await page.getByRole('button', { name: 'Exercise 20 seconds' }).click();
   expect(await fits(page)).toBe(true);
-  // "independent": 11 letters, 3 lines, with 8 teams and the timer.
-  const word = bank.find(w => w.word === 'independent')!;
-  const base = begin({ ...freshState(), grade: '5', teamCount: 8, movement: 20, asOf: FRIDAY }, [word], 'si-fit', NOW);
-  await open(page, base);
-  const tiles = page.locator('.si-tile');
-  await expect(tiles).toHaveCount(11);
-  for (const step of ['vowels', 'notes', 'lines', 'done']) {
-    expect(await fits(page), step).toBe(true);
-    const boxes = await page.locator('.si-tile, button.si-gap, .si-controls button').evaluateAll(els => els.map(e => { const r = e.getBoundingClientRect(); return [r.left, r.right, r.top, r.bottom, r.width, r.height, e.className]; }));
-    for (const [l, r, t, b] of boxes) expect(l >= 0 && r <= width && t >= 0 && b <= height, step).toBe(true);
-    if (step === 'lines') for (const [, , , , w, h] of boxes.filter(b => String(b[6]).includes('si-gap'))) { expect(w).toBeGreaterThanOrEqual(48); expect(h).toBeGreaterThanOrEqual(48); }
-    if (step === 'vowels') {
-      const [, , , , w, h] = boxes[0];
-      expect(Math.min(w as number, h as number)).toBeGreaterThanOrEqual(48);
-      for (const i of word.underline) await page.getByRole('button', { name: `Letter ${i + 1}: ${word.word[i]}`, exact: true }).click();
-      await page.getByRole('button', { name: 'Check vowels' }).click();
+  // "disagreement": the longest word (12 letters, 3 lines); "mathematics": the most rule text (3 lines, one with a
+  // digraph note). Each with 8 teams and the timer.
+  for (const name of ['disagreement', 'mathematics']) {
+    const word = bank.find(w => w.word === name && w.grade === '5')!;
+    const base = begin({ ...freshState(), grade: '5', teamCount: 8, movement: 20, asOf: '2026-12-11' }, [word], 'si-fit', NOW);
+    await open(page, base);
+    const tiles = page.locator('.si-tile');
+    await expect(tiles).toHaveCount(word.word.length);
+    for (const step of ['vowels', 'notes', 'lines', 'done']) {
+      expect(await fits(page), step).toBe(true);
+      const boxes = await page.locator('.si-tile, button.si-gap, .si-controls button').evaluateAll(els => els.map(e => { const r = e.getBoundingClientRect(); return [r.left, r.right, r.top, r.bottom, r.width, r.height, e.className]; }));
+      for (const [l, r, t, b] of boxes) expect(l >= 0 && r <= width && t >= 0 && b <= height, step).toBe(true);
+      if (step === 'lines') for (const [, , , , w, h] of boxes.filter(b => String(b[6]).includes('si-gap'))) { expect(w).toBeGreaterThanOrEqual(48); expect(h).toBeGreaterThanOrEqual(48); }
+      if (step === 'vowels') {
+        const [, , , , w, h] = boxes[0];
+        expect(Math.min(w as number, h as number)).toBeGreaterThanOrEqual(48);
+        for (const i of word.underline) await page.getByRole('button', { name: `Letter ${i + 1}: ${word.word[i]}`, exact: true }).click();
+        await page.getByRole('button', { name: 'Check vowels' }).click();
+      }
+      if (step === 'notes') await page.getByRole('button', { name: 'Draw lines →' }).click();
+      if (step === 'lines') { for (const k of word.splitAfterLetter) await page.getByRole('button', { name: new RegExp(`^Gap ${k}:`) }).click(); await page.getByRole('button', { name: 'Check lines' }).click(); }
     }
-    if (step === 'notes') await page.getByRole('button', { name: 'Draw lines →' }).click();
-    if (step === 'lines') { for (const k of word.splitAfterLetter) await page.getByRole('button', { name: new RegExp(`^Gap ${k}:`) }).click(); await page.getByRole('button', { name: 'Check lines' }).click(); }
+    // Letters are large on the board: at 1920×1080 an 11-letter word's letters are at least 80px.
+    if (width === 1920 && word.word.length <= 11) expect(await tiles.first().evaluate(e => parseFloat(getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(80);
   }
-  // Letters are large on the board: at 1920×1080 the 11-letter word's letters are at least 80px.
-  if (width === 1920) expect(await tiles.first().evaluate(e => parseFloat(getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(80);
 });
 
 test('Hub: Split It! card opens the game, then shows CONTINUE with the grade and word', async ({ page }) => {
