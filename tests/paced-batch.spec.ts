@@ -9,6 +9,7 @@ import approvals from '../content/paced/2026-10/approvals.json' with { type: 'js
 import novApprovals from '../content/paced/2026-11/approvals.json' with { type: 'json' };
 import decApprovals from '../content/paced/2026-12/approvals.json' with { type: 'json' };
 import janApprovals from '../content/paced/2027-01/approvals.json' with { type: 'json' };
+import octReview from '../content/paced/2026-10/review.json' with { type: 'json' };
 import novReview from '../content/paced/2026-11/review.json' with { type: 'json' };
 import decReview from '../content/paced/2026-12/review.json' with { type: 'json' };
 import janReview from '../content/paced/2027-01/review.json' with { type: 'json' };
@@ -313,9 +314,8 @@ test('January batch: approved Jan 4, Jan 11 and Jan 18 week items ship from Tue 
 });
 
 test('Four Corners answers are spread over the corners by the build, without changing any question', () => {
-  // October shipped before the build spread answers and is not rebuilt; it is at 21 of 57 on corner B.
   const reviewed: Record<string, { rows: unknown; edits: unknown }> = {
-    [NOV]: { rows: novReview, edits: novApprovals.edits }, [DEC]: { rows: decReview, edits: decApprovals.edits }, [JAN]: { rows: janReview, edits: janApprovals.edits },
+    [OCT]: { rows: octReview, edits: approvals.edits }, [NOV]: { rows: novReview, edits: novApprovals.edits }, [DEC]: { rows: decReview, edits: decApprovals.edits }, [JAN]: { rows: janReview, edits: janApprovals.edits },
   };
   type Item = { choices: string[]; correctIndex: number };
   for (const [pack, { rows, edits }] of Object.entries(reviewed)) {
