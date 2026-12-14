@@ -4995,7 +4995,7 @@
   },
   {
     "id": "paced-2026-11-4-sb-7",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-11.json",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "How the United States and territories were added",
@@ -6293,7 +6293,7 @@
   },
   {
     "id": "paced-2026-12-3-sb-8",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-9.json",
+    "snapshot": "content/sources/pacing-support-3rd-ss-2027-01-r1213.json",
     "grade": "3",
     "subject": "Literacy",
     "target": "Social Studies: accomplishments of early explorers",
@@ -6491,7 +6491,7 @@
   },
   {
     "id": "paced-2026-12-3-sb-17",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-4.json",
+    "snapshot": "content/sources/pacing-support-3rd-ela-2027-01-r1213.json",
     "grade": "3",
     "subject": "Literacy",
     "target": "Writing: narrative paragraph with dialogue",
@@ -6777,7 +6777,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-12",
-    "snapshot": "content/sources/support-15-2026-11-08.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Equivalent fractions",
@@ -6799,7 +6799,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-13",
-    "snapshot": "content/sources/support-15-2026-11-08.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Equivalent fractions",
@@ -6821,7 +6821,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-14",
-    "snapshot": "content/sources/support-15-2026-11-08.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Equivalent fractions",
@@ -6843,7 +6843,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-15",
-    "snapshot": "content/sources/support-15-2026-11-08.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Generate equivalent fractions",
@@ -6862,28 +6862,6 @@
     "timing": "documented",
     "review": "approved",
     "note": "Teacher-approved 2026-12 batch item 4-sb-15. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-4-sb-16",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
-    "grade": "4",
-    "subject": "Literacy",
-    "target": "Predicting weather",
-    "source": "4th Science Pacing Support",
-    "sourceUrl": "https://docs.google.com/document/d/1fMsdaVkqkBFjQOxbeoeDo6FNTYt9Z6XY9tO-XstCr8I/edit",
-    "locator": "UbD planning document, Unit 3: Forecasting the Weather, Vocabulary",
-    "unit": "UbD planning document, Unit 3: Forecasting the Weather, Vocabulary",
-    "earliestEligible": "2026-12-11",
-    "periods": [
-      {
-        "start": "2026-12-07",
-        "end": "2026-12-11"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 4-sb-16. Original ClassThread clue."
   },
   {
     "id": "paced-2026-12-4-sb-17",
@@ -7282,206 +7260,8 @@
     "note": "Teacher-approved 2026-12 batch item 5-sb-16. Original ClassThread clue."
   },
   {
-    "id": "paced-2026-12-1-sb-18",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Long a: a_e",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; Phonics row",
-    "unit": "Dec 14–18; Monday 14; Phonics row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-18. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-19",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Long a: a_e",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; Phonics row",
-    "unit": "Dec 14–18; Monday 14; Phonics row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-19. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-20",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Long a: a_e",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; Phonics row",
-    "unit": "Dec 14–18; Monday 14; Phonics row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-20. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-22",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Short a with ending blend -nd",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Thursday 17; Phonics row",
-    "unit": "Dec 14–18; Thursday 17; Phonics row",
-    "earliestEligible": "2026-12-17",
-    "periods": [
-      {
-        "start": "2026-12-17",
-        "end": "2026-12-17"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-22. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-23",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Short a with ending blend -mp",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Thursday 17; Phonics row",
-    "unit": "Dec 14–18; Thursday 17; Phonics row",
-    "earliestEligible": "2026-12-17",
-    "periods": [
-      {
-        "start": "2026-12-17",
-        "end": "2026-12-17"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-23. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-24",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Super Words: other, people, too, write",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "source-listed",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-24. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-25",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Super Words: other, people, too, write",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "source-listed",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-25. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-26",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Super Words: other, people, too, write",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "source-listed",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-26. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2026-12-1-sb-27",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Super Words: other, people, too, write",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
-    "earliestEligible": "2026-12-14",
-    "periods": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-14"
-      }
-    ],
-    "category": "source-listed",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 1-sb-27. Original ClassThread clue."
-  },
-  {
     "id": "paced-2026-12-3-sb-19",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-4.json",
+    "snapshot": "content/sources/pacing-support-3rd-ela-2027-01-r1213.json",
     "grade": "3",
     "subject": "Literacy",
     "target": "Writing: plan, write, and revise a narrative",
@@ -7745,7 +7525,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-22",
-    "snapshot": "content/sources/support-15-2026-11-15.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Comparing fractions with benchmark fractions",
@@ -7767,7 +7547,7 @@
   },
   {
     "id": "paced-2026-12-4-sb-23",
-    "snapshot": "content/sources/support-15-2026-11-15.json",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Comparing fractions",
@@ -7782,7 +7562,7 @@
         "end": "2026-12-18"
       }
     ],
-    "category": "skill-practice",
+    "category": "source-listed",
     "timing": "documented",
     "review": "approved",
     "note": "Teacher-approved 2026-12 batch item 4-sb-23. Original ClassThread clue."
@@ -8448,15 +8228,81 @@
     "note": "Teacher-approved 2026-12 batch item 1-sb-w11. Original ClassThread clue."
   },
   {
-    "id": "paced-2026-12-5-sb-w1",
-    "snapshot": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-07-r1129.json",
-    "grade": "5",
+    "id": "paced-2026-12-1-sb-w12",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
     "subject": "Literacy",
-    "target": "Reading: Unit 3 vocabulary (story structure)",
-    "source": "Sweetwater Grade 5 lesson plan, week of Dec 7",
-    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
-    "locator": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
-    "unit": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
+    "target": "Three-letter blend scr-",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Thursday (session 11); Learning Targets",
+    "unit": "Week of 12.7.26; Foundations 12.7; Thursday (session 11); Learning Targets",
+    "earliestEligible": "2026-12-10",
+    "periods": [
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-10"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w13",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend spl- with digraph -sh",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Thursday (session 11); Learning Targets",
+    "unit": "Week of 12.7.26; Foundations 12.7; Thursday (session 11); Learning Targets",
+    "earliestEligible": "2026-12-10",
+    "periods": [
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-10"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w14",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend spl-",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Friday (session 12); Learning Targets",
+    "unit": "Week of 12.7.26; Foundations 12.7; Friday (session 12); Learning Targets",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-11",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w15",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: all, small, their, through",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
+    "unit": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
     "earliestEligible": "2026-12-11",
     "periods": [
       {
@@ -8467,7 +8313,1085 @@
     "category": "skill-practice",
     "timing": "documented",
     "review": "approved",
-    "note": "Teacher-approved 2026-12 batch item 5-sb-w1. Original ClassThread clue."
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w16",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: all, small, their, through",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
+    "unit": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w17",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-07-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: all, small, their, through",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 7, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
+    "unit": "Week of 12.7.26; Foundations 12.7; Vocabulary & Strategy",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w18",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend spr- with -ng",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w19",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend str- with -ng",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w20",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -sk",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w21",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -st",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w22",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -sk",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w23",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend str-",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Monday (Session 13); Learning Targets",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w24",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend str-",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Tuesday (Session 14); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Tuesday (Session 14); Learning Targets",
+    "earliestEligible": "2026-12-15",
+    "periods": [
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w25",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Unit vocabulary (Amazing Squid)",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Literacy 12.14; Vocabulary & Strategy; Monday Session 13",
+    "unit": "Week of 12.14.26; Literacy 12.14; Vocabulary & Strategy; Monday Session 13",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w25. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w26",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -st",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w26. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-1-sb-w27",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1KqshaRI88-2026-12-14-r1213.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -sk",
+    "source": "Sweetwater Grade 1 lesson plan, week of Dec 14, 2026",
+    "sourceUrl": "https://docs.google.com/document/d/1KqshaRI88x2310iTY0usdStPfp3MN6ToxPvQYvyHvc0/edit",
+    "locator": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "unit": "Week of 12.14.26; Foundations 12.14; Thursday (session 16); Learning Targets",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 1-sb-w27. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w9",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: because, word, work, write",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "earliestEligible": "2026-12-09",
+    "periods": [
+      {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w9. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w10",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: because, word, work, write",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "earliestEligible": "2026-12-09",
+    "periods": [
+      {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w11",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: because, word, work, write",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "earliestEligible": "2026-12-09",
+    "periods": [
+      {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w12",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Long u spelled u_e",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "earliestEligible": "2026-12-09",
+    "periods": [
+      {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w13",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Long u spelled ue",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Wednesday (Session 10), Success Criteria",
+    "earliestEligible": "2026-12-09",
+    "periods": [
+      {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w14",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit vocabulary: adapted, predators, scales",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Reading 12.7 - 12.11, Vocabulary & Strategy",
+    "unit": "Reading 12.7 - 12.11, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w15",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-07-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Prefix re- (again)",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.7 - 12.11, Thursday (Session 11), Success Criteria",
+    "unit": "Phonics 12.7 - 12.11, Thursday (Session 11), Success Criteria",
+    "earliestEligible": "2026-12-10",
+    "periods": [
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-10"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w16",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Long u spelled ew",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Monday (Session 13), Success Criteria",
+    "unit": "Phonics 12.14 - 12.18, Monday (Session 13), Success Criteria",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w17",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Long u spelled u (open syllable)",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Monday (Session 13), Success Criteria",
+    "unit": "Phonics 12.14 - 12.18, Monday (Session 13), Success Criteria",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w18",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit vocabulary: adapted, predators, scales",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Reading 12.14 - 12.18, Vocabulary & Strategy",
+    "unit": "Reading 12.14 - 12.18, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w19",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters kn",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "unit": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w20",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters kn",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "unit": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w21",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters wr",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "unit": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w22",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: after, one, warm, your",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Thursday (Session 16), Success Criteria",
+    "unit": "Phonics 12.14 - 12.18, Thursday (Session 16), Success Criteria",
+    "earliestEligible": "2026-12-17",
+    "periods": [
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-17"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w23",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Prefix un- (opposite of)",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "Phonics 12.14 - 12.18, Friday (Session 17), Learning Target",
+    "unit": "Phonics 12.14 - 12.18, Friday (Session 17), Learning Target",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-18",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-2-sb-w24",
+    "snapshot": "content/sources/lesson-plans/sweetwater-16JOGbY6WN-2026-12-14-r1129.json",
+    "grade": "2",
+    "subject": "Social Studies",
+    "target": "Social Studies vocabulary: Sequoyah and his contributions",
+    "source": "Sweetwater Grade 2 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/16JOGbY6WNqRJvGtqGcOJ1sRTxasDzc8H94zDH-dp-5w/edit",
+    "locator": "SS 12.14-12.18, Friday, I Do",
+    "unit": "SS 12.14-12.18, Friday, I Do",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-18",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 2-sb-w24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w7",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-07-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: Duck! Rabbit!",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/7, Graphic Organizer (Fri 12/11)",
+    "unit": "ELA 12/7, Graphic Organizer (Fri 12/11)",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-11",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w7. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w8",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-07-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: Duck! Rabbit!",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 7",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/7, Graphic Organizer (Fri 12/11)",
+    "unit": "ELA 12/7, Graphic Organizer (Fri 12/11)",
+    "earliestEligible": "2026-12-11",
+    "periods": [
+      {
+        "start": "2026-12-11",
+        "end": "2026-12-11"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w8. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w3",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: I Wanna Iguana",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w3. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w4",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: I Wanna Iguana",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w4. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w5",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: The Lemonade War",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w5. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w6",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: The Lemonade War",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w6. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w9",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading: story mountain / plot",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Station 2 (Story Mountain Investigators), Product",
+    "unit": "ELA 12/14, Station 2 (Story Mountain Investigators), Product",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w9. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w10",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: The Lemonade War",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w11",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading vocabulary: The Lemonade War",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-3-sb-w12",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1QQOJoRIXx-2026-12-14-r1213.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Reading strategy: inferring",
+    "source": "Sweetwater Grade 3 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1QQOJoRIXxsT4uHzZjuVhLm2srpgHpKQlaGRUOZj4weA/edit",
+    "locator": "ELA 12/14, Vocabulary & Strategy",
+    "unit": "ELA 12/14, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 3-sb-w12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w1",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Weather vs. climate",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, Standard 4E4D",
+    "unit": "Dec 14 week (doc 12/14/26), Science, Standard 4E4D",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w1. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w2",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Predicting weather",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, EQ",
+    "unit": "Dec 14 week (doc 12/14/26), Science, EQ",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w2. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w3",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Predicting weather",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, EQ",
+    "unit": "Dec 14 week (doc 12/14/26), Science, EQ",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w3. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w4",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Weather instruments",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "unit": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w4. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w5",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Weather instruments",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "unit": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w5. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w6",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Weather instruments",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "unit": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w6. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-4-sb-w7",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1LcMyi-yuz-2026-12-14-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Weather instruments",
+    "source": "Sweetwater Grade 4 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1LcMyi-yuze43d3fBoB5DUCvOO4cHygxDNQK-Xj5htv8/edit",
+    "locator": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "unit": "Dec 14 week (doc 12/14/26), Science, Standard 4E4A",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 4-sb-w7. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-5-sb-w2",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-14-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: permanent magnets vs. electromagnets (S5P3a)",
+    "source": "Sweetwater Grade 5 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "unit": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 5-sb-w2. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-5-sb-w3",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-14-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: permanent magnets vs. electromagnets (S5P3a)",
+    "source": "Sweetwater Grade 5 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "unit": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-14",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 5-sb-w3. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-5-sb-w4",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-14-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: electricity and circuits (S5P2)",
+    "source": "Sweetwater Grade 5 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "unit": "Science tab 12/14 Science, Vocabulary & Strategy",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 5-sb-w4. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2026-12-5-sb-w5",
+    "snapshot": "content/sources/lesson-plans/sweetwater-1Yqz9D2HYE-2026-12-14-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: natural vs. human-harnessed electricity (S5P2a)",
+    "source": "Sweetwater Grade 5 lesson plan, week of Dec 14",
+    "sourceUrl": "https://docs.google.com/document/d/1Yqz9D2HYEdw7NYbzCcjgPlUjkcwDwVUlOgkirT0NnhM/edit",
+    "locator": "Science tab 12/14 Science, Retrieval Activator (warm-up)",
+    "unit": "Science tab 12/14 Science, Retrieval Activator (warm-up)",
+    "earliestEligible": "2026-12-18",
+    "periods": [
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-18"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2026-12 batch item 5-sb-w5. Original ClassThread clue."
   },
   {
     "id": "paced-2027-01-1-sb-0",
@@ -8624,28 +9548,6 @@
     "note": "Teacher-approved 2027-01 batch item 1-sb-6. Original ClassThread clue."
   },
   {
-    "id": "paced-2027-01-1-sb-7",
-    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
-    "grade": "1",
-    "subject": "Literacy",
-    "target": "Plurals with CVCe words (long a_e + s)",
-    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
-    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
-    "locator": "Jan 4–8; Friday 8; Phonics row",
-    "unit": "Jan 4–8; Friday 8; Phonics row",
-    "earliestEligible": "2027-01-08",
-    "periods": [
-      {
-        "start": "2027-01-08",
-        "end": "2027-01-08"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2027-01 batch item 1-sb-7. Original ClassThread clue."
-  },
-  {
     "id": "paced-2027-01-1-sb-8",
     "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
     "grade": "1",
@@ -8691,7 +9593,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-0",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long i (igh)",
@@ -8713,7 +9615,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-1",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long e (ee)",
@@ -8735,7 +9637,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-2",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long o (ow)",
@@ -8757,7 +9659,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-3",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long u (u_e)",
@@ -8779,7 +9681,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-4",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long u (u_e)",
@@ -8801,7 +9703,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-5",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: long u (ew)",
@@ -8823,7 +9725,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-6",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: silent letters (wr)",
@@ -8845,7 +9747,7 @@
   },
   {
     "id": "paced-2027-01-2-sb-7",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
     "grade": "2",
     "subject": "Literacy",
     "target": "Unit 3 review: silent letters (mb)",
@@ -8864,28 +9766,6 @@
     "timing": "documented",
     "review": "approved",
     "note": "Teacher-approved 2027-01 batch item 2-sb-7. Original ClassThread clue."
-  },
-  {
-    "id": "paced-2027-01-2-sb-8",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-3.json",
-    "grade": "2",
-    "subject": "Literacy",
-    "target": "Unit 3 review: r-controlled vowel ar",
-    "source": "DCSS 2nd Grade ELA Pacing Calendar",
-    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
-    "locator": "Jan 4–8, Friday 8 (Sessions 29 & 30), Phonics row",
-    "unit": "Jan 4–8, Friday 8 (Sessions 29 & 30), Phonics row",
-    "earliestEligible": "2027-01-08",
-    "periods": [
-      {
-        "start": "2027-01-08",
-        "end": "2027-01-08"
-      }
-    ],
-    "category": "skill-practice",
-    "timing": "documented",
-    "review": "approved",
-    "note": "Teacher-approved 2027-01 batch item 2-sb-8. Original ClassThread clue."
   },
   {
     "id": "paced-2027-01-3-sb-0",
@@ -8999,7 +9879,7 @@
   },
   {
     "id": "paced-2027-01-3-sb-5",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-9.json",
+    "snapshot": "content/sources/pacing-support-3rd-ss-2027-01-r1213.json",
     "grade": "3",
     "subject": "Literacy",
     "target": "Social Studies: British Colonial America",
@@ -9087,7 +9967,7 @@
   },
   {
     "id": "paced-2027-01-4-sb-0",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Roles in an ecosystem",
@@ -9109,7 +9989,7 @@
   },
   {
     "id": "paced-2027-01-4-sb-1",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Roles in an ecosystem",
@@ -9131,7 +10011,7 @@
   },
   {
     "id": "paced-2027-01-4-sb-2",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Roles in an ecosystem",
@@ -9153,7 +10033,7 @@
   },
   {
     "id": "paced-2027-01-4-sb-3",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Ecosystems",
@@ -9168,14 +10048,14 @@
         "end": "2027-01-08"
       }
     ],
-    "category": "source-listed",
+    "category": "skill-practice",
     "timing": "documented",
     "review": "approved",
     "note": "Teacher-approved 2027-01 batch item 4-sb-3. Original ClassThread clue."
   },
   {
     "id": "paced-2027-01-4-sb-4",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-10.json",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Ecosystems",
@@ -9263,7 +10143,7 @@
   },
   {
     "id": "paced-2027-01-4-sb-8",
-    "snapshot": "content/sources/spelling-bee-2026-10-09-11.json",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
     "grade": "4",
     "subject": "Literacy",
     "target": "Westward expansion",
@@ -9329,7 +10209,7 @@
   },
   {
     "id": "paced-2027-01-5-sb-1",
-    "snapshot": "content/sources/support-20-2026-11-15.json",
+    "snapshot": "content/sources/pacing-support-5th-math-2027-01-r1213.json",
     "grade": "5",
     "subject": "Literacy",
     "target": "Math: fraction as division (5.NR.3.1)",
@@ -9524,5 +10404,2073 @@
     "timing": "documented",
     "review": "approved",
     "note": "Teacher-approved 2027-01 batch item 5-sb-9. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-10",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -mp",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "unit": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-11",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -nd",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "unit": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-12",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending blend -nt",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "unit": "Dec 7–11; Wednesday 9; Phonics row (district session 18)",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-13",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: any, many, most, want",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-14",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: any, many, most, want",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-15",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-08.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: any, many, most, want",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "unit": "Dec 7–11; Monday 7; High-Frequency Words row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-16",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Plurals with CVCe words (long a_e + s)",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; I Can",
+    "unit": "Dec 14–18; I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-17",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Long a: a_e",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "unit": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-18",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Long a: a_e",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "unit": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-19",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Long a: a_e",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "unit": "Dec 14–18; Monday 14; Phonics row (district session 21)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-20",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Short a with ending blend -nd",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Thursday 17; Phonics row (district session 24)",
+    "unit": "Dec 14–18; Thursday 17; Phonics row (district session 24)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-21",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Short a with ending blend -mp",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Thursday 17; Phonics row (district session 24)",
+    "unit": "Dec 14–18; Thursday 17; Phonics row (district session 24)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-22",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: other, people, too, write",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-23",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: other, people, too, write",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-24",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: other, people, too, write",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-25",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-15.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Super Words: other, people, too, write",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "unit": "Dec 14–18; Monday 14; High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-25. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-26",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Beginning blend gr-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-26. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-27",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Beginning blend dr-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-27. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-28",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Beginning blend sn-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-28. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-29",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Beginning blend sw-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-29. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-30",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending -ed",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-30. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-31",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Ending -ing",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "unit": "Jan 4–8; Wednesday 6; Phonics row (district session 27)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-31. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-32",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend spl-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Thursday 7; Phonics row (district session 28)",
+    "unit": "Jan 4–8; Thursday 7; Phonics row (district session 28)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-32. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-1-sb-33",
+    "snapshot": "content/sources/linked-1-literacy-2026-11-22.json",
+    "grade": "1",
+    "subject": "Literacy",
+    "target": "Three-letter blend spr-",
+    "source": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 4–8; Thursday 7; Phonics row (district session 28)",
+    "unit": "Jan 4–8; Thursday 7; Phonics row (district session 28)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 1-sb-33. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-9",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters mb",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-9. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-10",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters mb",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-11",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Silent letters gn",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "unit": "Dec 7–11, Wednesday 9 (Session 18), Phonics row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-12",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit vocabulary: den, store, horizon",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
+    "unit": "Dec 7–11, Wednesday 9 (Session 18), Vocabulary row",
+    "earliestEligible": "2027-01-08",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-13",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "r-controlled vowel ar",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-14",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "r-controlled vowel ar",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-15",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "r-controlled vowel ar",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-16",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Multisyllabic words with r-controlled vowels",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, I Can",
+    "unit": "Dec 14–18, I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-17",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: more, now, only, our",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-18",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: more, now, only, our",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-19",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "High-frequency words: more, now, only, our",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), High-Frequency Words row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-20",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 vocabulary: seedling, nearby, signal",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-21",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 vocabulary: seedling, nearby, signal",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-22",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 vocabulary: seedling, nearby, signal",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "unit": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-23",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: r-controlled vowel ar",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "unit": "Dec 14–18, Monday 14 (Session 21), Phonics row",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-24",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long i (igh)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "unit": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-25",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long e (ea)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "unit": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-25. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-26",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long o (oa)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "unit": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-26. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-27",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long o (ow)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "unit": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-27. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-28",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long u (u_e)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "unit": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-28. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-29",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long u (ue)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "unit": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-29. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-30",
+    "snapshot": "content/sources/pacing-support-2nd-ela-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 review: long u (u)",
+    "source": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "unit": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-30. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-2-sb-31",
+    "snapshot": "content/sources/pacing-support-2nd-writing-2027-01-r1213.json",
+    "grade": "2",
+    "subject": "Literacy",
+    "target": "Unit 3 vocabulary (end-of-unit writing prompt)",
+    "source": "2nd Grade writing units",
+    "sourceUrl": "https://docs.google.com/document/d/1jD5VaZyPImoY-nk9g99MenC14NPPzkmauYsqodrPbOs/edit",
+    "locator": "Unit 3 Week 6, Learning Objective",
+    "unit": "Unit 3 Week 6, Learning Objective",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 2-sb-31. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-9",
+    "snapshot": "content/sources/pacing-support-3rd-math-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Math",
+    "target": "Math 3.NR.4.1: what a fraction is",
+    "source": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "unit": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-9. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-10",
+    "snapshot": "content/sources/pacing-support-3rd-math-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Math",
+    "target": "Math 3.NR.4.1: parts of a fraction",
+    "source": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "unit": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-11",
+    "snapshot": "content/sources/pacing-support-3rd-math-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Math",
+    "target": "Math 3.NR.4.1: parts of a fraction",
+    "source": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "unit": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-12",
+    "snapshot": "content/sources/pacing-support-3rd-math-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Math",
+    "target": "Math 3.NR.4.1: partition a number line",
+    "source": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "unit": "Weekly catalog, Jan 11–15 (Unit 4: Fractions), I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-13",
+    "snapshot": "content/sources/pacing-support-3rd-science-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Science",
+    "target": "Science S3L1: ecosystems",
+    "source": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Jan 11–15, Brain Pop",
+    "unit": "Weekly catalog, Jan 11–15, Brain Pop",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-14",
+    "snapshot": "content/sources/pacing-support-3rd-science-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Science",
+    "target": "Science S3L1: Georgia regions and habitats",
+    "source": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Unit 2 plan, Acquisition (Students will know)",
+    "unit": "Unit 2 plan, Acquisition (Students will know)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-15",
+    "snapshot": "content/sources/pacing-support-3rd-ss-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Social Studies",
+    "target": "Social Studies SS3H3: Jamestown and the colonies",
+    "source": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Jan 11–15, Additional Resources",
+    "unit": "Weekly catalog, Jan 11–15, Additional Resources",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-16",
+    "snapshot": "content/sources/support-9.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Writing Unit 4: Informational",
+    "source": "3rd Grade Writing Rope Lesson Plan Template",
+    "sourceUrl": "https://docs.google.com/document/d/1lDR7GbKTLneiUoogcd5u-cbnKN1ZjGjGwTyUDn20Atk/edit?usp=sharing",
+    "locator": "Unit 4 Informational, Week of",
+    "unit": "Unit 4 Informational, Week of",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-17",
+    "snapshot": "content/sources/support-9.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Writing Unit 4: concluding statement (3.T.T.2.d)",
+    "source": "3rd Grade Writing Rope Lesson Plan Template",
+    "sourceUrl": "https://docs.google.com/document/d/1lDR7GbKTLneiUoogcd5u-cbnKN1ZjGjGwTyUDn20Atk/edit?usp=sharing",
+    "locator": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "unit": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-18",
+    "snapshot": "content/sources/pacing-support-3rd-math-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Math",
+    "target": "Math 3.NR.4.3: equivalent fractions",
+    "source": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Jan 18–22 (Unit 4: Fractions), I Can",
+    "unit": "Weekly catalog, Jan 18–22 (Unit 4: Fractions), I Can",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-19",
+    "snapshot": "content/sources/pacing-support-3rd-science-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Science",
+    "target": "Science S3L1: properties of plants",
+    "source": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Jan 18–22, Science A-Z",
+    "unit": "Weekly catalog, Jan 18–22, Science A-Z",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-20",
+    "snapshot": "content/sources/pacing-support-3rd-science-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Science",
+    "target": "Science S3L1: plant adaptations",
+    "source": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Jan 18–22, Brain Pop",
+    "unit": "Weekly catalog, Jan 18–22, Brain Pop",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-21",
+    "snapshot": "content/sources/pacing-support-3rd-science-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Science",
+    "target": "Science S3L1: plant adaptations",
+    "source": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Jan 18–22, Brain Pop",
+    "unit": "Weekly catalog, Jan 18–22, Brain Pop",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-22",
+    "snapshot": "content/sources/pacing-support-3rd-ss-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Social Studies",
+    "target": "Social Studies SS3H3: colonial life",
+    "source": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Jan 11–15, GaDOE Inspire",
+    "unit": "Weekly catalog, Jan 11–15, GaDOE Inspire",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-23",
+    "snapshot": "content/sources/pacing-support-3rd-ss-2027-01-r1213.json",
+    "grade": "3",
+    "subject": "Social Studies",
+    "target": "Social Studies SS3H3: colonial farmers",
+    "source": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Jan 18–22, GaDOE Inspire",
+    "unit": "Weekly catalog, Jan 18–22, GaDOE Inspire",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-24",
+    "snapshot": "content/sources/support-9.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Writing Unit 4: develop a topic with definitions (3.T.T.2.d)",
+    "source": "3rd Grade Writing Rope Lesson Plan Template",
+    "sourceUrl": "https://docs.google.com/document/d/1lDR7GbKTLneiUoogcd5u-cbnKN1ZjGjGwTyUDn20Atk/edit?usp=sharing",
+    "locator": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "unit": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-3-sb-25",
+    "snapshot": "content/sources/support-9.json",
+    "grade": "3",
+    "subject": "Literacy",
+    "target": "Writing Unit 4: expository techniques (3.T.T.2.d)",
+    "source": "3rd Grade Writing Rope Lesson Plan Template",
+    "sourceUrl": "https://docs.google.com/document/d/1lDR7GbKTLneiUoogcd5u-cbnKN1ZjGjGwTyUDn20Atk/edit?usp=sharing",
+    "locator": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "unit": "Unit 4 Informational, Georgia Standard(s) Addressed",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 3-sb-25. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-10",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Math",
+    "target": "Add and subtract fractions using equations",
+    "source": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Jan 11–15, Unit 4 (iReady Lesson 20), I Can",
+    "unit": "Weekly block Jan 11–15, Unit 4 (iReady Lesson 20), I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-11",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Westward expansion effects on people and cultures",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Jan 11–15, Unit 4: The Nation Expands, I Can",
+    "unit": "Weekly block Jan 11–15, Unit 4: The Nation Expands, I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-12",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Westward expansion",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Jan 11–15, Unit 4: The Nation Expands, I Can",
+    "unit": "Weekly block Jan 11–15, Unit 4: The Nation Expands, I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-13",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Economics in westward expansion (SS4E1)",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "unit": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-14",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Economics in westward expansion (SS4E1)",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "unit": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-15",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Economics in westward expansion (SS4E1)",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "unit": "Unit overview table, Unit 4: The Nation Expands (Jan 11–15 standards list SS4E1)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-16",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Math",
+    "target": "Mixed numbers and improper fractions",
+    "source": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "UbD planning document, Unit 4, Vocabulary",
+    "unit": "UbD planning document, Unit 4, Vocabulary",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-17",
+    "snapshot": "content/sources/pacing-support-4th-math-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Math",
+    "target": "Add and subtract mixed numbers with regrouping",
+    "source": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "UbD planning document, Unit 4, Stage 2 Success Criteria (4.NR.4.4–4.6)",
+    "unit": "UbD planning document, Unit 4, Stage 2 Success Criteria (4.NR.4.4–4.6)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-18",
+    "snapshot": "content/sources/pacing-support-4th-science-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Science",
+    "target": "Changes in an ecosystem (4L1CD Environment and Communities)",
+    "source": "4th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1fMsdaVkqkBFjQOxbeoeDo6FNTYt9Z6XY9tO-XstCr8I/edit",
+    "locator": "Weekly blocks Jan 4–8 through Jan 18–22, STEMScopes",
+    "unit": "Weekly blocks Jan 4–8 through Jan 18–22, STEMScopes",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-19",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Causes of the Civil War",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Jan 18–22, Resources (BrainPOP)",
+    "unit": "Weekly block Jan 18–22, Resources (BrainPOP)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-4-sb-20",
+    "snapshot": "content/sources/pacing-support-4th-social-studies-2027-01-r1213.json",
+    "grade": "4",
+    "subject": "Social Studies",
+    "target": "Causes of the Civil War",
+    "source": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Jan 18–22, Resources (BrainPOP)",
+    "unit": "Weekly block Jan 18–22, Resources (BrainPOP)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 4-sb-20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-10",
+    "snapshot": "content/sources/pacing-support-5th-math-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Math",
+    "target": "Math: multiplication as scaling (5.NR.3.5)",
+    "source": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "unit": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "earliestEligible": "2027-01-14",
+    "periods": [
+      {
+        "start": "2027-01-14",
+        "end": "2027-01-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-10. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-11",
+    "snapshot": "content/sources/pacing-support-5th-math-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Math",
+    "target": "Math: multiplication as scaling (5.NR.3.5)",
+    "source": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "unit": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "earliestEligible": "2027-01-14",
+    "periods": [
+      {
+        "start": "2027-01-14",
+        "end": "2027-01-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-11. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-12",
+    "snapshot": "content/sources/pacing-support-5th-math-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Math",
+    "target": "Math: multiplication as scaling (5.NR.3.5)",
+    "source": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "unit": "Unit 3 UbD weekly table, Jan 11–15, I Can",
+    "earliestEligible": "2027-01-14",
+    "periods": [
+      {
+        "start": "2027-01-14",
+        "end": "2027-01-14"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-12. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-13",
+    "snapshot": "content/sources/support-19.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Grammar: contractions (Daily Dose of Grammar Days 96-99)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit?usp=sharing",
+    "locator": "Daily Dose of Grammar Skills Weekly Outline, Day 96-99 (Day 100 assessment)",
+    "unit": "Daily Dose of Grammar Skills Weekly Outline, Day 96-99 (Day 100 assessment)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-13. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-14",
+    "snapshot": "content/sources/support-19.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Grammar: irregular verbs (Daily Dose of Grammar Days 96-99)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit?usp=sharing",
+    "locator": "Daily Dose of Grammar Skills Weekly Outline, Day 96-99 (Day 100 assessment)",
+    "unit": "Daily Dose of Grammar Skills Weekly Outline, Day 96-99 (Day 100 assessment)",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-14. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-15",
+    "snapshot": "content/sources/support-19.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Writing: opinion/argument claims (Writing Unit 4)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit?usp=sharing",
+    "locator": "Unit 4 Opinion Writing Rope lesson (01/06/27-02/13/27), WE DO Prompts",
+    "unit": "Unit 4 Opinion Writing Rope lesson (01/06/27-02/13/27), WE DO Prompts",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-15. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-16",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: plant and animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 UbD Stage 1, Vocabulary",
+    "unit": "Unit 4 UbD Stage 1, Vocabulary",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-16. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-17",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: parts of plant and animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Weekly box Jan 11–15, Unit 4: Cells and Microorganisms, I Can",
+    "unit": "Weekly box Jan 11–15, Unit 4: Cells and Microorganisms, I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-17. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-18",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: parts of plant and animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Weekly box Jan 11–15, Unit 4: Cells and Microorganisms, I Can",
+    "unit": "Weekly box Jan 11–15, Unit 4: Cells and Microorganisms, I Can",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-18. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-19",
+    "snapshot": "content/sources/pacing-support-5th-ss-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Social Studies",
+    "target": "Social Studies: Pearl Harbor and U.S. entry into World War II (SS5H4)",
+    "source": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly box Jan 11–15, Unit 6: Another World War, Resources",
+    "unit": "Weekly box Jan 11–15, Unit 6: Another World War, Resources",
+    "earliestEligible": "2027-01-15",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      }
+    ],
+    "category": "source-listed",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-19. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-20",
+    "snapshot": "content/sources/pacing-support-5th-math-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Math",
+    "target": "Math: divide with unit fractions (5.NR.3.6)",
+    "source": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Unit 3 UbD weekly table, Jan 18–22, I Can",
+    "unit": "Unit 3 UbD weekly table, Jan 18–22, I Can",
+    "earliestEligible": "2027-01-19",
+    "periods": [
+      {
+        "start": "2027-01-19",
+        "end": "2027-01-19"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-20. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-21",
+    "snapshot": "content/sources/support-19.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Grammar: colons (Daily Dose of Grammar Days 101-104)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit?usp=sharing",
+    "locator": "Daily Dose of Grammar Skills Weekly Outline, Day 101-104 (Day 105 assessment)",
+    "unit": "Daily Dose of Grammar Skills Weekly Outline, Day 101-104 (Day 105 assessment)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-21. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-22",
+    "snapshot": "content/sources/support-19.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Grammar: adverbs (Daily Dose of Grammar Days 101-104)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit?usp=sharing",
+    "locator": "Daily Dose of Grammar Skills Weekly Outline, Day 101-104 (Day 105 assessment)",
+    "unit": "Daily Dose of Grammar Skills Weekly Outline, Day 101-104 (Day 105 assessment)",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-22. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-23",
+    "snapshot": "content/sources/support-19-2026-11-22.json",
+    "grade": "5",
+    "subject": "Literacy",
+    "target": "Writing: opinion essay concluding statement (Writing Unit 4)",
+    "source": "5th Grade Writing_Rope_Lesson_Plan_Template",
+    "sourceUrl": "https://docs.google.com/document/d/1D9vNy10flWo_ahqCEm9k9HlCYZByh--diiXtXPHEujI/edit",
+    "locator": "Unit 4 Opinion Writing Rope lesson (01/06/27-02/13/27), Georgia Standard(s) Addressed",
+    "unit": "Unit 4 Opinion Writing Rope lesson (01/06/27-02/13/27), Georgia Standard(s) Addressed",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-23. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-24",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: plant vs. animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "unit": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-24. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-25",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: parts of plant and animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "unit": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-25. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-26",
+    "snapshot": "content/sources/pacing-support-5th-science-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Science",
+    "target": "Science: observing plant and animal cells (S5L3)",
+    "source": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "unit": "Unit 4 weekly table, Jan 18–22 (5L3ABC Cells cont.), I Can",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-26. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-27",
+    "snapshot": "content/sources/pacing-support-5th-ss-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Social Studies",
+    "target": "Social Studies: D-Day (SS5H4)",
+    "source": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly box Jan 18–22, Unit 6: Another World War, Resources",
+    "unit": "Weekly box Jan 18–22, Unit 6: Another World War, Resources",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-27. Original ClassThread clue."
+  },
+  {
+    "id": "paced-2027-01-5-sb-28",
+    "snapshot": "content/sources/pacing-support-5th-ss-2027-01-r1213.json",
+    "grade": "5",
+    "subject": "Social Studies",
+    "target": "Social Studies: the decision to drop the atomic bomb (SS5H4)",
+    "source": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly box Jan 18–22, Unit 6: Another World War, Resources",
+    "unit": "Weekly box Jan 18–22, Unit 6: Another World War, Resources",
+    "earliestEligible": "2027-01-22",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-22"
+      }
+    ],
+    "category": "skill-practice",
+    "timing": "documented",
+    "review": "approved",
+    "note": "Teacher-approved 2027-01 batch item 5-sb-28. Original ClassThread clue."
   }
 ]

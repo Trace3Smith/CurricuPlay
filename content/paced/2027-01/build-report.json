@@ -1,8 +1,8 @@
 {
  "batch": "2027-01",
- "jeopardy": 38,
- "fourCorners": 30,
- "spellingBeeNew": 48,
+ "jeopardy": 113,
+ "fourCorners": 83,
+ "spellingBeeNew": 140,
  "spellingBeeResolved": [],
  "skipped": [
   {
@@ -39,6 +39,86 @@
   },
   {
    "id": "K-sb-8",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "1-sb-7",
+   "reason": "remove"
+  },
+  {
+   "id": "2-sb-8",
+   "reason": "remove"
+  },
+  {
+   "id": "2-jp-4",
+   "reason": "remove"
+  },
+  {
+   "id": "5-jp-3",
+   "reason": "remove"
+  },
+  {
+   "id": "K-sb-9",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-10",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-11",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-12",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-13",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-14",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-15",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-16",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-17",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-18",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-19",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-20",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-21",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-22",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-23",
+   "reason": "held: Kindergarten photo not made yet (image generation)"
+  },
+  {
+   "id": "K-sb-24",
    "reason": "held: Kindergarten photo not made yet (image generation)"
   }
  ]
