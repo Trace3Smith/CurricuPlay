@@ -13,8 +13,9 @@ Outputs:
 
 Run: python3 scripts/build-paced-batch.py 2026-10
 Only approved items are written. Removed items never reach the games.
+Four Corners answers are spread over corners A–D here (see spread_corners), because the game shows choices in file order.
 """
-import datetime, json, re, sys
+import datetime, hashlib, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,6 +84,42 @@ def also_accept(word, value, where):
 def slug(text):
     return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')[:40]
 
+# Choices that only make sense where they were written: "All of the above", "Both", "None of these", "A and B".
+FIXED_CHOICE = re.compile(r'^(all|none|any|some|most)( of (the|these|those|them)\b.*)?$|^(both|neither)\b|\b(above|below)$|\b[A-D] (and|or) [A-D]\b', re.I)
+NUMBER_WORD = r'(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)'
+# Text that points at a choice by its place ("the second choice is a simile", "corner B").
+NAMES_A_PLACE = re.compile(r'\b(first|second|third|fourth|last) (choice|answer|option|corner)\b|\b(choice|answer|option|corner) [A-D]\b', re.I)
+
+def is_number(choice):
+    c = choice.strip().rstrip('.')
+    return len(c.split()) <= 6 and bool(re.search(r'\d', c)) or bool(re.fullmatch(NUMBER_WORD + r'( \S+)?', c, re.I))
+
+def fixed_corners(it):
+    """The corners whose choice must stay where it was written."""
+    choices = it['choices']
+    if it.get('topic') or it.get('spokenTarget') or all(map(is_number, choices)) or NAMES_A_PLACE.search(f"{it['question']} {it.get('explanation', '')}"):
+        return set(range(4))
+    return {i for i, c in enumerate(choices) if FIXED_CHOICE.search(c.strip().rstrip('.'))}
+
+def spread_corners():
+    """{item id: (choices, correctIndex)}, with each grade's correct answers spread evenly over the four corners.
+    The answer swaps places with the choice in the grade's least-used corner; ties are settled by a hash of the item id.
+    Every review row counts, shipped or not: rows are only ever appended, so a later hold, release or removal
+    does not move the answers of other questions."""
+    used, placed = {}, {}
+    for r in review:
+        if r['game'] != 'fourCorners': continue
+        it = {**r['item'], **edits.get(r['id'], {})}
+        choices, at, fixed = list(it['choices']), it['correctIndex'], fixed_corners(it)
+        count = used.setdefault(r['grade'], [0, 0, 0, 0])
+        if at not in fixed:
+            seed = lambda corner: hashlib.sha256(f'{BATCH}:{r["id"]}:{corner}'.encode()).hexdigest()
+            to = min((c for c in range(4) if c not in fixed), key=lambda c: (count[c], seed(c)))
+            choices[at], choices[to] = choices[to], choices[at]; at = to
+        count[at] += 1; placed[r['id']] = (choices, at)
+    return placed
+
+corner_layout = spread_corners()
 jeopardy, corners, sb_new, sb_evidence, sb_updates = [], [], [], [], {}
 sb_bank = read(ROOT / 'src/data/spelling-bee-pacing.json')
 own = lambda w: w.get('source', '').endswith(f'paced batch {BATCH}')  # entries created by an earlier run of this batch
@@ -116,7 +153,7 @@ for r in review:
             question=it['question'], answer=it['answer'], standard=it.get('standard') or None, session=None if it.get('standard') else ev['locator'],
             questionType='short-answer', teacherRead=bool(it.get('teacherRead', False)), **common))
     elif game == 'fourCorners':
-        choices = it['choices']; answer = choices[it['correctIndex']]
+        choices, correct = corner_layout[rid]; answer = choices[correct]
         # Topic drills reuse prompts ("Which word has a vowel team?"), so their id names the word said (sight words)
         # or the batch item (decoding) instead of the prompt.
         spoken = it.get('spokenTarget')
@@ -124,7 +161,7 @@ for r in review:
                else f'fc-paced-{BATCH}-{g}-{slug(it["question"])}')
         extra = {k: it[k] for k in ('topic', 'spokenTarget') if it.get(k)}
         corners.append(dict(id=qid, subject=it['subject'], difficulty=it.get('difficulty', 1),
-            question=it['question'], answer=answer, choices=choices, correctIndex=it['correctIndex'], explanation=it.get('explanation', ''),
+            question=it['question'], answer=answer, choices=choices, correctIndex=correct, explanation=it.get('explanation', ''),
             standard=it.get('standard') or None, session=None if it.get('standard') else ev['locator'],
             questionType='four-corners', teacherRead=True, **extra, **common))
     else:

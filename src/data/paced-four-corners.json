@@ -10729,12 +10729,12 @@
   "question": "Where do plant roots grow?",
   "answer": "In the soil",
   "choices": [
-   "In the soil",
+   "On the moon",
    "In the sky",
    "In a cloud",
-   "On the moon"
+   "In the soil"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Roots grow down into the soil.",
   "standard": "SKE2",
   "session": null,
@@ -10774,10 +10774,10 @@
   "choices": [
    "Rock",
    "Soil",
-   "Water",
-   "Toy car"
+   "Toy car",
+   "Water"
   ],
-  "correctIndex": 3,
+  "correctIndex": 2,
   "explanation": "Rocks, soil, and water come from Earth. A toy car is made by people.",
   "standard": "SKE2",
   "session": null,
@@ -10857,11 +10857,11 @@
   "answer": "Hop",
   "choices": [
    "Tree",
-   "Hop",
+   "Dog",
    "Cup",
-   "Dog"
+   "Hop"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Hop is something you do, so it is a verb.",
   "standard": null,
   "session": "Week of Nov 9–13; Thursday 12",
@@ -10904,12 +10904,12 @@
   "question": "How can trees help animals?",
   "answer": "They give them a home",
   "choices": [
-   "They give them a home",
    "They drive them to school",
+   "They give them a home",
    "They do their homework",
    "They read them books"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Trees give animals a safe home, like a nest in the branches or a hole in the trunk.",
   "standard": null,
   "session": "Unit 3: Thank You, Trees! — Essential Question (unit opens Mon Nov 9)",
@@ -10952,12 +10952,12 @@
   "question": "Which one is a service?",
   "answer": "A doctor checking you",
   "choices": [
-   "A doctor checking you",
+   "A shoe",
    "A toy car",
    "A banana",
-   "A shoe"
+   "A doctor checking you"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A service is work someone does for you. Toys, bananas, and shoes are goods.",
   "standard": "SSKE2",
   "session": null,
@@ -11001,11 +11001,11 @@
   "answer": "Jam",
   "choices": [
    "Fan",
-   "Jam",
    "Top",
+   "Jam",
    "Bed"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Jam begins with /j/, the sound of the letter J.",
   "standard": null,
   "session": "Week of Nov 16–20; Monday 16",
@@ -11096,12 +11096,12 @@
   "question": "What do many families do on Thanksgiving?",
   "answer": "Share a meal and give thanks",
   "choices": [
-   "Share a meal and give thanks",
    "Hunt for eggs",
+   "Share a meal and give thanks",
    "Go trick-or-treating",
    "Build a snowman"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Thanksgiving is a tradition of sharing a meal and being thankful.",
   "standard": "SSKG1",
   "session": null,
@@ -11281,12 +11281,12 @@
   "question": "A weather chart shows: Sunny 3 days, Rainy 2 days, Cloudy 0 days, Windy 1 day. Which weather did NOT happen?",
   "answer": "Cloudy",
   "choices": [
-   "Cloudy",
    "Sunny",
+   "Cloudy",
    "Rainy",
    "Windy"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Cloudy has 0 days, so it did not happen.",
   "standard": "S1E1.a",
   "session": null,
@@ -11473,11 +11473,11 @@
   "answer": "Rain",
   "choices": [
    "Snow",
-   "Rain",
+   "Hail",
    "Sleet",
-   "Hail"
+   "Rain"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Rain is liquid water. Snow, sleet, and hail are frozen, so they are solids.",
   "standard": "S1E1.b",
   "session": null,
@@ -11711,12 +11711,12 @@
   "question": "Which word has a soft g, the sound you hear at the start of \"giant\"?",
   "answer": "cage",
   "choices": [
-   "goat",
-   "flag",
    "cage",
+   "flag",
+   "goat",
    "gum"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "In cage, the g before e makes the soft /j/ sound.",
   "standard": null,
   "session": "Nov 2–6, Wednesday 4 (Session 27), Phonics row",
@@ -11759,12 +11759,12 @@
   "question": "Which word starts with the three-letter blend spr?",
   "answer": "spring",
   "choices": [
-   "spring",
    "string",
+   "spring",
    "scrub",
    "splash"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Spring starts with s-p-r. String starts with str, scrub with scr, splash with spl.",
   "standard": null,
   "session": "Nov 2–6, Thursday 5 (Session 28), Phonics row",
@@ -11855,11 +11855,11 @@
   "answer": "Coastal Plain",
   "choices": [
    "Blue Ridge",
-   "Coastal Plain",
    "Appalachian Plateau",
+   "Coastal Plain",
    "Ridge and Valley"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "The Coastal Plain is Georgia's largest region. It covers most of the southern part of the state.",
   "standard": "SS2G1",
   "session": null,
@@ -12095,11 +12095,11 @@
   "answer": "scorching",
   "choices": [
    "nice",
-   "big",
+   "scorching",
    "okay",
-   "scorching"
+   "big"
   ],
-  "correctIndex": 3,
+  "correctIndex": 1,
   "explanation": "Scorching means extremely hot. It paints a clearer picture than a vague word.",
   "standard": null,
   "session": "Unit 3 Week 1 (Week of November 9), I DO Think-Aloud, Day 2",
@@ -12189,12 +12189,12 @@
   "question": "A desert animal has adapted to its habitat. What does that mean?",
   "answer": "Its body or actions help it live there",
   "choices": [
-   "It just moved there yesterday",
+   "Its body or actions help it live there",
    "It is a nonliving thing",
    "It cannot find any food there",
-   "Its body or actions help it live there"
+   "It just moved there yesterday"
   ],
-  "correctIndex": 3,
+  "correctIndex": 0,
   "explanation": "Adapted means the animal has body parts or behaviors that help it survive where it lives.",
   "standard": null,
   "session": "Nov 16–20, Wednesday 18 (Session 8), Vocabulary row",
@@ -12237,12 +12237,12 @@
   "question": "Which of these is a story element?",
   "answer": "The setting",
   "choices": [
-   "The setting",
-   "The page number",
    "The price of the book",
+   "The page number",
+   "The setting",
    "The barcode"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Setting (where and when) is a story element, like characters and plot.",
   "standard": "3.T.C.2",
   "session": null,
@@ -12331,12 +12331,12 @@
   "question": "Which dead fish has the BEST chance of becoming a fossil?",
   "answer": "One quickly buried in mud at the bottom of a lake",
   "choices": [
-   "One left in the sun on a beach",
-   "One eaten by a bear",
    "One quickly buried in mud at the bottom of a lake",
+   "One eaten by a bear",
+   "One left in the sun on a beach",
    "One washed down a drain"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "Being buried quickly protects remains so they can slowly turn into a fossil.",
   "standard": "S3E2b",
   "session": null,
@@ -12415,12 +12415,12 @@
   "question": "John Cabot sailed to North America in 1497. Which country paid for his voyage?",
   "answer": "England",
   "choices": [
-   "England",
    "Spain",
+   "England",
    "China",
    "Mexico"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "John Cabot was born in Italy but sailed for England.",
   "standard": "SS3H2",
   "session": null,
@@ -12457,12 +12457,12 @@
   "question": "Story 1: An ant gathers food all summer and has plenty in winter. Story 2: A boy saves his money for months and buys a bike. Which theme do both share?",
   "answer": "Planning ahead pays off",
   "choices": [
-   "Summer is the best season",
    "Planning ahead pays off",
+   "Summer is the best season",
    "Bikes are fun to ride",
    "Ants are very small"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "In both stories, working and saving early leads to a good result.",
   "standard": "3.T.C.2",
   "session": null,
@@ -12507,10 +12507,10 @@
   "choices": [
    "The ball bounces back over the fence by itself",
    "A giant lifts her over the fence",
-   "She waits until her neighbor gets home and asks for it",
-   "The fence melts away"
+   "The fence melts away",
+   "She waits until her neighbor gets home and asks for it"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "A realistic ending is something that could really happen.",
   "standard": "3.T.T.1",
   "session": null,
@@ -12555,10 +12555,10 @@
   "choices": [
    "Palm trees grow best in snow",
    "The fossils must be fake",
-   "Fossils cannot tell us anything",
-   "Long ago, that place was warmer"
+   "Long ago, that place was warmer",
+   "Fossils cannot tell us anything"
   ],
-  "correctIndex": 3,
+  "correctIndex": 2,
   "explanation": "Fossils give clues about what an environment was like long ago.",
   "standard": "S3E2a",
   "session": null,
@@ -12689,12 +12689,12 @@
   "question": "Which of these animals is an invertebrate?",
   "answer": "Snail",
   "choices": [
-   "Snail",
-   "Dog",
    "Frog",
+   "Dog",
+   "Snail",
    "Eagle"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "A snail has no backbone. Dogs, frogs, and eagles all have backbones.",
   "standard": "S3E2",
   "session": null,
@@ -12784,11 +12784,11 @@
   "answer": "Many families waited in long lines for free meals.",
   "choices": [
    "Families bought new cars every year.",
-   "Every grown-up had a job.",
    "Many families waited in long lines for free meals.",
+   "Every grown-up had a job.",
    "Stores gave away free toys."
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "Waiting in food lines shows people did not have enough money for food.",
   "standard": "4.T.SS.1, 4.F.H.3 (week list; per-item mapping not stated)",
   "session": null,
@@ -12826,11 +12826,11 @@
   "answer": "because",
   "choices": [
    "but",
-   "because",
    "or",
+   "because",
    "although"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "“Because” connects the opinion to the reason that supports it.",
   "standard": "4.T.T.3.c",
   "session": null,
@@ -12867,12 +12867,12 @@
   "question": "Water vapor in the air cools and forms tiny drops that make a cloud. What is this step called?",
   "answer": "Condensation",
   "choices": [
-   "Evaporation",
+   "Condensation",
    "Precipitation",
    "Melting",
-   "Condensation"
+   "Evaporation"
   ],
-  "correctIndex": 3,
+  "correctIndex": 0,
   "explanation": "Condensation is when water vapor cools and turns back into liquid drops.",
   "standard": "S4E3",
   "session": null,
@@ -12909,12 +12909,12 @@
   "question": "What does “westward expansion” mean?",
   "answer": "The United States grew as people moved west and new land was added",
   "choices": [
-   "The United States grew as people moved west and new land was added",
+   "The ocean spread farther west",
    "People moved from America to Europe",
    "Cities were built only on the East Coast",
-   "The ocean spread farther west"
+   "The United States grew as people moved west and new land was added"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Westward expansion was the growth of the nation as settlers moved west.",
   "standard": "SS4H3 (week list also includes SS4H4, SS4G1, SS4G2, SS4E1; per-item mapping not stated)",
   "session": null,
@@ -12951,12 +12951,12 @@
   "question": "Main idea: “Life was hard for many families during the Great Depression.” Which detail supports it?",
   "answer": "Many parents lost their jobs and could not pay rent.",
   "choices": [
-   "The Great Depression has a long name.",
    "Many parents lost their jobs and could not pay rent.",
+   "The Great Depression has a long name.",
    "Some people like to paint pictures.",
    "Today many families own smartphones."
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "Losing jobs and not paying rent shows life was hard, so it supports the main idea.",
   "standard": "4.F.P.4, 4.F.F.1 (week list; per-item mapping not stated)",
   "session": null,
@@ -12994,11 +12994,11 @@
   "answer": "Evaporation",
   "choices": [
    "Condensation",
-   "Precipitation",
+   "Evaporation",
    "Freezing",
-   "Evaporation"
+   "Precipitation"
   ],
-  "correctIndex": 3,
+  "correctIndex": 1,
   "explanation": "The Sun's heat changes the liquid water into water vapor: evaporation.",
   "standard": "S4E3",
   "session": null,
@@ -13042,10 +13042,10 @@
   "choices": [
    "Building new railroads",
    "Lower taxes on tea",
-   "The right for women to vote",
-   "Moving families to the West"
+   "Moving families to the West",
+   "The right for women to vote"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Suffrage means the right to vote; the movement fought for women's voting rights.",
   "standard": "SS4H4",
   "session": null,
@@ -13124,12 +13124,12 @@
   "question": "Which sentence is an OPINION?",
   "answer": "Art from the 1930s is the most beautiful art ever made.",
   "choices": [
-   "The Great Depression began in 1929.",
    "Art from the 1930s is the most beautiful art ever made.",
+   "The Great Depression began in 1929.",
    "Many banks closed during the Great Depression.",
    "Some artists were paid to paint murals in the 1930s."
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "“Most beautiful” is a feeling that cannot be proven; the others are facts.",
   "standard": "4.T.T.2, 4.L.GC.1 (week list; per-item mapping not stated)",
   "session": null,
@@ -13166,12 +13166,12 @@
   "question": "In a poem, what is a stanza?",
   "answer": "A group of lines in a poem",
   "choices": [
-   "A group of lines in a poem",
    "The title of a poem",
+   "A group of lines in a poem",
    "The poet's name",
    "A word that rhymes"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "A stanza is a group of lines, like a paragraph in a poem.",
   "standard": "4.T.T.2, 4.L.GC.1 (week list; per-item mapping not stated)",
   "session": null,
@@ -13209,11 +13209,11 @@
   "answer": "Rocky Mountains",
   "choices": [
    "Statue of Liberty",
-   "Golden Gate Bridge",
+   "Rocky Mountains",
    "Hoover Dam",
-   "Rocky Mountains"
+   "Golden Gate Bridge"
   ],
-  "correctIndex": 3,
+  "correctIndex": 1,
   "explanation": "Mountains are formed by nature; the other three were built by people.",
   "standard": "SS4G1",
   "session": null,
@@ -13250,12 +13250,12 @@
   "question": "Which is a first-hand account of a freedom seeker’s journey?",
   "answer": "A letter the freedom seeker wrote about the trip",
   "choices": [
-   "A textbook chapter written 150 years later",
-   "A website summary made by a museum today",
    "A letter the freedom seeker wrote about the trip",
+   "A website summary made by a museum today",
+   "A textbook chapter written 150 years later",
    "A movie made by people who were not there"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "A first-hand account is told by someone who lived through the event.",
   "standard": "5.T.T.2.c",
   "session": null,
@@ -13381,12 +13381,12 @@
   "question": "Water vapor turns into liquid drops on a cold glass. What kind of change is this?",
   "answer": "A physical change, because it is still water",
   "choices": [
-   "A physical change, because it is still water",
-   "A chemical change, because a new substance forms",
    "A chemical change, because the glass is cold",
+   "A chemical change, because a new substance forms",
+   "A physical change, because it is still water",
    "No change happens at all"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Changes between states of water are physical changes; the water is still water.",
   "standard": "S5P1b",
   "session": null,
@@ -13605,10 +13605,10 @@
   "choices": [
    "It falls from clouds straight into outlets",
    "Trees in the yard store it for the house",
-   "Power plants produce it and wires carry it to buildings",
-   "Water pipes collect it from the ground"
+   "Water pipes collect it from the ground",
+   "Power plants produce it and wires carry it to buildings"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Electricity is produced at power plants and carried through power lines and wires.",
   "standard": "S5P2a",
   "session": null,
@@ -13736,11 +13736,11 @@
   "answer": "Copper wire",
   "choices": [
    "A rubber band",
-   "Copper wire",
    "A wooden craft stick",
+   "Copper wire",
    "A plastic straw"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Metals like copper let electricity flow; rubber, wood, and plastic are insulators.",
   "standard": "S5P2c",
   "session": null,
@@ -13783,11 +13783,11 @@
   "answer": "A closed path from the battery, through the bulb, and back",
   "choices": [
    "An open gap somewhere in the wire",
-   "A bulb with no battery attached",
+   "A closed path from the battery, through the bulb, and back",
    "Wires covered with rubber at both ends",
-   "A closed path from the battery, through the bulb, and back"
+   "A bulb with no battery attached"
   ],
-  "correctIndex": 3,
+  "correctIndex": 1,
   "explanation": "Electricity only flows when the path is complete (closed).",
   "standard": "S5P2b",
   "session": null,
@@ -13831,10 +13831,10 @@
   "choices": [
    "Memorial Day",
    "Independence Day",
-   "Veterans Day",
-   "Labor Day"
+   "Labor Day",
+   "Veterans Day"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Veterans Day honors everyone who has served in the U.S. military.",
   "standard": "SS5H2.a",
   "session": null,
@@ -13877,11 +13877,11 @@
   "answer": "Ball",
   "choices": [
    "Run",
-   "Ball",
    "Jump",
+   "Ball",
    "Sing"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Ball names a thing, so it is a noun. Run, jump, and sing are verbs.",
   "standard": null,
   "session": "Week of Nov 9–13; Thursday 12",
@@ -13967,12 +13967,12 @@
   "question": "On a physical map, what does a blue line usually show?",
   "answer": "A river",
   "choices": [
-   "A river",
+   "A city",
    "A road",
    "A mountain",
-   "A city"
+   "A river"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Mapmakers use blue for water, so a wiggly blue line on a physical map usually shows a river.",
   "standard": "SS2G1.b",
   "session": null,
@@ -14063,12 +14063,12 @@
   "question": "An explorer has money for only one more ship OR extra food, not both. Which word means there are not enough resources for every want?",
   "answer": "Scarcity",
   "choices": [
-   "Scarcity",
+   "Achievement",
    "Navigation",
    "Expedition",
-   "Achievement"
+   "Scarcity"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Scarcity means there are not enough resources for every want, so people must make choices.",
   "standard": "SS3H2",
   "session": null,
@@ -14111,12 +14111,12 @@
   "question": "An ice cube on a warm plate melts into a puddle of water. What causes this change?",
   "answer": "Heat energy is added to the ice",
   "choices": [
-   "Heat energy is added to the ice",
+   "Air pressure pushes on the ice",
    "Heat energy is removed from the ice",
    "The ice gets heavier",
-   "Air pressure pushes on the ice"
+   "Heat energy is added to the ice"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Adding heat energy makes solid ice melt into liquid water.",
   "standard": "S4E3",
   "session": null,
@@ -14159,11 +14159,11 @@
   "answer": "Water vapor",
   "choices": [
    "Ice",
-   "Water vapor",
    "Rain",
+   "Water vapor",
    "Snow"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Water vapor is water as a gas. Ice and snow are solid, and rain is liquid.",
   "standard": "S4E3",
   "session": null,
@@ -14253,12 +14253,12 @@
   "question": "In which sentence does the comma set off a noun of direct address (the name of the person being spoken to)?",
   "answer": "Eliza, keep walking toward the North Star.",
   "choices": [
-   "Eliza, keep walking toward the North Star.",
-   "After the storm, the travelers kept walking.",
    "We packed bread, cheese, and apples.",
+   "After the storm, the travelers kept walking.",
+   "Eliza, keep walking toward the North Star.",
    "The night was cold, so they rested."
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Eliza is the person being spoken to, so a comma sets her name off. The other commas follow an opening phrase, separate a list, or join two sentences.",
   "standard": "5.L.GC.1.40",
   "session": null,
@@ -14301,12 +14301,12 @@
   "question": "A story has a beginning, a middle, and an ___.",
   "answer": "End",
   "choices": [
-   "Apple",
    "End",
+   "Apple",
    "Hat",
    "Ball"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "Stories go in order: beginning, middle, and end.",
   "standard": null,
   "session": "11/16 Phonics/Writing | Writing, Learning Target",
@@ -14348,12 +14348,12 @@
   "question": "Which word means to look at someone in an angry way?",
   "answer": "glare",
   "choices": [
-   "glance",
-   "peek",
    "glare",
+   "peek",
+   "glance",
    "gaze"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "To glare is to look at someone angrily. A glance or a peek is a quick look, and a gaze is a long, calm look.",
   "standard": "2.L.V.3.c",
   "session": null,
@@ -14539,12 +14539,12 @@
   "question": "Which one is living?",
   "answer": "A dog",
   "choices": [
-   "A rock",
    "A dog",
+   "A rock",
    "A spoon",
    "A ball"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "A dog eats, drinks, breathes, and grows, so it is living. The others are non-living.",
   "standard": "SKL1",
   "session": null,
@@ -14589,10 +14589,10 @@
   "choices": [
    "A tree",
    "A cat",
-   "A bird",
-   "A chair"
+   "A chair",
+   "A bird"
   ],
-  "correctIndex": 3,
+  "correctIndex": 2,
   "explanation": "A chair does not eat, drink, or grow, so it is non-living. Trees, cats, and birds are living.",
   "standard": "SKL1",
   "session": null,
@@ -14635,12 +14635,12 @@
   "question": "Which one can grow bigger all by itself?",
   "answer": "A puppy",
   "choices": [
-   "A puppy",
+   "A shoe",
    "A spoon",
    "A rock",
-   "A shoe"
+   "A puppy"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A puppy is living, so it grows. Spoons, rocks, and shoes are non-living and do not grow.",
   "standard": "SKL1",
   "session": null,
@@ -14732,11 +14732,11 @@
   "answer": "A bird",
   "choices": [
    "A dog",
-   "A bird",
    "A fish",
+   "A bird",
    "A frog"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Birds are the only animals with feathers.",
   "standard": "SKL1",
   "session": null,
@@ -14780,11 +14780,11 @@
   "answer": "Animals with no legs",
   "choices": [
    "Animals with wings",
-   "Animals with fur",
    "Animals with no legs",
+   "Animals with fur",
    "Animals with four legs"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "Snakes, worms, and fish have no legs, so they can be sorted together by that attribute.",
   "standard": "SKL1",
   "session": null,
@@ -14828,11 +14828,11 @@
   "answer": "The crabs are on the sand.",
   "choices": [
    "The crabs is on the sand.",
-   "The crabs are on the sand.",
+   "The crabs am on the sand.",
    "The crab are on the sand.",
-   "The crabs am on the sand."
+   "The crabs are on the sand."
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Crabs means more than one, so we use are.",
   "standard": "1.L.GC.1-2",
   "session": null,
@@ -14869,12 +14869,12 @@
   "question": "A small fish eats plankton. A bigger fish eats the small fish. What do we call this?",
   "answer": "A food chain",
   "choices": [
-   "A habitat",
    "A food chain",
+   "A habitat",
    "A kelp forest",
    "A tide pool"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "When one living thing eats another, and that one is eaten by another, it makes a food chain.",
   "standard": "1.T.T.2",
   "session": null,
@@ -14966,11 +14966,11 @@
   "answer": "The lightning rod",
   "choices": [
    "The telephone",
-   "The light bulb",
    "The lightning rod",
+   "The light bulb",
    "The airplane"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "Franklin invented the lightning rod to keep buildings safe from lightning.",
   "standard": "SS1H1",
   "session": null,
@@ -15013,11 +15013,11 @@
   "answer": "A rock",
   "choices": [
    "A cactus",
-   "A lizard",
    "A rock",
+   "A lizard",
    "A fennec fox"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "A rock does not grow, eat, or breathe, so it is nonliving. The others are living things.",
   "standard": null,
   "session": "Nov 30–Dec 4, Wednesday 2 (Session 13), Vocabulary row",
@@ -15060,12 +15060,12 @@
   "question": "Hummingbirds and bees drink nectar. Where do they find it?",
   "answer": "Inside flowers",
   "choices": [
-   "Inside flowers",
-   "Under rocks",
    "In sand dunes",
+   "Under rocks",
+   "Inside flowers",
    "In rivers"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Nectar is a sweet liquid made inside flowers.",
   "standard": null,
   "session": "Nov 30–Dec 4, Wednesday 2 (Session 13), Vocabulary row",
@@ -15109,11 +15109,11 @@
   "answer": "They have different perspectives",
   "choices": [
    "One of them is not telling the truth",
-   "They have different perspectives",
    "It is raining in only one place",
+   "They have different perspectives",
    "They read different books"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Perspective is how a person sees an event based on what matters to them.",
   "standard": "3.T.C.2",
   "session": null,
@@ -15157,11 +15157,11 @@
   "answer": "A polar bear's thick fur that keeps it warm",
   "choices": [
    "A boy putting on a winter coat",
-   "A toy bear on a shelf",
    "A polar bear's thick fur that keeps it warm",
+   "A toy bear on a shelf",
    "A dog wearing a sweater"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "An adaptation is a body part or behavior an animal has that helps it survive in its habitat.",
   "standard": "S3L1",
   "session": null,
@@ -15198,12 +15198,12 @@
   "question": "Which body part helps a hawk catch its food?",
   "answer": "Sharp talons to grab prey",
   "choices": [
-   "Gills to breathe underwater",
    "Sharp talons to grab prey",
+   "Gills to breathe underwater",
    "A hard shell to hide in",
    "Fins for swimming"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "A hawk's sharp, curved talons help it grab and hold small animals.",
   "standard": "S3L1",
   "session": null,
@@ -15241,11 +15241,11 @@
   "answer": "Spain",
   "choices": [
    "England",
-   "France",
    "Spain",
+   "France",
    "Portugal"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "King Ferdinand and Queen Isabella of Spain paid for the voyage.",
   "standard": "SS3H2",
   "session": null,
@@ -15282,12 +15282,12 @@
   "question": "A white-tailed deer's brown coat helps it blend in with tree trunks and dry leaves. Which adaptation is this?",
   "answer": "Camouflage",
   "choices": [
-   "Hibernation",
+   "Camouflage",
    "Migration",
    "Mimicry",
-   "Camouflage"
+   "Hibernation"
   ],
-  "correctIndex": 3,
+  "correctIndex": 0,
   "explanation": "Camouflage helps an animal blend in with its surroundings so it is hard to see.",
   "standard": "S3L1",
   "session": null,
@@ -15329,12 +15329,12 @@
   "question": "Which animal lives in a freshwater habitat?",
   "answer": "A largemouth bass in a pond",
   "choices": [
-   "A largemouth bass in a pond",
+   "A sea star",
    "A great white shark",
    "A camel",
-   "A sea star"
+   "A largemouth bass in a pond"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Ponds, lakes and most rivers are freshwater; sharks and sea stars live in salty ocean water.",
   "standard": "S3L1",
   "session": null,
@@ -15377,11 +15377,11 @@
   "answer": "Birds flying south for the winter",
   "choices": [
    "A duck's webbed feet",
-   "Birds flying south for the winter",
    "A porcupine's sharp quills",
+   "Birds flying south for the winter",
    "A giraffe's long neck"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Migrating south is something birds do. The other choices are body parts (structural adaptations).",
   "standard": "S3L1",
   "session": null,
@@ -15518,11 +15518,11 @@
   "answer": "bright, sunny, laughing",
   "choices": [
    "gloomy, gray, lonely",
-   "bright, sunny, laughing",
    "dark, cold, empty",
+   "bright, sunny, laughing",
    "hardship, struggle, poverty"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Bright, sunny and laughing are happy words, so they create a cheerful mood.",
   "standard": "4.L.V.3, 4.T.T.4 (week list; per-item mapping not stated)",
   "session": null,
@@ -15560,11 +15560,11 @@
   "answer": "Find the main idea",
   "choices": [
    "Copy the whole first paragraph",
-   "Find the main idea",
+   "Write your opinion of the topic",
    "List every number in the article",
-   "Write your opinion of the topic"
+   "Find the main idea"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "A summary starts with the main idea, then adds only the key details.",
   "standard": "4.L.V.3, 4.T.T.4 (week list; per-item mapping not stated)",
   "session": null,
@@ -15644,11 +15644,11 @@
   "answer": "They felt more national pride",
   "choices": [
    "They wanted to rejoin Great Britain",
-   "They felt more national pride",
    "They stopped moving west",
+   "They felt more national pride",
    "They moved the capital to New York"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "After the war, many Americans felt proud that the young nation had stood up to Britain.",
   "standard": "SS4H3 (week list also includes SS4H4, SS4G1, SS4G2, SS4E1; per-item mapping not stated)",
   "session": null,
@@ -15728,11 +15728,11 @@
   "answer": "To find rich farmland to settle",
   "choices": [
    "To fight in the Civil War",
-   "To find rich farmland to settle",
    "To sail to Europe",
+   "To find rich farmland to settle",
    "To find a way to the North Pole"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Many pioneers went to Oregon Country hoping for good, cheap farmland and a new start.",
   "standard": "SS4H3 (week list also includes SS4H4, SS4G1, SS4G2, SS4E1; per-item mapping not stated)",
   "session": null,
@@ -15855,11 +15855,11 @@
   "answer": "A temporary magnet",
   "choices": [
    "A permanent magnet",
-   "A temporary magnet",
    "An insulator",
+   "A temporary magnet",
    "A battery"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Its magnetism fades after a while, so it is temporary.",
   "standard": "S5P3a",
   "session": null,
@@ -15896,12 +15896,12 @@
   "question": "Which sentence uses \"whom\" correctly?",
   "answer": "To whom did you give the letter?",
   "choices": [
-   "To whom did you give the letter?",
    "Whom is knocking at the door?",
+   "To whom did you give the letter?",
    "Whom wrote this story?",
    "Whom is your teacher?"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "\"Whom\" is used as an object, here the object of the preposition \"to.\"",
   "standard": null,
   "session": "Daily Dose of Grammar Skills Weekly Outline, Day 76-79 (Day 80 assessment)",
@@ -15938,12 +15938,12 @@
   "question": "In a story, a flooded river blocks the path north, so the travelers must hide and build a raft. Which story element causes this problem?",
   "answer": "The setting",
   "choices": [
-   "The setting",
+   "The table of contents",
    "The title",
    "The author's name",
-   "The table of contents"
+   "The setting"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "The place and conditions (the setting) create the problem.",
   "standard": "5.T.T.1.b",
   "session": null,
@@ -15980,12 +15980,12 @@
   "question": "During the Great Depression, many people lost their jobs. Which was a common sight in cities?",
   "answer": "Bread lines and soup kitchens",
   "choices": [
-   "Bread lines and soup kitchens",
+   "Most families buying new cars",
    "Factories hiring record numbers of workers",
    "Stock prices rising every day",
-   "Most families buying new cars"
+   "Bread lines and soup kitchens"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Many people waited in line for free food because they had no work.",
   "standard": "SS5H3",
   "session": null,
@@ -16022,12 +16022,12 @@
   "question": "How is an electromagnet different from a bar magnet?",
   "answer": "It can be turned on and off with electricity",
   "choices": [
-   "It can be turned on and off with electricity",
    "It never attracts metal",
+   "It can be turned on and off with electricity",
    "It has no poles at all",
    "It is made only of plastic"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "An electromagnet works only while electricity flows through its coil.",
   "standard": "S5P3b",
   "session": null,
@@ -16069,12 +16069,12 @@
   "question": "Which sentence uses the verb \"to be\" correctly?",
   "answer": "They are ready for the long trip.",
   "choices": [
-   "They are ready for the long trip.",
-   "They is ready for the long trip.",
    "I is ready for the long trip.",
+   "They is ready for the long trip.",
+   "They are ready for the long trip.",
    "She are ready for the long trip."
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "\"They\" goes with \"are\"; \"I\" goes with \"am\"; \"she\" goes with \"is.\"",
   "standard": null,
   "session": "Daily Dose of Grammar Skills Weekly Outline, Day 81-84 (Day 85 assessment)",
@@ -16296,11 +16296,11 @@
   "answer": "A scientist",
   "choices": [
    "A pilot",
-   "A chef",
+   "A scientist",
    "A firefighter",
-   "A scientist"
+   "A chef"
   ],
-  "correctIndex": 3,
+  "correctIndex": 1,
   "explanation": "George Washington Carver was a scientist who studied plants and helped farmers.",
   "standard": "SS1H1",
   "session": null,
@@ -16342,12 +16342,12 @@
   "question": "Max says to his sister: Let's sell lemonade. When you write this with dialogue, which words go inside the quotation marks?",
   "answer": "Let's sell lemonade",
   "choices": [
-   "Let's sell lemonade",
+   "sell",
    "Max says to his sister",
    "to his sister",
-   "sell"
+   "Let's sell lemonade"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Only the exact words Max says go inside the quotation marks: Max said, \"Let's sell lemonade.\" The speech tag stays outside.",
   "standard": "3.L.GC.1",
   "session": null,
@@ -16390,11 +16390,11 @@
   "answer": "Revising",
   "choices": [
    "Brainstorming",
-   "Revising",
    "Publishing",
+   "Revising",
    "Illustrating"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Revising means changing your writing to improve it after the first draft.",
   "standard": "3.L.GC.2",
   "session": null,
@@ -16436,12 +16436,12 @@
   "question": "Which of these is an example of hibernation?",
   "answer": "A groundhog sleeps deep underground all winter",
   "choices": [
-   "A bird flies south for the winter",
-   "A chameleon changes color to match a leaf",
    "A groundhog sleeps deep underground all winter",
+   "A chameleon changes color to match a leaf",
+   "A bird flies south for the winter",
    "A squirrel runs up a tree"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "Hibernation is a long, deep winter sleep that helps an animal survive when food is hard to find.",
   "standard": "S3L1",
   "session": null,
@@ -16484,11 +16484,11 @@
   "answer": "A bison",
   "choices": [
    "A polar bear",
-   "A bison",
+   "A penguin",
    "A whale",
-   "A penguin"
+   "A bison"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Bison eat grass and live in big open fields; the others need icy or ocean habitats.",
   "standard": "S3L1",
   "session": null,
@@ -16609,12 +16609,12 @@
   "question": "Which weather data would BEST help a meteorologist predict that rain is coming soon?",
   "answer": "Air pressure is dropping and dark clouds are moving in",
   "choices": [
-   "Air pressure is dropping and dark clouds are moving in",
+   "The leaves on the trees are green",
    "It rained last month",
    "Today is a Monday",
-   "The leaves on the trees are green"
+   "Air pressure is dropping and dark clouds are moving in"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Falling air pressure and incoming clouds are weather data that often come before rain.",
   "standard": "S4E3, S4E4 (week list; per-item mapping not stated)",
   "session": null,
@@ -16656,12 +16656,12 @@
   "question": "Water can stay in one place for a very long time before it moves on in the water cycle. Where might water stay frozen for many years?",
   "answer": "In a glacier",
   "choices": [
-   "In a glacier",
+   "In steam from a pot",
    "In a puddle on a sunny day",
    "In a falling raindrop",
-   "In steam from a pot"
+   "In a glacier"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Water can be stored as ice in glaciers for a long time before it melts and keeps moving.",
   "standard": "S4E3, S4E4 (week list; per-item mapping not stated)",
   "session": null,
@@ -16703,12 +16703,12 @@
   "question": "What was the main goal of the abolitionist movement?",
   "answer": "To end slavery",
   "choices": [
-   "To end slavery",
    "To win women the right to vote",
+   "To end slavery",
    "To explore the West",
    "To build the first railroads"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Abolitionists worked to end slavery; the suffrage movement worked for women's right to vote.",
   "standard": "SS4H4",
   "session": null,
@@ -16746,11 +16746,11 @@
   "answer": "river",
   "choices": [
    "Georgia",
-   "river",
+   "Atlanta",
    "Monday",
-   "Atlanta"
+   "river"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "A common noun names any person, place, or thing; Georgia, Monday, and Atlanta are proper nouns.",
   "standard": "5.L.GC.1",
   "session": null,
@@ -16829,12 +16829,12 @@
   "question": "You rub a balloon on your hair, and then it sticks to a wall. What kind of electricity is this?",
   "answer": "Static electricity",
   "choices": [
-   "Static electricity",
-   "Electricity from a battery",
    "Electricity from a power plant",
+   "Electricity from a battery",
+   "Static electricity",
    "Electricity from a wall outlet"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Rubbing moves electric charges and builds up static electricity, which happens naturally without wires or batteries.",
   "standard": "S5P2a",
   "session": null,
@@ -16877,12 +16877,12 @@
   "question": "Which sector of the U.S. economy makes goods and services to sell for a profit?",
   "answer": "Private businesses",
   "choices": [
-   "Households",
    "Private businesses",
+   "Households",
    "Banks",
    "Government"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "Private businesses are producers; households are consumers, banks save and lend money, and government provides public goods with taxes.",
   "standard": "SS5E2",
   "session": null,
@@ -16920,11 +16920,11 @@
   "answer": "Leading a jazz band and writing music",
   "choices": [
    "Flying alone across the Atlantic Ocean",
-   "Leading a jazz band and writing music",
+   "Winning four Olympic gold medals",
    "Inventing the assembly line",
-   "Winning four Olympic gold medals"
+   "Leading a jazz band and writing music"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Duke Ellington was a jazz bandleader, pianist, and composer whose music stayed popular through the Depression years.",
   "standard": "SS5H3",
   "session": null,
@@ -16961,12 +16961,12 @@
   "question": "Which word starts with the /w/ sound?",
   "answer": "Wagon",
   "choices": [
-   "Wagon",
    "Cat",
+   "Wagon",
    "Fish",
    "Pig"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Wagon begins with /w/, the sound of the letter W.",
   "standard": null,
   "session": "Nov 16–20; Wednesday 18; ML Unit 3 Session 8",
@@ -17010,11 +17010,11 @@
   "answer": "Roots",
   "choices": [
    "Leaves",
-   "Roots",
+   "Limbs",
    "Flowers",
-   "Limbs"
+   "Roots"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Roots grow under the ground and hold the tree in the soil.",
   "standard": null,
   "session": "Nov 16–20; Thursday 19; ML Unit 3 Session 9",
@@ -17059,10 +17059,10 @@
   "choices": [
    "Brick",
    "Snack",
-   "Swim",
-   "Grab"
+   "Grab",
+   "Swim"
   ],
-  "correctIndex": 3,
+  "correctIndex": 2,
   "explanation": "Grab starts with g and r blended together: /gr/.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -17155,10 +17155,10 @@
   "choices": [
    "slot",
    "sled",
-   "slow",
-   "slip"
+   "slip",
+   "slow"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "In slow, the letters ow say long o.",
   "standard": null,
   "session": "Phonics 11/30 - 12/4, Wednesday (session 8), Success Criteria",
@@ -17201,12 +17201,12 @@
   "question": "When you study an illustration in a storybook, what can it give you clues about?",
   "answer": "The characters, setting and mood",
   "choices": [
-   "The characters, setting and mood",
    "The price of the book",
+   "The characters, setting and mood",
    "How many pages the book has",
    "The name of the printing company"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Pictures show who is in the story, where it happens, and how it feels, like scary or happy.",
   "standard": "3.T.C.2",
   "session": null,
@@ -17296,11 +17296,11 @@
   "answer": "the crab's shell",
   "choices": [
    "the crabs",
-   "the crab's shell",
    "the crab and shell",
+   "the crab's shell",
    "the shell is big"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Adding ’s to crab shows the shell belongs to the crab.",
   "standard": "1.L.GC.1-2",
   "session": null,
@@ -17439,12 +17439,12 @@
   "question": "The Cherokee homelands in northern Georgia had lots of which natural features?",
   "answer": "Mountains, forests, and rivers",
   "choices": [
-   "Mountains, forests, and rivers",
-   "Sandy beaches and ocean waves",
    "Flat deserts with cactus",
+   "Sandy beaches and ocean waves",
+   "Mountains, forests, and rivers",
    "Glaciers and ice"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Northern Georgia has mountains, forests, valleys, and rivers.",
   "standard": "SS2G2.d",
   "session": null,
@@ -17487,12 +17487,12 @@
   "question": "Long ago, Cherokee people made which of these by hand to carry, cook, and store things?",
   "answer": "Baskets and pottery",
   "choices": [
-   "Baskets and pottery",
+   "Cardboard boxes",
    "Plastic bags",
    "Metal cans",
-   "Cardboard boxes"
+   "Baskets and pottery"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Cherokee people wove baskets and made clay pottery from natural resources.",
   "standard": "SS2H2",
   "session": null,
@@ -17535,12 +17535,12 @@
   "question": "Sequoyah is famous in Georgia history for creating what?",
   "answer": "A way to write the Cherokee language",
   "choices": [
-   "A way to write the Cherokee language",
    "The first map of Georgia",
+   "A way to write the Cherokee language",
    "The city of Savannah",
    "A new kind of corn"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Sequoyah created a writing system (syllabary) so Cherokee people could read and write their own language.",
   "standard": "SS2H1.b",
   "session": null,
@@ -17583,12 +17583,12 @@
   "question": "Which prefix turns the word \"legal\" into a word that means \"not legal\"?",
   "answer": "il-",
   "choices": [
-   "il-",
    "re-",
+   "il-",
    "pre-",
    "ir-"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Il- means \"not,\" so illegal means not legal. Ir- also means \"not,\" but it goes before words that start with r, like irregular.",
   "standard": null,
   "session": "ELA-Unit 3 tab (team unit organizer) | 1 Clarify the destination, Prerequisites and experiences to build",
@@ -17630,12 +17630,12 @@
   "question": "Which one is made from a tree?",
   "answer": "A paper bag",
   "choices": [
-   "A glass cup",
-   "A metal spoon",
    "A paper bag",
+   "A metal spoon",
+   "A glass cup",
    "A plastic bottle"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "Paper is made from wood, which comes from trees.",
   "standard": null,
   "session": "Week of Dec 7–11; Thursday 10; ML Unit 3 Session 19 (class reaches Session 19 on Fri Dec 18)",
@@ -17775,11 +17775,11 @@
   "answer": "Quack",
   "choices": [
    "Sun",
-   "Quack",
+   "Mop",
    "Dog",
-   "Mop"
+   "Quack"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "Quack and queen both start with the letter Q and the /kw/ sound.",
   "standard": null,
   "session": "Dec 7–11; Monday 7; ML Unit 3 Session 16 (class taught Session 16 on Tue Dec 15)",
@@ -17823,11 +17823,11 @@
   "answer": "An exclamation point",
   "choices": [
    "A period",
-   "An exclamation point",
+   "A comma",
    "A question mark",
-   "A comma"
+   "An exclamation point"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "An exclamation point shows strong feeling. A period ends a calm telling sentence.",
   "standard": null,
   "session": "12/14 Phonics/Writing; Writing, Students to do; Day 2 objective",
@@ -17966,10 +17966,10 @@
   "choices": [
    "Spring",
    "Scrub",
-   "Strap",
-   "Snap"
+   "Snap",
+   "Strap"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Strap starts with s, t, and r blended together: /str/.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -18060,12 +18060,12 @@
   "question": "Which word is the contraction for \"do not\"?",
   "answer": "don't",
   "choices": [
-   "don't",
-   "doesn't",
    "didn't",
+   "doesn't",
+   "don't",
    "won't"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Do + not = don't. The apostrophe takes the place of the o in not.",
   "standard": "1.L.GC.1-2",
   "session": null,
@@ -18204,12 +18204,12 @@
   "question": "What does a squid use its two long tentacles for?",
   "answer": "To grab food",
   "choices": [
-   "To grab food",
+   "To build a nest",
    "To see in the dark",
    "To breathe air",
-   "To build a nest"
+   "To grab food"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Tentacles are long, bendy body parts a squid uses to grab food.",
   "standard": "1.L.V.1-3",
   "session": null,
@@ -18252,12 +18252,12 @@
   "question": "Which word has the long u sound spelled ew?",
   "answer": "stew",
   "choices": [
-   "step",
-   "stem",
    "stew",
+   "stem",
+   "step",
    "stop"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "In stew, the letters ew make the long u sound.",
   "standard": null,
   "session": "Phonics 12.14 - 12.18, Monday (Session 13), Success Criteria",
@@ -18301,11 +18301,11 @@
   "answer": "Again",
   "choices": [
    "Not",
-   "Again",
    "Before",
+   "Again",
    "Under"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Re- means again: redo means do again, reread means read again.",
   "standard": null,
   "session": "Phonics 12.14 - 12.18, Tuesday (Session 14), Success Criteria",
@@ -18349,11 +18349,11 @@
   "answer": "They protect its skin and help it keep water in",
   "choices": [
    "They help it fly",
-   "They protect its skin and help it keep water in",
    "They help it swim fast",
+   "They protect its skin and help it keep water in",
    "They keep it warm in the snow"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Tough scales protect a lizard's body and help stop it from drying out in the hot desert.",
   "standard": null,
   "session": "Reading 12.14 - 12.18, Vocabulary & Strategy",
@@ -18395,12 +18395,12 @@
   "question": "Which word has a silent w?",
   "answer": "wrist",
   "choices": [
-   "wind",
    "wrist",
+   "wind",
    "wet",
    "swim"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "In wrist, you do not hear the w; the wr makes the r sound.",
   "standard": null,
   "session": "Phonics 12.14 - 12.18, Thursday (Session 16), Learning Target",
@@ -18443,12 +18443,12 @@
   "question": "What does the prefix un- mean in the word \"unhappy\"?",
   "answer": "Not",
   "choices": [
-   "Not",
    "Again",
+   "Not",
    "Before",
    "Very"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Un- means not, so unhappy means not happy.",
   "standard": null,
   "session": "Phonics 12.14 - 12.18, Friday (Session 17), Learning Target",
@@ -18491,12 +18491,12 @@
   "question": "You read a word you don't know in a nonfiction book. Which part of the book tells you what the word means?",
   "answer": "The glossary",
   "choices": [
-   "The glossary",
+   "The table of contents",
    "The title page",
    "The front cover",
-   "The table of contents"
+   "The glossary"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A glossary lists important words from the book and tells what they mean.",
   "standard": "2.L.V.3.d",
   "session": null,
@@ -18541,10 +18541,10 @@
   "choices": [
    "Very fast at running",
    "Always grumpy",
-   "Caring and kind when others are hurting",
-   "Afraid of animals"
+   "Afraid of animals",
+   "Caring and kind when others are hurting"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Compassionate means caring about others' feelings and wanting to help.",
   "standard": "3.L.V.1",
   "session": null,
@@ -18587,11 +18587,11 @@
   "answer": "Falling action",
   "choices": [
    "Introduction",
-   "Falling action",
    "Rising action",
+   "Falling action",
    "The title"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "After the most exciting point, events start to wind down in the falling action.",
   "standard": "3.T.C.2",
   "session": null,
@@ -18680,12 +18680,12 @@
   "question": "Jessie slams the door and stomps to her room. What can you infer about how she feels?",
   "answer": "She is angry or upset",
   "choices": [
-   "She is angry or upset",
    "She is sleepy",
+   "She is angry or upset",
    "She is excited for a party",
    "She is hungry"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Slamming and stomping are clues that show anger; when you infer, you use clues to figure out what the text does not say.",
   "standard": "3.L.V.1",
   "session": null,
@@ -18775,12 +18775,12 @@
   "question": "Which weather tool measures how much rain has fallen?",
   "answer": "Rain gauge",
   "choices": [
-   "Rain gauge",
-   "Thermometer",
    "Wind vane",
+   "Thermometer",
+   "Rain gauge",
    "Barometer"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "A rain gauge collects and measures rainfall.",
   "standard": "S4E4 (4E4A)",
   "session": null,
@@ -18823,12 +18823,12 @@
   "question": "A meteorologist reads a thermometer. Which kind of weather data is being collected?",
   "answer": "Temperature",
   "choices": [
-   "Wind direction",
-   "Air pressure",
    "Temperature",
+   "Air pressure",
+   "Wind direction",
    "Amount of rainfall"
   ],
-  "correctIndex": 2,
+  "correctIndex": 0,
   "explanation": "A thermometer measures temperature, one of the weather data used to forecast.",
   "standard": "S4E4 (4E4A)",
   "session": null,
@@ -18873,10 +18873,10 @@
   "choices": [
    "Thermometer",
    "Rain gauge",
-   "Barometer",
-   "Ruler"
+   "Ruler",
+   "Barometer"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "A barometer measures air pressure; changing air pressure helps predict the weather.",
   "standard": "S4E4 (4E4A)",
   "session": null,
@@ -18919,12 +18919,12 @@
   "question": "Which weather instrument shows the direction the wind is blowing?",
   "answer": "Wind vane",
   "choices": [
-   "Wind vane",
    "Rain gauge",
+   "Wind vane",
    "Thermometer",
    "Barometer"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "A wind vane points to show which way the wind is blowing.",
   "standard": "S4E4 (4E4A)",
   "session": null,
@@ -19012,10 +19012,10 @@
   "choices": [
    "Bed",
    "Fish",
-   "Lamp",
-   "Hat"
+   "Hat",
+   "Lamp"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Lamp starts with /l/, the sound of the letter L.",
   "standard": null,
   "session": "Jan 4–8; Wednesday 6; ML Unit 3 Session 27",
@@ -19102,11 +19102,11 @@
   "answer": "Helping clean up the room",
   "choices": [
    "Pushing in line",
-   "Helping clean up the room",
    "Taking a friend’s snack",
+   "Helping clean up the room",
    "Yelling in the library"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Good citizens help take care of their classroom and the people in it.",
   "standard": "SSKCG1",
   "session": null,
@@ -19145,11 +19145,11 @@
   "answer": "Keep your hands to yourself",
   "choices": [
    "Push friends in line",
-   "Keep your hands to yourself",
    "Throw sand at others",
+   "Keep your hands to yourself",
    "Stand on your chair"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Keeping your hands to yourself keeps classmates safe. Good citizens follow rules.",
   "standard": "SSKCG1",
   "session": null,
@@ -19274,11 +19274,11 @@
   "answer": "Band",
   "choices": [
    "Lamp",
-   "Band",
    "Desk",
+   "Band",
    "Fast"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Band ends with n and d blended together: /nd/.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -19317,11 +19317,11 @@
   "answer": "A barber cutting hair",
   "choices": [
    "A loaf of bread",
-   "A barber cutting hair",
+   "A box of crayons",
    "A pair of shoes",
-   "A box of crayons"
+   "A barber cutting hair"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "A service is work someone does for you. A barber cutting hair is a service; the others are goods.",
   "standard": "SS1E1",
   "session": null,
@@ -19401,11 +19401,11 @@
   "answer": "might",
   "choices": [
    "mitt",
-   "might",
    "mat",
+   "might",
    "met"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "In might, the letters igh spell the long i sound.",
   "standard": null,
   "session": "Jan 4–8, Wednesday 6 (Session 27), Phonics row",
@@ -19487,11 +19487,11 @@
   "answer": "knot",
   "choices": [
    "kite",
-   "knot",
+   "keep",
    "kick",
-   "keep"
+   "knot"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "In knot, the k is silent. You only hear the n.",
   "standard": null,
   "session": "Jan 4–8, Friday 8 (Sessions 29 & 30), Phonics row",
@@ -19623,12 +19623,12 @@
   "question": "Which animal is best suited to live in a hot, dry desert?",
   "answer": "A camel",
   "choices": [
-   "A camel",
+   "A goldfish",
    "A polar bear",
    "A penguin",
-   "A goldfish"
+   "A camel"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Camels can go a long time without water. The others need cold places or water.",
   "standard": "S3L1",
   "session": null,
@@ -19665,12 +19665,12 @@
   "question": "Why would a polar bear have a hard time surviving in a hot desert?",
   "answer": "Its thick fur would make it too hot",
   "choices": [
-   "Its thick fur would make it too hot",
    "It cannot see in sunlight",
+   "Its thick fur would make it too hot",
    "Deserts have too much snow",
    "Polar bears cannot walk on land"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Thick fur helps in the icy Arctic but would make a polar bear overheat in a hot desert.",
   "standard": "S3L1",
   "session": null,
@@ -19707,12 +19707,12 @@
   "question": "Which choice best describes a colony?",
   "answer": "A land settled by people and ruled by a faraway country",
   "choices": [
-   "A land settled by people and ruled by a faraway country",
-   "A kind of sailing ship",
    "A tall mountain range",
+   "A kind of sailing ship",
+   "A land settled by people and ruled by a faraway country",
    "A large city with no rulers"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The 13 colonies were settled by people from Europe and ruled by Great Britain, far across the ocean.",
   "standard": "SS3H3",
   "session": null,
@@ -19834,11 +19834,11 @@
   "answer": "The rabbit",
   "choices": [
    "The grass",
-   "The rabbit",
    "The Sun",
+   "The rabbit",
    "The soil"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Grass is the producer. The rabbit eats the grass, so it is the consumer that eats the producer.",
   "standard": "S4L1.a",
   "session": null,
@@ -19875,12 +19875,12 @@
   "question": "What do the arrows in a food chain show?",
   "answer": "The direction energy flows, from the food to the eater",
   "choices": [
-   "The direction energy flows, from the food to the eater",
    "Which animal is the biggest",
+   "The direction energy flows, from the food to the eater",
    "Where each animal sleeps at night",
    "Which animal runs the fastest"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Food chain arrows show energy moving from the living thing that is eaten to the one that eats it.",
   "standard": "S4L1.b",
   "session": null,
@@ -19959,12 +19959,12 @@
   "question": "A disease kills most of the plants in a meadow. What will most likely happen to the rabbits that eat those plants?",
   "answer": "They will have less food, so fewer rabbits may survive",
   "choices": [
-   "They will have less food, so fewer rabbits may survive",
+   "The rabbits will start making their own food",
    "They will have more food than before",
    "Nothing will change for the rabbits",
-   "The rabbits will start making their own food"
+   "They will have less food, so fewer rabbits may survive"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A change in an ecosystem affects the energy available: fewer plants means less food for rabbits.",
   "standard": "S4L1.c",
   "session": null,
@@ -20001,12 +20001,12 @@
   "question": "Why was the Louisiana Purchase important to the United States?",
   "answer": "It about doubled the size of the country",
   "choices": [
-   "It about doubled the size of the country",
    "It ended the War of 1812",
+   "It about doubled the size of the country",
    "It gave women the right to vote",
    "It made Georgia the first state"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "In 1803 the U.S. bought the Louisiana Territory from France, about doubling the nation's size and opening land for westward expansion.",
   "standard": "SS4H3",
   "session": null,
@@ -20090,12 +20090,12 @@
   "question": "Which everyday device uses an electromagnet to work?",
   "answer": "An electric doorbell",
   "choices": [
-   "An electric doorbell",
    "A wax candle",
+   "An electric doorbell",
    "A wooden ruler",
    "A rubber eraser"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "An electric doorbell uses current in a coil (an electromagnet) to pull a striker that rings the bell.",
   "standard": "S5P3b",
   "session": null,
@@ -20137,12 +20137,12 @@
   "question": "Which sentence includes an appositive phrase?",
   "answer": "Our dog, a fluffy beagle, chased the ball.",
   "choices": [
-   "Our dog, a fluffy beagle, chased the ball.",
+   "Our dog chased the ball because it was bored.",
    "Our dog chased the ball and the stick.",
    "The fluffy dog quickly chased the ball.",
-   "Our dog chased the ball because it was bored."
+   "Our dog, a fluffy beagle, chased the ball."
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "\"A fluffy beagle\" sits beside \"our dog\" and renames it, so it is an appositive phrase.",
   "standard": "3-5.L.GC.1",
   "session": null,
@@ -20221,12 +20221,12 @@
   "question": "During World War II, the United States fought on which side?",
   "answer": "The Allies",
   "choices": [
-   "The Allies",
    "The Axis Powers",
+   "The Allies",
    "The Central Powers",
    "The Confederacy"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "The U.S. joined the Allies, with Great Britain and the Soviet Union, against the Axis Powers.",
   "standard": "SS5H4",
   "session": null,
@@ -20264,11 +20264,11 @@
   "answer": "Van",
   "choices": [
    "Mop",
-   "Sun",
    "Van",
+   "Sun",
    "Bat"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "Van starts with /v/, like violin.",
   "standard": null,
   "session": "Dec 14–18; Monday 14; ML Unit 3 Session 21 (class not there before break; projected after break)",
@@ -20305,12 +20305,12 @@
   "question": "Which word starts with the /y/ sound?",
   "answer": "Yarn",
   "choices": [
-   "Hat",
    "Yarn",
+   "Hat",
    "Dog",
    "Pen"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "Yarn starts with /y/, like yo-yo.",
   "standard": null,
   "session": "Dec 14–18; Wednesday 16; ML Unit 3 Session 23 (class not there before break; projected after break)",
@@ -20347,12 +20347,12 @@
   "question": "Why are we thankful for trees?",
   "answer": "They give us shade and fruit",
   "choices": [
-   "They give us shade and fruit",
+   "They make it rain candy",
    "They can talk to us",
    "They drive cars",
-   "They make it rain candy"
+   "They give us shade and fruit"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Trees help us in many ways, like giving shade and fruit.",
   "standard": null,
   "session": "Dec 14–18; Monday 14; ML Unit 3 Session 21 (class not there before break; projected after break)",
@@ -20431,12 +20431,12 @@
   "question": "You made a plan for your story. What is the next writing step?",
   "answer": "Write a draft",
   "choices": [
-   "Write a draft",
    "Publish and share it",
+   "Write a draft",
    "Throw the plan away",
    "Read a different book"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "After planning, writers write a draft. Then they revise, edit, and publish.",
   "standard": "K.T.T.1.e",
   "session": null,
@@ -20474,11 +20474,11 @@
   "answer": "An ant",
   "choices": [
    "A dog",
-   "An ant",
    "A bird",
+   "An ant",
    "A snake"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "An ant is an insect. Insects have six legs.",
   "standard": "SKL2",
   "session": null,
@@ -20518,10 +20518,10 @@
   "choices": [
    "A rabbit",
    "A frog",
-   "A sunflower",
-   "A bee"
+   "A bee",
+   "A sunflower"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "A sunflower is a plant. Rabbits, frogs, and bees are animals.",
   "standard": "SKL2",
   "session": null,
@@ -20559,11 +20559,11 @@
   "answer": "A tadpole",
   "choices": [
    "A chick",
-   "A tadpole",
    "A puppy",
+   "A tadpole",
    "A calf"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "A tadpole lives in water and grows legs to become a frog.",
   "standard": "SKL2",
   "session": null,
@@ -20601,11 +20601,11 @@
   "answer": "Lamp",
   "choices": [
    "Pond",
-   "Mask",
    "Lamp",
+   "Mask",
    "Tent"
   ],
-  "correctIndex": 2,
+  "correctIndex": 1,
   "explanation": "Lamp ends with m and p blended together: /mp/.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -20642,12 +20642,12 @@
   "question": "Which word has the long a sound, like in “cake”?",
   "answer": "Cape",
   "choices": [
-   "Cap",
    "Cape",
+   "Cap",
    "Can",
    "Cat"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "In cape, the silent e at the end makes the a say its name: /ā/.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -20685,11 +20685,11 @@
   "answer": "an apple",
   "choices": [
    "a egg",
-   "an apple",
+   "a apple",
    "an ball",
-   "a apple"
+   "an apple"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "We use an before a word that starts with a vowel sound, like apple.",
   "standard": "1.L.GC.1-2",
   "session": null,
@@ -20728,10 +20728,10 @@
   "choices": [
    "Caked",
    "Caking",
-   "Cakes",
-   "Cake"
+   "Cake",
+   "Cakes"
   ],
-  "correctIndex": 2,
+  "correctIndex": 3,
   "explanation": "Adding -s to cake makes cakes, which means more than one.",
   "standard": "1.F.P.1-3",
   "session": null,
@@ -20810,12 +20810,12 @@
   "question": "Sam buys a loaf of bread at the store. What is Sam when he buys the bread?",
   "answer": "A consumer",
   "choices": [
-   "A consumer",
-   "A producer",
    "A service",
+   "A producer",
+   "A consumer",
    "A good"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "A consumer is someone who buys and uses goods and services.",
   "standard": "SS1E2",
   "session": null,
@@ -20852,12 +20852,12 @@
   "question": "The class has 5 red crayons, but 10 kids want one. The class must choose who gets them. What is this called?",
   "answer": "Scarcity",
   "choices": [
-   "Scarcity",
    "A service",
+   "Scarcity",
    "A producer",
    "Saving"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Scarcity means there is not enough for everyone, so we have to make choices.",
   "standard": "SS1E3",
   "session": null,
@@ -20936,12 +20936,12 @@
   "question": "Which word is the contraction for “that is”?",
   "answer": "That's",
   "choices": [
-   "That's",
    "It's",
+   "That's",
    "He's",
    "Isn't"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "That's is made from that + is; the apostrophe takes the place of the i.",
   "standard": "1.L.GC.1-2",
   "session": null,
@@ -20978,12 +20978,12 @@
   "question": "Which one is an example of spending money?",
   "answer": "Buying a toy at the store",
   "choices": [
-   "Buying a toy at the store",
+   "Saving up for a bike",
    "Putting coins in a piggy bank",
    "Keeping money to use next year",
-   "Saving up for a bike"
+   "Buying a toy at the store"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Spending means using money to buy something. The other three are ways of saving.",
   "standard": "SS1E4",
   "session": null,
@@ -21020,12 +21020,12 @@
   "question": "How do most grown-ups earn income?",
   "answer": "By working at a job",
   "choices": [
-   "By working at a job",
-   "By buying things at a store",
    "By spending money at the mall",
+   "By buying things at a store",
+   "By working at a job",
    "By putting money in a piggy bank"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Income is money people earn by working.",
   "standard": "SS1E4",
   "session": null,
@@ -21147,11 +21147,11 @@
   "answer": "barn",
   "choices": [
    "bran",
-   "barn",
+   "bean",
    "ban",
-   "bean"
+   "barn"
   ],
-  "correctIndex": 1,
+  "correctIndex": 3,
   "explanation": "In \"barn,\" the letters a and r work together to make the /ar/ sound, like in \"car.\"",
   "standard": null,
   "session": "Dec 14–18, Monday 14 (Session 21), Phonics row",
@@ -21189,11 +21189,11 @@
   "answer": "Close to here",
   "choices": [
    "Very far away",
-   "Close to here",
    "Under the water",
+   "Close to here",
    "Up in the sky"
   ],
-  "correctIndex": 1,
+  "correctIndex": 2,
   "explanation": "Nearby means close by, not far away.",
   "standard": null,
   "session": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
@@ -21230,12 +21230,12 @@
   "question": "Which of these is a signal?",
   "answer": "A traffic light turning red",
   "choices": [
-   "A traffic light turning red",
    "A pile of sand",
+   "A traffic light turning red",
    "A sleeping cat",
    "A glass of water"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "A signal is a sign, sound, or light that sends a message. A red light tells drivers to stop.",
   "standard": null,
   "session": "Dec 14–18, Tuesday 15 (Session 22), Vocabulary row",
@@ -21314,12 +21314,12 @@
   "question": "Which word has a long u sound made by u and a silent e at the end?",
   "answer": "tune",
   "choices": [
-   "tune",
+   "tuck",
    "tub",
    "tug",
-   "tuck"
+   "tune"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "In tune, the u and the silent e at the end make the long u sound.",
   "standard": null,
   "session": "Jan 4–8, Thursday 7 (Session 28), Phonics row",
@@ -21398,12 +21398,12 @@
   "question": "Long ago, how did Cherokee people get most of their food?",
   "answer": "Farming, hunting, fishing, and gathering",
   "choices": [
-   "Farming, hunting, fishing, and gathering",
+   "Eating at restaurants",
    "Buying it at grocery stores",
    "Ordering it online",
-   "Eating at restaurants"
+   "Farming, hunting, fishing, and gathering"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Long ago, Cherokee people farmed, hunted, fished, and gathered plants for food.",
   "standard": "SS2H2.a",
   "session": null,
@@ -21440,12 +21440,12 @@
   "question": "Which part of a nonfiction book lists topics in ABC order with the page numbers where you can find them?",
   "answer": "The index",
   "choices": [
-   "The index",
-   "The glossary",
    "The title",
+   "The glossary",
+   "The index",
    "A caption"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The index is at the back of the book. It lists topics in ABC order and gives page numbers.",
   "standard": null,
   "session": "Writing 12.14-12.18, Thursday (Session 16), Success Criteria",
@@ -21482,12 +21482,12 @@
   "question": "Which Georgia region is along the coast and has flat land, swamps and marshes?",
   "answer": "Coastal Plain",
   "choices": [
-   "Coastal Plain",
+   "Valley and Ridge",
    "Blue Ridge",
    "Appalachian Plateau",
-   "Valley and Ridge"
+   "Coastal Plain"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "The Coastal Plain is the low, flat region near the Atlantic Ocean with swamps and marshes.",
   "standard": "S3L1",
   "session": null,
@@ -21524,12 +21524,12 @@
   "question": "A black bear lives in Georgia's cool Blue Ridge Mountains. Which adaptation helps it survive the winter?",
   "answer": "Thick fur and a long winter sleep",
   "choices": [
-   "Thick fur and a long winter sleep",
    "Gills for breathing water",
+   "Thick fur and a long winter sleep",
    "Webbed feet for swimming",
    "Bright colors to scare others"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Thick fur keeps the bear warm, and sleeping through much of the winter saves energy when food is scarce.",
   "standard": "S3L1",
   "session": null,
@@ -21566,12 +21566,12 @@
   "question": "The English colonies are often sorted into three regions. Which of these is one of them?",
   "answer": "New England Colonies",
   "choices": [
-   "New England Colonies",
-   "Pacific Colonies",
    "Desert Colonies",
+   "Pacific Colonies",
+   "New England Colonies",
    "Arctic Colonies"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The three colonial regions were the New England, Middle and Southern Colonies.",
   "standard": "SS3H3",
   "session": null,
@@ -21608,12 +21608,12 @@
   "question": "Your informational paragraph is about honeybees. Which sentence is the best concluding statement?",
   "answer": "Honeybees are small insects, but they do a big job for our world.",
   "choices": [
-   "Honeybees are small insects, but they do a big job for our world.",
+   "What is your favorite insect?",
    "Bees have six legs.",
    "My favorite color is yellow.",
-   "What is your favorite insect?"
+   "Honeybees are small insects, but they do a big job for our world."
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A concluding statement wraps up the topic instead of adding a new detail or changing the subject.",
   "standard": "3.T.T.2",
   "session": null,
@@ -21692,12 +21692,12 @@
   "question": "Many trees in Georgia drop their leaves in the fall. How does this help them?",
   "answer": "It helps them save water and energy in winter",
   "choices": [
-   "It helps them save water and energy in winter",
-   "It helps them grow fruit in winter",
    "It keeps animals warm",
+   "It helps them grow fruit in winter",
+   "It helps them save water and energy in winter",
    "It makes the tree taller"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Dropping leaves helps trees save water and energy during cold winter months.",
   "standard": "S3L1",
   "session": null,
@@ -21734,12 +21734,12 @@
   "question": "Which colonial region had a long, warm growing season and large farms called plantations?",
   "answer": "Southern Colonies",
   "choices": [
-   "Southern Colonies",
    "New England Colonies",
+   "Southern Colonies",
    "Middle Colonies",
    "None of them"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "The Southern Colonies had warm weather and rich soil for big plantations of crops like tobacco and rice.",
   "standard": "SS3H3",
   "session": null,
@@ -21776,12 +21776,12 @@
   "question": "You are starting an informational piece about frogs. Which is the best first sentence?",
   "answer": "Frogs are amazing animals that live both in water and on land.",
   "choices": [
-   "Frogs are amazing animals that live both in water and on land.",
    "The end.",
+   "Frogs are amazing animals that live both in water and on land.",
    "I like pizza.",
    "Frogs, frogs, frogs!"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "A strong introduction tells the reader the topic.",
   "standard": "3.T.T.2",
   "session": null,
@@ -21818,12 +21818,12 @@
   "question": "What does a food web show that one food chain does NOT?",
   "answer": "That many food chains connect because animals eat more than one kind of food",
   "choices": [
-   "That many food chains connect because animals eat more than one kind of food",
+   "How rocks break into soil",
    "That energy comes from the Moon",
    "What the weather will be tomorrow",
-   "How rocks break into soil"
+   "That many food chains connect because animals eat more than one kind of food"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "A food web links many food chains together, showing all the different paths energy can take.",
   "standard": "S4L1",
   "session": null,
@@ -21860,12 +21860,12 @@
   "question": "In a food web, an owl eats mice and snakes. What role does the owl have?",
   "answer": "Consumer",
   "choices": [
-   "Producer",
    "Consumer",
+   "Producer",
    "Decomposer",
    "Sun"
   ],
-  "correctIndex": 1,
+  "correctIndex": 0,
   "explanation": "The owl eats other animals for energy, so it is a consumer.",
   "standard": "S4L1",
   "session": null,
@@ -21902,12 +21902,12 @@
   "question": "Which physical feature made travel on the Oregon Trail hard for pioneer wagons?",
   "answer": "The Rocky Mountains",
   "choices": [
-   "The Rocky Mountains",
-   "The Atlantic Ocean beaches",
    "The Florida swamps",
+   "The Atlantic Ocean beaches",
+   "The Rocky Mountains",
    "The Great Lakes"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The trail crossed the steep Rocky Mountains, which were very hard for wagons to climb.",
   "standard": "SS4G1, SS4G2 (week list; per-item mapping not stated)",
   "session": null,
@@ -21944,12 +21944,12 @@
   "question": "A blacksmith in a western town spends all day making horseshoes and tools to sell. This is an example of what?",
   "answer": "Specialization",
   "choices": [
-   "Specialization",
+   "A tax",
    "A treaty",
    "An amendment",
-   "A tax"
+   "Specialization"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "Specialization means focusing on making one kind of good or service.",
   "standard": "SS4E1",
   "session": null,
@@ -22028,12 +22028,12 @@
   "question": "What would most likely happen in a forest if all the decomposers disappeared?",
   "answer": "Dead plants and animals would pile up and the soil would lose nutrients",
   "choices": [
-   "Dead plants and animals would pile up and the soil would lose nutrients",
    "Trees would grow much faster",
+   "Dead plants and animals would pile up and the soil would lose nutrients",
    "The Sun would stop shining",
    "There would be more rain"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Decomposers break down dead things and return nutrients to the soil; without them, waste piles up.",
   "standard": "S4L1",
   "session": null,
@@ -22070,12 +22070,12 @@
   "question": "Which was one major cause of the Civil War?",
   "answer": "Disagreements over slavery and states' rights",
   "choices": [
-   "Disagreements over slavery and states' rights",
-   "The Boston Tea Party",
    "The invention of the airplane",
+   "The Boston Tea Party",
+   "Disagreements over slavery and states' rights",
    "The Great Depression"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The North and South disagreed about slavery and how much power states should have.",
   "standard": "SS4H5",
   "session": null,
@@ -22112,12 +22112,12 @@
   "question": "During the Civil War, which side was called the Union?",
   "answer": "The Northern states",
   "choices": [
-   "The Northern states",
+   "Mexico",
    "The Southern states",
    "Great Britain",
-   "Mexico"
+   "The Northern states"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "The Union was the United States government and the Northern states; the South formed the Confederacy.",
   "standard": "SS4H5",
   "session": null,
@@ -22196,12 +22196,12 @@
   "question": "What is the smallest unit that makes up every living thing?",
   "answer": "A cell",
   "choices": [
-   "A cell",
+   "A rock",
    "A leaf",
    "A bone",
-   "A rock"
+   "A cell"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "All plants and animals are made of cells, the smallest unit of life.",
   "standard": "S5L3",
   "session": null,
@@ -22238,12 +22238,12 @@
   "question": "During World War II, what was the Holocaust?",
   "answer": "Nazi Germany's murder of about six million Jews and millions of others",
   "choices": [
-   "Nazi Germany's murder of about six million Jews and millions of others",
-   "A peace treaty that ended World War II",
    "A U.S. program that built warships",
+   "A peace treaty that ended World War II",
+   "Nazi Germany's murder of about six million Jews and millions of others",
    "A battle fought on a Pacific island"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "The Holocaust was the Nazi government's organized killing of about six million Jewish people and millions of others.",
   "standard": "SS5H4",
   "session": null,
@@ -22280,12 +22280,12 @@
   "question": "In an opinion or argument essay, what is the claim?",
   "answer": "A sentence that clearly tells the writer's position",
   "choices": [
-   "A sentence that clearly tells the writer's position",
+   "A question the writer asks the reader",
    "A list of the books the writer used",
    "A made-up story about a character",
-   "A question the writer asks the reader"
+   "A sentence that clearly tells the writer's position"
   ],
-  "correctIndex": 0,
+  "correctIndex": 3,
   "explanation": "The claim states the writer's position; reasons and evidence then support it.",
   "standard": "5.T.T.3.c",
   "session": null,
@@ -22364,12 +22364,12 @@
   "question": "Which sentence uses the commonly confused words correctly?",
   "answer": "They left their coats over there.",
   "choices": [
-   "They left their coats over there.",
-   "There left their coats over they're.",
    "They're left there coats over their.",
+   "There left their coats over they're.",
+   "They left their coats over there.",
    "They left there coats over their."
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "\"Their\" shows ownership and \"there\" names a place.",
   "standard": "5.L.GC.1",
   "session": null,
@@ -22406,12 +22406,12 @@
   "question": "Which World War II leader was on the Allied side?",
   "answer": "Winston Churchill",
   "choices": [
-   "Winston Churchill",
    "Adolf Hitler",
+   "Winston Churchill",
    "Benito Mussolini",
    "Hideki Tojo"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "explanation": "Churchill led Great Britain, one of the Allies; Hitler, Mussolini and Tojo led the Axis Powers.",
   "standard": "SS5H4",
   "session": null,
@@ -22448,12 +22448,12 @@
   "question": "Which cell part lets a plant cell use sunlight to make food?",
   "answer": "Chloroplast",
   "choices": [
-   "Chloroplast",
-   "Nucleus",
    "Cell membrane",
+   "Nucleus",
+   "Chloroplast",
    "Cytoplasm"
   ],
-  "correctIndex": 0,
+  "correctIndex": 2,
   "explanation": "Chloroplasts capture sunlight to make food; animal cells do not have them.",
   "standard": "S5L3",
   "session": null,

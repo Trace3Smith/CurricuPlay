@@ -9,6 +9,9 @@ import approvals from '../content/paced/2026-10/approvals.json' with { type: 'js
 import novApprovals from '../content/paced/2026-11/approvals.json' with { type: 'json' };
 import decApprovals from '../content/paced/2026-12/approvals.json' with { type: 'json' };
 import janApprovals from '../content/paced/2027-01/approvals.json' with { type: 'json' };
+import novReview from '../content/paced/2026-11/review.json' with { type: 'json' };
+import decReview from '../content/paced/2026-12/review.json' with { type: 'json' };
+import janReview from '../content/paced/2027-01/review.json' with { type: 'json' };
 import pacingBank from '../src/data/spelling-bee-pacing.json' with { type: 'json' };
 
 const decisions = approvals.decisions as Record<string, string>;
@@ -307,4 +310,33 @@ test('January batch: approved Jan 4, Jan 11 and Jan 18 week items ship from Tue 
   expect(engine.getQuestions({ grade: '3', range: 'current', asOf: '2027-01-08', unused: false }).some(q => q.packId === JAN)).toBe(true);
   expect(eligible('3', 'Mixed Academic', 'current', '2027-01-08').some(q => q.packId === JAN)).toBe(true);
   expect(selectBank({ grade: '3', mode: 'current', cutoff: '2027-01-08', priorGrade: false }).some(w => words.some(x => x.word === w.word))).toBe(true);
+});
+
+test('Four Corners answers are spread over the corners by the build, without changing any question', () => {
+  // October shipped before the build spread answers and is not rebuilt; it is at 21 of 57 on corner B.
+  const reviewed: Record<string, { rows: unknown; edits: unknown }> = {
+    [NOV]: { rows: novReview, edits: novApprovals.edits }, [DEC]: { rows: decReview, edits: decApprovals.edits }, [JAN]: { rows: janReview, edits: janApprovals.edits },
+  };
+  type Item = { choices: string[]; correctIndex: number };
+  for (const [pack, { rows, edits }] of Object.entries(reviewed)) {
+    const qs = pacedCorners.filter(q => q.packId === pack);
+    const counts = [0, 1, 2, 3].map(corner => qs.filter(q => q.correctIndex === corner).length);
+    expect(Math.max(...counts) / qs.length, `${pack} ${counts}`).toBeLessThanOrEqual(0.35);
+    const items = new Map((rows as { id: string; item: Item }[]).map(r => [r.id, { ...r.item, ...(edits as Record<string, Partial<Item>>)[r.id] }]));
+    for (const q of qs) {
+      // The same four choices and the same right answer Trace approved.
+      const item = items.get(q.batchItemId)!;
+      expect([...q.choices].sort(), q.id).toEqual([...item.choices].sort());
+      expect(q.answer, q.id).toBe(item.choices[item.correctIndex]);
+      expect(q.choices[q.correctIndex], q.id).toBe(q.answer);
+      // "None of them" and the like, number choices, and text that names a choice by its place keep their order.
+      item.choices.forEach((choice, i) => { if (/^(all|none) of |^(both|neither)\b/i.test(choice)) expect(q.choices[i], q.id).toBe(choice); });
+      if (item.choices.every(c => /\d/.test(c)) || /\b(first|second|third|fourth|last) choice\b/i.test(q.explanation)) expect(q.choices, q.id).toEqual(item.choices);
+    }
+  }
+  // The topic packs were already even and keep the order they were written in.
+  for (const pack of ['classthread-paced-2026-27-decoding', 'classthread-paced-2026-27-k-sight-words']) {
+    const qs = pacedCorners.filter(q => q.packId === pack);
+    for (const corner of [0, 1, 2, 3]) expect(qs.filter(q => q.correctIndex === corner).length / qs.length).toBeLessThanOrEqual(0.35);
+  }
 });
