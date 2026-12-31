@@ -1,4 +1,4 @@
-import MovementTimer from './MovementTimer';
+import MovementTimer from './MovementTimerPanel';
 import { movementDuration, movementDurations, type MovementDuration } from './movementTimer';
 import TeamName from '../../assessment/TeamName';
 import { presentCornerSession } from './teams';
