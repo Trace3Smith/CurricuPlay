@@ -1,0 +1,3952 @@
+[
+ {
+  "id": "K-sb-0",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "lock",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ck word family)",
+   "category": "skill-practice",
+   "picture": "lock",
+   "answer": "L",
+   "alsoAccept": [
+    {
+     "letter": "P",
+     "because": "a child may call it a 'padlock'"
+    },
+    {
+     "letter": "K",
+     "because": "a child may call it a 'key' lock"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ck phonics pattern; first letter L was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-1",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "clock",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ck word family)",
+   "category": "skill-practice",
+   "picture": "clock",
+   "answer": "C",
+   "alsoAccept": [
+    {
+     "letter": "W",
+     "because": "a child may call it a 'watch'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ck phonics pattern; first letter C was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-2",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "truck",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ck word family)",
+   "category": "skill-practice",
+   "picture": "truck",
+   "answer": "T",
+   "alsoAccept": [
+    {
+     "letter": "C",
+     "because": "a child may call it a 'car'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ck phonics pattern; first letter T was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-3",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "brick",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ck word family)",
+   "category": "skill-practice",
+   "picture": "brick",
+   "answer": "B",
+   "alsoAccept": [
+    {
+     "letter": "W",
+     "because": "a child may call a stack of bricks a 'wall'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ck phonics pattern; first letter B was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-4",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "stick",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ck word family)",
+   "category": "skill-practice",
+   "picture": "stick",
+   "answer": "S",
+   "alsoAccept": [
+    {
+     "letter": "B",
+     "because": "a child may call it a 'branch'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ck phonics pattern; first letter S was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-5",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "lip",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -ip word family)",
+   "category": "skill-practice",
+   "picture": "lip",
+   "answer": "L",
+   "alsoAccept": [
+    {
+     "letter": "M",
+     "because": "a child may call it a 'mouth'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -ip phonics pattern; first letter L was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-6",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "hill",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -il word family)",
+   "category": "skill-practice",
+   "picture": "hill",
+   "answer": "H",
+   "alsoAccept": [
+    {
+     "letter": "M",
+     "because": "a child may call it a 'mountain'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -il phonics pattern; first letter H was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-7",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "fin",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -in word family)",
+   "category": "skill-practice",
+   "picture": "fin",
+   "answer": "F",
+   "alsoAccept": [
+    {
+     "letter": "S",
+     "because": "a child may name the animal, 'shark'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -in phonics pattern; first letter F was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-sb-8",
+  "grade": "K",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "drill",
+   "clue": "What letter does this object start with?",
+   "skill": "First letter / beginning sound (picture word from the -il word family)",
+   "category": "skill-practice",
+   "picture": "drill",
+   "answer": "D",
+   "alsoAccept": [
+    {
+     "letter": "T",
+     "because": "a child may call it a 'tool'"
+    }
+   ],
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Picture word chosen to practice the Session's -il phonics pattern; first letter D was introduced earlier in the year (all 26 letters introduced by Jan)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-0",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Papers, cans, and wrappers left on the ground where they don't belong are called ___. What is the word?",
+   "answer": "Litter.",
+   "standard": "K.L.V.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Vocab: fair, litter, mural"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-1",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "A big picture painted right on the side of a wall is called a ___. What is the word?",
+   "answer": "A mural.",
+   "standard": "K.L.V.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Vocab: fair, litter, mural"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-2",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Listen and put the sounds together: /s/ … /ip/. What word do they make?",
+   "answer": "Sip.",
+   "standard": "K.F.P.1-2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Onset-rime blending with the -ip family from Session 6 phonics."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-3",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 3,
+   "question": "Add the word part “ful” to the end of the word “care.” What new word do you make?",
+   "answer": "Careful.",
+   "standard": "K.L.V.3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Friday 22; ML Unit 4 Session 9 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Targeted Instruction: Affixes -ful"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5.",
+   "Word-building with the -ful affix (Session 9 targeted instruction)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-4",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 2,
+   "question": "A ten frame is full with 10 dots. There are 3 more dots next to it. How many dots are there in all?",
+   "answer": "13.",
+   "standard": "K.NR.1.3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1msfvKEpu6uI_cKTOTdMsm2utf48A_Fu0my-lLQi5V2g/edit",
+    "locator": "Feb 1–5 | Unit 5: Numbers to 100; I Can",
+    "quote": "I can compose (put together) and decompose (break apart) numbers 11–19 into ten ones and some more ones."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week-level I Can in the Feb 1–5 Math box (district pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-5",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-01",
+  "review": "2027-03-01",
+  "dayNamed": true,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "A baby dog is a puppy. What is a baby cow called?",
+   "answer": "A calf.",
+   "standard": "SKL2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder Sci & SS Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1kx-s1ri85_PnmHBcTjBYcud57u-C-Z_4PBV4pWW6TnY/edit",
+    "locator": "Feb 1–5 | Unit: Organisms; Monday 1",
+    "quote": "Focus Parent and Offspring"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": "2027-02-01"
+  },
+  "checks": [
+   "Date: Sci & SS Pacing Support names 'Focus Parent and Offspring' on Monday Feb 1.",
+   "General-knowledge fact: a baby cow is a calf."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-jp-6",
+  "grade": "K",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-01",
+  "review": "2027-03-01",
+  "dayNamed": true,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "A baby chick comes out of something its mother laid. What does it hatch from?",
+   "answer": "An egg.",
+   "standard": "SKL2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder Sci & SS Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1kx-s1ri85_PnmHBcTjBYcud57u-C-Z_4PBV4pWW6TnY/edit",
+    "locator": "Feb 1–5 | Unit: Organisms; Monday 1",
+    "quote": "Focus Parent and Offspring"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": "2027-02-01"
+  },
+  "checks": [
+   "Date: Sci & SS Pacing Support names 'Focus Parent and Offspring' on Monday Feb 1.",
+   "General-knowledge fact: chicks hatch from eggs laid by hens."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-fc-0",
+  "grade": "K",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which word rhymes with lip?",
+   "choices": [
+    "Ship",
+    "Sun",
+    "Bed",
+    "Cat"
+   ],
+   "correctIndex": 0,
+   "explanation": "Lip and ship both end with -ip, so they rhyme.",
+   "standard": "K.F.P.1-2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with -in, -ip, -il"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-fc-1",
+  "grade": "K",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-01",
+  "review": "2027-03-01",
+  "dayNamed": true,
+  "item": {
+   "subject": "Science",
+   "difficulty": 2,
+   "question": "How is a puppy like its parent dog?",
+   "choices": [
+    "It has feathers",
+    "It has fur and four legs",
+    "It has scales and fins",
+    "It has wings and a beak"
+   ],
+   "correctIndex": 1,
+   "explanation": "Puppies have fur and four legs, just like grown-up dogs.",
+   "standard": "SKL2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder Sci & SS Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1kx-s1ri85_PnmHBcTjBYcud57u-C-Z_4PBV4pWW6TnY/edit",
+    "locator": "Feb 1–5 | Unit: Organisms; Monday 1",
+    "quote": "Focus Parent and Offspring"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": "2027-02-01"
+  },
+  "checks": [
+   "Date: Sci & SS Pacing Support names 'Focus Parent and Offspring' on Monday Feb 1.",
+   "General-knowledge fact: dogs and puppies have fur and four legs."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-fc-2",
+  "grade": "K",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which word ends with the same /k/ sound you hear at the end of duck?",
+   "choices": [
+    "Sun",
+    "Fish",
+    "Sock",
+    "Bed"
+   ],
+   "correctIndex": 2,
+   "explanation": "Duck and sock both end with -ck, which makes the /k/ sound.",
+   "standard": "K.F.P.1-2",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Thursday 21; ML Unit 4 Session 8 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Phonics: Words with Digraph -ck"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "K-fc-3",
+  "grade": "K",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which one is litter?",
+   "choices": [
+    "A flower in a garden",
+    "A bird in a tree",
+    "A book on a shelf",
+    "A candy wrapper on the sidewalk"
+   ],
+   "correctIndex": 3,
+   "explanation": "Litter is trash left on the ground where it does not belong.",
+   "standard": "K.L.V.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Kinder ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/11MbfvfKtepy68_1l48QRWUf5UycwSLONbMa22Hn4fjM/edit",
+    "locator": "Jan 18–22; Tuesday 19; ML Unit 4 Session 6 (class reaches ML Unit 4 Sessions 6–9 in the Feb 1 week per KINDER tab)",
+    "quote": "Vocab: fair, litter, mural"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: KINDER workbook tab row 'Feb 1 … U4: Sessions 6-9' (class pace); week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-0",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "also",
+   "clue": "I like apples, and I ___ like pears.",
+   "skill": "High-frequency (Super) word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; High-Frequency Words row (Unit 4 Session 6)",
+    "quote": "also, first, how, new"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-1",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "first",
+   "clue": "Who will go ___ in line?",
+   "skill": "High-frequency (Super) word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; High-Frequency Words row (Unit 4 Session 6)",
+    "quote": "also, first, how, new"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-2",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "how",
+   "clue": "___ did you make that tower?",
+   "skill": "High-frequency (Super) word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; High-Frequency Words row (Unit 4 Session 6)",
+    "quote": "also, first, how, new"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-3",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "new",
+   "clue": "I got ___ shoes for school.",
+   "skill": "High-frequency (Super) word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; High-Frequency Words row (Unit 4 Session 6)",
+    "quote": "also, first, how, new"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-4",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "cube",
+   "clue": "Put an ice ___ in the cup.",
+   "skill": "Long u: u_e",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; Phonics row (Unit 4 Session 6)",
+    "quote": "Long u: u_e; Long e: e_e"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-5",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "cute",
+   "clue": "The puppy is so ___.",
+   "skill": "Long u: u_e",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; Phonics row (Unit 4 Session 6)",
+    "quote": "Long u: u_e; Long e: e_e"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-6",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "tune",
+   "clue": "Hum a happy ___.",
+   "skill": "Long u: u_e",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; Phonics row (Unit 4 Session 6)",
+    "quote": "Long u: u_e; Long e: e_e"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-7",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "hope",
+   "clue": "I ___ it is sunny today.",
+   "skill": "Long o: o_e vs. short o",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Thursday 14; Phonics row (Unit 4 Session 4)",
+    "quote": "Long o: o_e; Short o; Long i: i_e; Short i"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-8",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "pine",
+   "clue": "A ___ tree stays green all year.",
+   "skill": "Long i: i_e vs. short i",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Thursday 14; Phonics row (Unit 4 Session 4)",
+    "quote": "Long o: o_e; Short o; Long i: i_e; Short i"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-sb-9",
+  "grade": "1",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "rose",
+   "clue": "A red ___ grew in the garden.",
+   "skill": "Long o: o_e",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Thursday 14; Fluency row (Unit 4 Session 4)",
+    "quote": "\"Rose’s Home\" (Expression)"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab).",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-0",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Add a silent e to the end of the word \"tub.\" What new word do you make?",
+   "answer": "Tube.",
+   "standard": "1.F.P.1-3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; Phonics row (Unit 4 Session 6)",
+    "quote": "Long u: u_e; Long e: e_e"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-1",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Your room has every toy put away and the bed made. What vocabulary word means neat and clean?",
+   "answer": "Tidy.",
+   "standard": "1.L.V.1-3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Friday 15; Vocabulary row (Unit 4 Session 5)",
+    "quote": "organized, uproar, tidy"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-2",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "Lots of people are yelling and making a big, noisy fuss. What vocabulary word names that kind of noisy fuss?",
+   "answer": "An uproar.",
+   "standard": "1.L.V.1-3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Friday 15; Vocabulary row (Unit 4 Session 5)",
+    "quote": "organized, uproar, tidy"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-3",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 1,
+   "question": "What is 10 more than 34?",
+   "answer": "44.",
+   "standard": "1.NR.5.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "1st Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1eali0q9ry7NXi9EpqyvI--G8BILKclun9I1q6QfoiIk/edit",
+    "locator": "Feb 1–5; Unit 5 weekly box; I Can",
+    "quote": "I can add and subtract 10s."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-4",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 2,
+   "question": "What is 10 less than 70?",
+   "answer": "60.",
+   "standard": "1.NR.5.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "1st Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1eali0q9ry7NXi9EpqyvI--G8BILKclun9I1q6QfoiIk/edit",
+    "locator": "Feb 1–5; Unit 5 weekly box; I Can",
+    "quote": "I can add and subtract 10s."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-jp-5",
+  "grade": "1",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "You close the closet door and turn off the lamp, and now you cannot see your toy. What do your eyes need so you can see things?",
+   "answer": "Light.",
+   "standard": "S1P1.a",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "1st Grade Pacing",
+    "sourceUrl": "https://docs.google.com/document/d/1M8CPd5hvu_a28fR_JGTaOHKZCGtNNu0t9SOEUiEwwjI/edit",
+    "locator": "Feb 1 – 5; Unit 6: Light and Sound; I Can",
+    "quote": "I can use observations to construct an explanation of how light is required to make objects visible."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-fc-0",
+  "grade": "1",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which word has the long u sound, like in \"cute\"?",
+   "choices": [
+    "Cub",
+    "Mule",
+    "Bun",
+    "Rug"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mule has u_e, so the u says its name. The others have a short u.",
+   "standard": "1.F.P.1-3",
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 18–22; Tuesday 19; Phonics row (Unit 4 Session 6)",
+    "quote": "Long u: u_e; Long e: e_e"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-fc-1",
+  "grade": "1",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which word has the short o sound, like in \"hop\"?",
+   "choices": [
+    "Hope",
+    "Note",
+    "Pot",
+    "Rose"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pot has a short o. Hope, note and rose end in a silent e, so the o is long.",
+   "standard": "1.F.P.1-3",
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Thursday 14; Phonics row (Unit 4 Session 4)",
+    "quote": "Long o: o_e; Short o; Long i: i_e; Short i"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-fc-2",
+  "grade": "1",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "Why can't you see a book inside a dark closet with the door shut?",
+   "choices": [
+    "It is too small",
+    "It is asleep",
+    "It is too heavy",
+    "There is no light"
+   ],
+   "correctIndex": 3,
+   "explanation": "We need light to see objects. With no light, the book is still there, but we can't see it.",
+   "standard": "S1P1.a",
+   "evidence": {
+    "sourceTitle": "1st Grade Pacing",
+    "sourceUrl": "https://docs.google.com/document/d/1M8CPd5hvu_a28fR_JGTaOHKZCGtNNu0t9SOEUiEwwjI/edit",
+    "locator": "Feb 1 – 5; Unit 6: Light and Sound; I Can",
+    "quote": "I can use observations to construct an explanation of how light is required to make objects visible."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-fc-3",
+  "grade": "1",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "Sam shines a flashlight into a dark box with a toy inside. What happens?",
+   "choices": [
+    "He can see the toy",
+    "The toy disappears",
+    "The toy makes a sound",
+    "Nothing changes"
+   ],
+   "correctIndex": 0,
+   "explanation": "The light shines on the toy, so Sam can see it.",
+   "standard": "S1P1.a",
+   "evidence": {
+    "sourceTitle": "1st Grade Pacing",
+    "sourceUrl": "https://docs.google.com/document/d/1M8CPd5hvu_a28fR_JGTaOHKZCGtNNu0t9SOEUiEwwjI/edit",
+    "locator": "Feb 1 – 5; Unit 6: Light and Sound; I Can",
+    "quote": "I can use observations to construct an explanation of how light is required to make objects visible."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "1-fc-4",
+  "grade": "1",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "Which desk is organized?",
+   "choices": [
+    "Papers all over the floor",
+    "Pencils in a cup and books in a neat stack",
+    "Crayons spilled everywhere",
+    "Toys piled on the chair"
+   ],
+   "correctIndex": 1,
+   "explanation": "Organized means everything is put in its place.",
+   "standard": "1.L.V.1-3",
+   "evidence": {
+    "sourceTitle": "DCSS 1st Grade ELA Pacing Calendar 2026-27",
+    "sourceUrl": "https://docs.google.com/document/d/1My3sb3tKxDYV9rt3Ixt-amjPZNGV4s5AiW14tNKNSOM/edit",
+    "locator": "Jan 11–15; Friday 15; Vocabulary row (Unit 4 Session 5)",
+    "quote": "organized, uproar, tidy"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: week only. Class pace from DCSS Pacing Guide FY27 FIRST tab, row 23 (Feb 1): 'U4: Sessions 4-7' -> Friday 2027-02-05 (dayNamed false).",
+   "Session content from the ELA Pacing Calendar box for that session (district date differs; dated by the re-paced FIRST tab)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-0",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "carpet",
+   "clue": "The cat took a nap on the soft ___.",
+   "skill": "r-controlled vowel ar in a multisyllabic word",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 11–15, Thursday 14 (ML Unit 4 - Session 4), Phonics row",
+    "quote": "Practice & Extend /ar/: ar, or"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-1",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "trembling",
+   "clue": "The wet puppy was ___ in the cold wind.",
+   "skill": "unit vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 11–15, Friday 15 (ML Unit 4 - Session 5), Vocabulary row",
+    "quote": "trembling, brilliant"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-2",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "brilliant",
+   "clue": "The ___ sun sparkled on the lake.",
+   "skill": "unit vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 11–15, Friday 15 (ML Unit 4 - Session 5), Vocabulary row",
+    "quote": "trembling, brilliant"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-3",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "does",
+   "clue": "___ your class have art today?",
+   "skill": "high-frequency word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), High-Frequency Words row",
+    "quote": "does, give, school, sentence"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-4",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "give",
+   "clue": "I will ___ my friend a card.",
+   "skill": "high-frequency word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), High-Frequency Words row",
+    "quote": "does, give, school, sentence"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-5",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "school",
+   "clue": "We ride the bus to ___.",
+   "skill": "high-frequency word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), High-Frequency Words row",
+    "quote": "does, give, school, sentence"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-6",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "sentence",
+   "clue": "Start every ___ with a capital letter.",
+   "skill": "high-frequency word",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), High-Frequency Words row",
+    "quote": "does, give, school, sentence"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-7",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "storm",
+   "clue": "We stayed inside during the big ___.",
+   "skill": "r-controlled /or/ spelled or",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), Phonics row",
+    "quote": "Introduce /or/: or, oar, ore"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-8",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "roar",
+   "clue": "We heard the lion ___ at the zoo.",
+   "skill": "r-controlled /or/ spelled oar",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), Phonics row",
+    "quote": "Introduce /or/: or, oar, ore"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-sb-9",
+  "grade": "2",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "shore",
+   "clue": "We found shells on the ___ of the lake.",
+   "skill": "r-controlled /or/ spelled ore",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), Phonics row",
+    "quote": "Introduce /or/: or, oar, ore"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Sentence clue: the word is shown as a blank (___) so the clue does not give it away."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-0",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-01",
+  "review": "2027-03-01",
+  "dayNamed": true,
+  "item": {
+   "subject": "Math",
+   "difficulty": 1,
+   "question": "What is 600 + 300?",
+   "answer": "900.",
+   "standard": "2.NR.2.3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "2nd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/14GPsTO9yB9a0TDJ9SpeFpIemmlEx1sBO4oAnx-hMQD0/edit",
+    "locator": "Daily pacing calendar, Feb 1 (U3-DAY 28)",
+    "quote": "GaDOE: Add & Sub. Multiples of 100"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": "2027-02-01"
+  },
+  "checks": [
+   "Date: Math daily pacing calendar names Feb 1 (U3-Day 28)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-1",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 3,
+   "question": "You solved 652 − 230 and got 422. What addition problem can you use to check your answer?",
+   "answer": "422 + 230 = 652.",
+   "standard": "2.NR.2.3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "2nd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/14GPsTO9yB9a0TDJ9SpeFpIemmlEx1sBO4oAnx-hMQD0/edit",
+    "locator": "Feb 1–5 weekly block, I Can",
+    "quote": "I can write a related addition problem to check my answer."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: Math weekly block Feb 1–5 (week only, so Friday)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-2",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "Say the word \"roar.\" Which letters spell the /or/ sound you hear?",
+   "answer": "o-a-r (oar).",
+   "standard": "2.F.P.2.a",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), Phonics row",
+    "quote": "Introduce /or/: or, oar, ore"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-3",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "What word means shining very brightly, like sunlight sparkling on a lake?",
+   "answer": "Brilliant.",
+   "standard": "2.L.V.1.a",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 11–15, Friday 15 (ML Unit 4 - Session 5), Vocabulary row",
+    "quote": "trembling, brilliant"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-4",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "\"The lake was as smooth as glass.\" A sentence that compares two things using \"like\" or \"as\" is called what?",
+   "answer": "A simile.",
+   "standard": "2.T.SS.2.a",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "2nd Grade writing units",
+    "sourceUrl": "https://docs.google.com/document/d/1jD5VaZyPImoY-nk9g99MenC14NPPzkmauYsqodrPbOs/edit",
+    "locator": "Unit 4 Week 2 (Sessions 6–10), Weekly 'I Can' Statements",
+    "quote": "I can identify figurative language (similes) in poems about nature."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "Writing follows the Magnetic session pace; U4 Week 2 Day 1 (Session 6, \"Who Has Seen the Wind?\") falls in this week."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-jp-5",
+  "grade": "2",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 1,
+   "question": "On a map, what is the box called that tells what each symbol means?",
+   "answer": "The map key (also called a legend).",
+   "standard": "SS2G2.a",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "2nd Science/Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
+    "locator": "Feb 1–5 weekly block, Week Focus",
+    "quote": "Map places important to Sequoyah and the Cherokee"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: support doc weekly block Feb 1–5 (week only, so Friday).",
+   "General-knowledge fact: a map key/legend explains map symbols (BrainPOP Jr 'Reading Maps' listed in the block)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-fc-0",
+  "grade": "2",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "Which word has the /or/ sound spelled ore?",
+   "choices": [
+    "shore",
+    "shark",
+    "sheet",
+    "shine"
+   ],
+   "correctIndex": 0,
+   "explanation": "Shore is spelled s-h-o-r-e; the ore makes the /or/ sound.",
+   "standard": "2.F.P.2.a",
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 18–22, Tuesday 19 (ML Unit 4 - Session 6), Phonics row",
+    "quote": "Introduce /or/: or, oar, ore"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-fc-1",
+  "grade": "2",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 1,
+   "question": "If a puppy is trembling, what is it doing?",
+   "choices": [
+    "Sleeping",
+    "Shaking",
+    "Jumping",
+    "Eating"
+   ],
+   "correctIndex": 1,
+   "explanation": "Trembling means shaking, often from cold or fear.",
+   "standard": "2.L.V.1.a",
+   "evidence": {
+    "sourceTitle": "DCSS 2nd Grade ELA Pacing Calendar",
+    "sourceUrl": "https://docs.google.com/document/d/1UxVa_1yV4KW1m5x15eQa51i9UZMZJ8hA3rGhq8VUSQA/edit",
+    "locator": "Jan 11–15, Friday 15 (ML Unit 4 - Session 5), Vocabulary row",
+    "quote": "trembling, brilliant"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-fc-2",
+  "grade": "2",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Literacy",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Literacy",
+   "difficulty": 2,
+   "question": "Which sentence is a simile?",
+   "choices": [
+    "The wind blew.",
+    "I like tall trees.",
+    "The clouds were like cotton balls.",
+    "We went to the park."
+   ],
+   "correctIndex": 2,
+   "explanation": "A simile compares two things using like or as: clouds are compared to cotton balls.",
+   "standard": "2.T.SS.2.a",
+   "evidence": {
+    "sourceTitle": "2nd Grade writing units",
+    "sourceUrl": "https://docs.google.com/document/d/1jD5VaZyPImoY-nk9g99MenC14NPPzkmauYsqodrPbOs/edit",
+    "locator": "Unit 4 Week 2 (Sessions 6–10), Weekly 'I Can' Statements",
+    "quote": "I can write sentences that describe using \"like\" or \"as.\""
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: SECOND tab week 23 (Feb 1) Magnetic column = \"U4: Sessions 4-7\"; the class teaches these sessions this week, no day named, so Friday.",
+   "U4 Week 2 Day 1 = Session 6, taught this week."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "2-fc-3",
+  "grade": "2",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "Long ago, Sequoyah and many Cherokee people lived in which part of Georgia?",
+   "choices": [
+    "The south coast by the ocean",
+    "The Okefenokee Swamp",
+    "The far southwest corner",
+    "The mountains of north Georgia"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Cherokee lived mostly in the mountains and hills of north Georgia.",
+   "standard": "SS2G2.a",
+   "evidence": {
+    "sourceTitle": "2nd Science/Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ebmL99FhxYsOqF9Kt9FBPpr3lgwX5h1U7wL_bfD8DPQ/edit",
+    "locator": "Feb 1–5 weekly block, I Can",
+    "quote": "I can locate where the Muscogee (Creek) and Cherokee lived in Georgia"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: support doc weekly block Feb 1–5 (week only, so Friday).",
+   "General-knowledge fact: the Cherokee lived mainly in north Georgia; the Muscogee (Creek) mainly in the south and middle."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-0",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "whole",
+   "clue": "One complete thing, not split into parts; 4/4 equals one ___.",
+   "skill": "Math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit 4: Fractions), I Can",
+    "quote": "I can write a whole number as a fraction."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-1",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "halves",
+   "clue": "Two equal parts of one whole.",
+   "skill": "Math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Pacing calendar table, Feb 1–5, Support/PEC",
+    "quote": "Understanding Partitioning Shapes into Halves, Thirds, or Fourths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-2",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "thirds",
+   "clue": "Three equal parts of one whole.",
+   "skill": "Math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Pacing calendar table, Feb 1–5, Support/PEC",
+    "quote": "Understanding Partitioning Shapes into Halves, Thirds, or Fourths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-3",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "fourths",
+   "clue": "Four equal parts of one whole, also called quarters.",
+   "skill": "Math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Pacing calendar table, Feb 1–5, Support/PEC",
+    "quote": "Understanding Partitioning Shapes into Halves, Thirds, or Fourths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-4",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "energy",
+   "clue": "Heat and light from the Sun are kinds of this; it makes things move, warm up, or change.",
+   "skill": "Science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit: Under the Sun), I Can",
+    "quote": "List sources of heat energy and explain how we measure them."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-5",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "thermometer",
+   "clue": "A tool that measures how hot or cold something is.",
+   "skill": "Science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit: Under the Sun), I Can",
+    "quote": "List sources of heat energy and explain how we measure them."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "'thermometer' is on the Unit 2 vocabulary list in the 3rd Science Pacing Support; the Feb 1–5 box covers measuring heat."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-6",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "friction",
+   "clue": "The rubbing of two things together, which makes heat.",
+   "skill": "Science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Unit 2 plan, Learning Target 1 (S3P1), Success Criteria",
+    "quote": "I can list sources of heat energy (sunlight, fire, electricity, friction)."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "Feb 1–5 box: 'List sources of heat energy'; the unit plan lists friction as one of those sources."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-7",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "electricity",
+   "clue": "Energy that flows through wires to power a toaster or a lamp.",
+   "skill": "Science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Unit 2 plan, Learning Target 1 (S3P1), Success Criteria",
+    "quote": "I can list sources of heat energy (sunlight, fire, electricity, friction)."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "Feb 1–5 box: 'List sources of heat energy'; the unit plan lists electricity as one of those sources."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-8",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "trade",
+   "clue": "To give something you have to get something you want.",
+   "skill": "Social Studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, GaDOE Inspire",
+    "quote": "Trade and Money"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-sb-9",
+  "grade": "3",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "careers",
+   "clue": "Jobs people do for a living, like blacksmith or farmer.",
+   "skill": "Social Studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, Additional Resources",
+    "quote": "Video: Colonial Trades and Careers"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-0",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 2,
+   "question": "Write the whole number 1 as a fraction with a denominator of 4.",
+   "answer": "4/4 (four fourths).",
+   "standard": "3.NR.4.3, 3.NR.4.4",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit 4: Fractions), I Can",
+    "quote": "I can write a whole number as a fraction."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "General-knowledge fact: any fraction with the same numerator and denominator equals 1."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-1",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 3,
+   "question": "Two same-size sandwiches are each cut into halves. How many halves are there in all? Write it as a fraction.",
+   "answer": "4 halves, or 4/2 (which equals 2 wholes).",
+   "standard": "3.NR.4.3, 3.NR.4.4",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1MrnDeF0eZtCBEOeVCIxW-nvY-wBIClp52W8h84gQJMo/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit 4: Fractions), GaDOE Inspire",
+    "quote": "Fractions Greater than One"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-2",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "What tool do we use to measure temperature?",
+   "answer": "A thermometer.",
+   "standard": "S3P1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit: Under the Sun), I Can",
+    "quote": "List sources of heat energy and explain how we measure them."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-3",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 2,
+   "question": "When you rub your hands together fast, they get warm. What is this source of heat called?",
+   "answer": "Friction.",
+   "standard": "S3P1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Unit 2 plan, Learning Target 1 (S3P1), Success Criteria",
+    "quote": "I can list sources of heat energy (sunlight, fire, electricity, friction)."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-4",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "Colonists often swapped goods, like corn for cloth, without using any coins. What is this kind of trading called?",
+   "answer": "Bartering.",
+   "standard": "H3, G3c, E1, E3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, GaDOE Inspire",
+    "quote": "Trade and Money"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "General-knowledge fact: trading goods without money is called bartering."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-jp-5",
+  "grade": "3",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "In colonial times, which worker heated iron in a fire to make horseshoes and tools?",
+   "answer": "A blacksmith.",
+   "standard": "H3, G3c, E1, E3",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, Additional Resources",
+    "quote": "Video: Colonial Trades and Careers"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "General-knowledge fact: colonial blacksmiths made horseshoes and iron tools."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-fc-0",
+  "grade": "3",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "Which of these is a source of heat energy?",
+   "choices": [
+    "A burning campfire",
+    "A glass of ice water",
+    "A snowball",
+    "A shadow"
+   ],
+   "correctIndex": 0,
+   "explanation": "Fire gives off heat; the others do not.",
+   "standard": "S3P1",
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Unit 2 plan, Learning Target 1 (S3P1), Success Criteria",
+    "quote": "I can list sources of heat energy (sunlight, fire, electricity, friction)."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-fc-1",
+  "grade": "3",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 2,
+   "question": "A thermometer reads 60°F in the morning and 75°F in the afternoon. What happened?",
+   "choices": [
+    "It got colder",
+    "It got warmer",
+    "It stayed the same",
+    "The thermometer broke"
+   ],
+   "correctIndex": 1,
+   "explanation": "A higher number on a thermometer means a higher, warmer temperature.",
+   "standard": "S3P1",
+   "evidence": {
+    "sourceTitle": "3rd Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1ytudSiuwi6Eujh-Lnen9ZpKIHQdDfvXaJILtdtmUi2E/edit",
+    "locator": "Weekly catalog, Feb 1–5 (Unit: Under the Sun), I Can",
+    "quote": "List sources of heat energy and explain how we measure them."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-fc-2",
+  "grade": "3",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "Which colonial worker made wooden barrels for storing and shipping goods?",
+   "choices": [
+    "A blacksmith",
+    "A silversmith",
+    "A cooper",
+    "A printer"
+   ],
+   "correctIndex": 2,
+   "explanation": "A cooper made barrels, which were used to store and ship goods.",
+   "standard": "H3, G3c, E1, E3",
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, Additional Resources",
+    "quote": "Video: Colonial Trades and Careers"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5.",
+   "General-knowledge fact: coopers made barrels in colonial times."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "3-fc-3",
+  "grade": "3",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "Why did colonists trade with each other and with England?",
+   "choices": [
+    "Trading was against the law",
+    "They wanted to give away all their crops",
+    "They had too many coins",
+    "To get goods they could not make or grow themselves"
+   ],
+   "correctIndex": 3,
+   "explanation": "Trade let colonists get things they needed but could not make or grow.",
+   "standard": "H3, G3c, E1, E3",
+   "evidence": {
+    "sourceTitle": "3rd Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1b0SMCnPQbRFLyVwToc3rFeqns406mwZzcIio_4W0_LQ/edit",
+    "locator": "Weekly catalog, Feb 1–5, GaDOE Inspire",
+    "quote": "Trade and Money"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Date: DCSS Pacing Guide FY27 THIRD tab, week 23 (Feb 1) row, plus the support-doc weekly catalog box for Feb 1–5; week only, so Friday Feb 5."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-0",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "hundredths",
+   "clue": "The parts you get when a whole is split into 100 equal parts.",
+   "skill": "math vocabulary (-ths)",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Feb 1–5, Support / PEC",
+    "quote": "Decimal Models:  Tenths and Hundredths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-1",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "tenths",
+   "clue": "The parts you get when a whole is split into 10 equal parts.",
+   "skill": "math vocabulary (-ths)",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Feb 1–5, Support / PEC",
+    "quote": "Decimal Models:  Tenths and Hundredths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-2",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "decimal",
+   "clue": "A number like 0.3 or 0.25 that uses a point to show tenths and hundredths.",
+   "skill": "math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Feb 1–5, Support / PEC",
+    "quote": "Decimal Models:  Tenths and Hundredths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-3",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "prey",
+   "clue": "An animal that is hunted and eaten by another animal, like a mouse caught by an owl.",
+   "skill": "science vocabulary (homophone of pray)",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Evaluate/Extended Thinking)",
+    "quote": "The number of mice (its prey) will increase because the mice will have one less animal hunting it."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-4",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "habitat",
+   "clue": "The natural home where a plant or animal lives and finds food and shelter.",
+   "skill": "science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Evaluate/Extended Thinking)",
+    "quote": "If an organism’s habitat is destroyed, it must find a new habitat within that location, move to a new location, or die."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-5",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "separate",
+   "clue": "To keep apart; Jim Crow laws did this to Black and white people.",
+   "skill": "social studies vocabulary (tricky spelling: -par-)",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Jim Crow - the Myth of Separate but Equal"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-6",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "equal",
+   "clue": "The same in amount or value; everyone should have this kind of treatment under the law.",
+   "skill": "social studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Jim Crow - the Myth of Separate but Equal"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-7",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "myth",
+   "clue": "A story or belief that many people think is true but is false.",
+   "skill": "social studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Jim Crow - the Myth of Separate but Equal"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-sb-8",
+  "grade": "4",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "battle",
+   "clue": "A fight between armies, like the one at Gettysburg in 1863.",
+   "skill": "social studies vocabulary (double t)",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Why Was Gettysburg a “Turning Point”"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "General-knowledge fact: the Battle of Gettysburg was fought in July 1863."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-0",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 1,
+   "question": "Write 3/10 as an equivalent fraction with a denominator of 100.",
+   "answer": "30/100.",
+   "standard": "4.NR.5.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Feb 1–5, Unit 4 (iReady Lesson 25), I Can",
+    "quote": "I can write a fraction with a denominator of 10 as an equivalent fraction with a denominator of 100."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-1",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 3,
+   "question": "What is 4/10 + 25/100? Write your answer in hundredths.",
+   "answer": "65/100 (4/10 = 40/100, and 40/100 + 25/100 = 65/100).",
+   "standard": "4.NR.5.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "4th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1TAS0QglfVU1PPBwCVThmtjVzBXyJloO4ldCLXgCDX_o/edit",
+    "locator": "Weekly block Feb 1–5, Friday Feb 5 (GADOE Lesson)",
+    "quote": "Adding Decimal Fractions - Tenths and Hundredths"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "Friday Feb 5 is the GADOE lesson on adding tenths and hundredths; item shows up that Friday."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-2",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "In a field, a hawk hunts and eats mice. Which animal is the predator?",
+   "answer": "The hawk.",
+   "standard": "S4L1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Evaluate/Extended Thinking)",
+    "quote": "The number of owls (the predator) will decrease since their food source has decreased."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-3",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 3,
+   "question": "A forest fire burns many of the trees and bushes. Describe one way this could change the forest food web.",
+   "answer": "Open answer: plant-eaters lose food and shelter, so their numbers drop or they move away; then the animals that eat them have less food too.",
+   "standard": "S4L1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Create/Extended Thinking)",
+    "quote": "Illustrate how a forest food web would be affected by a fire."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-4",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "This 1863 battle in Pennsylvania, won by the Union, is called a turning point of the Civil War. What was it called?",
+   "answer": "The Battle of Gettysburg.",
+   "standard": "SS4H5.b",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Why Was Gettysburg a “Turning Point”"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "General-knowledge fact: the Union won the Battle of Gettysburg (Pennsylvania, July 1863)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-jp-5",
+  "grade": "4",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "After the Civil War, Jim Crow laws in the South kept Black and white people apart in schools, trains, and restaurants. What is this practice of keeping people apart by race called?",
+   "answer": "Segregation.",
+   "standard": "SS4H5.d",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Jim Crow - the Myth of Separate but Equal"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "General-knowledge fact: Jim Crow laws enforced racial segregation."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-fc-0",
+  "grade": "4",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "What do we call an animal that is hunted and eaten by another animal?",
+   "choices": [
+    "Prey",
+    "Predator",
+    "Producer",
+    "Decomposer"
+   ],
+   "correctIndex": 0,
+   "explanation": "Prey are the animals that predators hunt and eat, like mice hunted by owls.",
+   "standard": "S4L1",
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Evaluate/Extended Thinking)",
+    "quote": "The number of mice (its prey) will increase because the mice will have one less animal hunting it."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-fc-1",
+  "grade": "4",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "What did Jim Crow laws do?",
+   "choices": [
+    "Gave freed people land to farm",
+    "Kept Black and white people separated in public places",
+    "Ended the Civil War",
+    "Gave women the right to vote"
+   ],
+   "correctIndex": 1,
+   "explanation": "Jim Crow laws forced segregation and were unfair, even though people claimed things were 'separate but equal.'",
+   "standard": "SS4H5.d",
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Jim Crow - the Myth of Separate but Equal"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "General-knowledge fact: Jim Crow laws enforced racial segregation in the South."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-fc-2",
+  "grade": "4",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 2,
+   "question": "If the number of mice in a field goes DOWN, what will most likely happen to the owls that eat them?",
+   "choices": [
+    "The owls will have more food",
+    "The owls will become producers",
+    "The owls may decrease because they have less food",
+    "Nothing will change for the owls"
+   ],
+   "correctIndex": 2,
+   "explanation": "Owls depend on mice for energy, so fewer mice means less food and fewer owls may survive.",
+   "standard": "S4L1",
+   "evidence": {
+    "sourceTitle": "Sweetwater Grade 4 lesson plan, week of Jan 4",
+    "sourceUrl": "https://docs.google.com/document/d/1B4QC1rBQHbMV9ZaqOdvCdt2--byIzWt7aODZ9miAbSs/edit",
+    "locator": "Science, Questions (Evaluate/Extended Thinking)",
+    "quote": "The number of owls (the predator) will decrease since their food source has decreased."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5): Science Unit 4 runs Jan 5 – Feb 26 (support doc and Sweetwater plan '1/5-2/26'); no day named."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "4-fc-3",
+  "grade": "4",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 3,
+   "question": "Why is the Battle of Gettysburg called a turning point of the Civil War?",
+   "choices": [
+    "It was the very first battle of the war",
+    "It ended slavery in every state",
+    "It was fought deep in the South",
+    "After the Union won, the Confederate army never again marched far into the North"
+   ],
+   "correctIndex": 3,
+   "explanation": "After losing at Gettysburg, the Confederacy could no longer invade the North, and the Union began to gain the advantage.",
+   "standard": "SS4H5.b",
+   "evidence": {
+    "sourceTitle": "4th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/18IWmvRn8V1PiU9FKBpHvxt0RsP2kgjZHIFCeGtB4djM/edit",
+    "locator": "Weekly block Feb 1–5, Resources",
+    "quote": "Why Was Gettysburg a “Turning Point”"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Dated to the Feb 1 week (Friday Feb 5) from the support-doc weekly block; no day named.",
+   "General-knowledge fact: after Gettysburg (1863) Lee's army never again invaded the North on a large scale."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-0",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "conversion",
+   "clue": "The change of a measurement from one unit to another.",
+   "skill": "math vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Unit 4 pacing calendar — weekly plans, Feb 1–5 row",
+    "quote": "Lesson 26: Conversions (Unit 4)"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-1",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "centimeter",
+   "clue": "A small metric unit of length; 100 of them make 1 meter.",
+   "skill": "measurement units",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 4: Measurement, Data, and Geometry, I Can",
+    "quote": "I can apply measurement conversions to solve multi-step real-world problems."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: 1 meter = 100 centimeters."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-2",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "quart",
+   "clue": "A customary unit of liquid volume; 4 of them make 1 gallon.",
+   "skill": "measurement units",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 4: Measurement, Data, and Geometry, I Can",
+    "quote": "I can apply measurement conversions to solve multi-step real-world problems."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: 1 gallon = 4 quarts."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-3",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "microorganism",
+   "clue": "A living thing so small you need a microscope to see it.",
+   "skill": "science vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "Microorganisms are taught from Jan 25 (daily calendar) / Feb 1 (workbook S5L4); dated to Feb 5 so it never shows up early."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-4",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "bacteria",
+   "clue": "Tiny one-celled microorganisms; some live in yogurt and some cause strep throat.",
+   "skill": "science vocabulary",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: bacteria are one-celled microorganisms (example of S5L4a)."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-5",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "fungi",
+   "clue": "The group of living things that includes mold, yeast, and mushrooms.",
+   "skill": "science vocabulary",
+   "category": "skill-practice",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: mold and yeast are fungi."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-6",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "communism",
+   "clue": "A system where the government owns businesses and land and controls most of people's lives.",
+   "skill": "social studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, I Can",
+    "quote": "I can explain how the Cold War was a competition between democracy and communism"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-7",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "democracy",
+   "clue": "A government in which the people choose their leaders by voting.",
+   "skill": "social studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, I Can",
+    "quote": "I can explain how the Cold War was a competition between democracy and communism"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-sb-8",
+  "grade": "5",
+  "game": "spellingBee",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "word": "airlift",
+   "clue": "Carrying food and supplies to a place by airplane when roads are blocked.",
+   "skill": "social studies vocabulary",
+   "category": "source-listed",
+   "picture": null,
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, Resource",
+    "quote": "The Berlin Airlift"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-0",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 2,
+   "question": "A ribbon is 2 yards long. Mia cuts it into pieces that are each 9 inches long. How many pieces does she get? (1 yard = 36 inches)",
+   "answer": "8 pieces (2 × 36 = 72 inches, and 72 ÷ 9 = 8).",
+   "standard": "5.MDR.7.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 4: Measurement, Data, and Geometry, I Can",
+    "quote": "I can apply measurement conversions to solve multi-step real-world problems."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-1",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Math",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Math",
+   "difficulty": 3,
+   "question": "A jug holds 2 gallons of lemonade. How many 1-cup servings can be poured from it? (1 gallon = 16 cups)",
+   "answer": "32 servings (2 × 16 = 32).",
+   "standard": "5.MDR.7.1",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Math Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/17ST3ZsBNvVZxLA2F22dO33bfXSQMbe3vXq2d4zSNaVk/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 4: Measurement, Data, and Geometry, I Can",
+    "quote": "I can apply measurement conversions to solve multi-step real-world problems."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-2",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "What do we call a living thing that is too small to see without a microscope?",
+   "answer": "A microorganism.",
+   "standard": "S5L4",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "Taught Jan 25–Feb 5 (daily calendar \"Unit 4: Microorganisms\")."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-3",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 2,
+   "question": "Mold and the yeast used to make bread are examples of this group of microorganisms. Name the group.",
+   "answer": "Fungi.",
+   "standard": "S5L4",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: mold and yeast are fungi."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-4",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "After World War II, Winston Churchill said an \"iron curtain\" had come down across Europe. What did this imaginary curtain divide?",
+   "answer": "Communist Eastern Europe, controlled by the Soviet Union, from democratic Western Europe.",
+   "standard": "SS5H5",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, Resource",
+    "quote": "The Iron Curtain"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: Churchill's 1946 \"iron curtain\" speech."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-jp-5",
+  "grade": "5",
+  "game": "jeopardy",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 3,
+   "question": "In 1948, the Soviet Union blocked the roads and railroads into the western part of a German city. U.S. and British planes flew in food and coal for almost a year. Which city was it?",
+   "answer": "West Berlin (the Berlin Airlift).",
+   "standard": "SS5H5",
+   "teacherRead": true,
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, Resource",
+    "quote": "The Berlin Airlift"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: Berlin Airlift 1948–1949."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-fc-0",
+  "grade": "5",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "Which of these is a microorganism?",
+   "choices": [
+    "An earthworm",
+    "A ladybug",
+    "A bacterium",
+    "A sunflower"
+   ],
+   "correctIndex": 2,
+   "explanation": "A bacterium is a one-celled living thing too small to see without a microscope.",
+   "standard": "S5L4",
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: bacteria are microorganisms."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-fc-1",
+  "grade": "5",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Science",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Science",
+   "difficulty": 1,
+   "question": "Which tool do scientists need to see most microorganisms?",
+   "choices": [
+    "A microscope",
+    "A telescope",
+    "A magnet",
+    "A thermometer"
+   ],
+   "correctIndex": 0,
+   "explanation": "Microorganisms are too small to see with your eyes alone, so scientists use a microscope.",
+   "standard": "S5L4",
+   "evidence": {
+    "sourceTitle": "5th Science Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1LPIw0bonSe4C441V9viwC7TiAUpdIxg51thGZFiqFlY/edit",
+    "locator": "Unit 4 Stage 2, Learning Target 2",
+    "quote": "I can define what a microorganism is and give examples of microorganisms."
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-fc-2",
+  "grade": "5",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "The Cold War was mainly a competition between which two countries?",
+   "choices": [
+    "Japan and Germany",
+    "The United States and the Soviet Union",
+    "France and Italy",
+    "Canada and Mexico"
+   ],
+   "correctIndex": 1,
+   "explanation": "After WWII, the democratic United States and the communist Soviet Union competed for power around the world.",
+   "standard": "SS5H5",
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, I Can",
+    "quote": "I can explain how the Cold War was a competition between democracy and communism"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\"",
+   "General-knowledge fact: Cold War rivals were the U.S. and the U.S.S.R."
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ },
+ {
+  "id": "5-fc-3",
+  "grade": "5",
+  "game": "fourCorners",
+  "week": "2027-02-01",
+  "subject": "Social Studies",
+  "showsUp": "2027-02-05",
+  "review": "2027-03-05",
+  "dayNamed": false,
+  "item": {
+   "subject": "Social Studies",
+   "difficulty": 2,
+   "question": "During the Cold War, the United States supported democracy. What system did the Soviet Union spread?",
+   "choices": [
+    "Monarchy",
+    "Democracy",
+    "Feudalism",
+    "Communism"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Soviet Union was a communist country, so the Cold War was a contest between democracy and communism.",
+   "standard": "SS5H5",
+   "evidence": {
+    "sourceTitle": "5th Social Studies Pacing Support",
+    "sourceUrl": "https://docs.google.com/document/d/1-AWrtCJXD11Nm4OUBatj8qSDZh3DACsDZtragfs8eHg/edit",
+    "locator": "Weekly catalog Feb 1–5, Unit 7: War Turns Cold, I Can",
+    "quote": "I can explain how the Cold War was a competition between democracy and communism"
+   },
+   "weekOf": "2027-02-01",
+   "taughtOn": null
+  },
+  "checks": [
+   "Week only in source → Friday 2027-02-05.",
+   "Workbook FIFTH tab row Feb 1 (week 23): Math \"U4: 5.MDR.7.1\", Science \"U4: S5L4\", SS \"Unit 7: SS5H5\""
+  ],
+  "plan": "unchecked",
+  "planEvidence": null
+ }
+]

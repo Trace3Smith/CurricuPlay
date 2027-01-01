@@ -9,15 +9,17 @@ import approvals from '../content/paced/2026-10/approvals.json' with { type: 'js
 import novApprovals from '../content/paced/2026-11/approvals.json' with { type: 'json' };
 import decApprovals from '../content/paced/2026-12/approvals.json' with { type: 'json' };
 import janApprovals from '../content/paced/2027-01/approvals.json' with { type: 'json' };
+import febApprovals from '../content/paced/2027-02/approvals.json' with { type: 'json' };
 import octReview from '../content/paced/2026-10/review.json' with { type: 'json' };
 import novReview from '../content/paced/2026-11/review.json' with { type: 'json' };
 import decReview from '../content/paced/2026-12/review.json' with { type: 'json' };
 import janReview from '../content/paced/2027-01/review.json' with { type: 'json' };
+import febReview from '../content/paced/2027-02/review.json' with { type: 'json' };
 import pacingBank from '../src/data/spelling-bee-pacing.json' with { type: 'json' };
 
 const decisions = approvals.decisions as Record<string, string>;
 const held = approvals.held as Record<string, string>;
-const OCT = 'classthread-paced-2026-10', NOV = 'classthread-paced-2026-11', DEC = 'classthread-paced-2026-12', JAN = 'classthread-paced-2027-01';
+const OCT = 'classthread-paced-2026-10', NOV = 'classthread-paced-2026-11', DEC = 'classthread-paced-2026-12', JAN = 'classthread-paced-2027-01', FEB = 'classthread-paced-2027-02';
 const october = <T extends { packId: string }>(qs: T[]) => qs.filter(q => q.packId === OCT);
 
 test('October batch: only teacher-approved items ship, in every game', () => {
@@ -285,15 +287,15 @@ test('Dec 13 review: items re-dated to the class pace, new holds, and copies tha
   expect(new Set(keys).size).toBe(keys.length);
 });
 
-test('January batch: approved Jan 4, Jan 11 and Jan 18 week items ship from Tue Jan 5; Kindergarten photo words do not', () => {
+test('January batch: approved Jan 4, Jan 11, Jan 18 and Jan 25 week items ship from Tue Jan 5; Kindergarten photo words do not', () => {
   const dec = janApprovals.decisions as Record<string, string>, hold = janApprovals.held as Record<string, string>;
   const qs = [...pacedJeopardy, ...pacedCorners].filter(q => q.packId === JAN);
-  expect(pacedJeopardy.filter(q => q.packId === JAN).length).toBe(113);
-  expect(pacedCorners.filter(q => q.packId === JAN).length).toBe(83);
+  expect(pacedJeopardy.filter(q => q.packId === JAN).length).toBe(149);
+  expect(pacedCorners.filter(q => q.packId === JAN).length).toBe(108);
   for (const q of qs) { expect(dec[q.batchItemId]).toBe('approve'); expect(hold[q.batchItemId]).toBeUndefined(); }
-  expect(new Set(qs.map(q => q.weekIntroduced))).toEqual(new Set(['2027-01-04', '2027-01-11', '2027-01-18']));
+  expect(new Set(qs.map(q => q.weekIntroduced))).toEqual(new Set(['2027-01-04', '2027-01-11', '2027-01-18', '2027-01-25']));
   const words = pacingBank.filter(w => w.evidenceId.startsWith('paced-2027-01-'));
-  expect(words.length).toBe(140);
+  expect(words.length).toBe(184);
   expect(words.some(w => w.grade === 'K')).toBe(false);
   expect(Object.keys(hold)).toHaveLength(25);
   for (const v of Object.values(hold)) expect(v).toBe('Kindergarten photo not made yet (image generation)');
@@ -313,9 +315,55 @@ test('January batch: approved Jan 4, Jan 11 and Jan 18 week items ship from Tue 
   expect(selectBank({ grade: '3', mode: 'current', cutoff: '2027-01-08', priorGrade: false }).some(w => words.some(x => x.word === w.word))).toBe(true);
 });
 
+test('Dec 27 review: Kindergarten items re-dated to the class pace, and "she\'s" removed from the Jan 4 week', () => {
+  const dec = janApprovals.decisions as Record<string, string>, hold = janApprovals.held as Record<string, string>;
+  const qs = [...pacedJeopardy, ...pacedCorners].filter(q => q.packId === JAN);
+  const ids = qs.map(q => q.batchItemId);
+  const item = (id: string) => qs.find(q => q.batchItemId === id)!;
+  // "Plan your story" moved from Tue Jan 5 to the Jan 11 week.
+  for (const id of ['K-jp-0', 'K-fc-2', '1-jp-1']) { expect(dec[id]).toBe('remove'); expect(ids).not.toContain(id); }
+  for (const id of ['K-jp-w1', 'K-fc-w1']) expect(questionTaughtDate(item(id))).toBe('2027-01-15');
+  // The matching "he's" question stays in the Jan 18 week.
+  expect(item('1-jp-16').weekIntroduced).toBe('2027-01-18');
+  // The -an/-ap/-at picture words moved to the Jan 25 week, and the copies still wait for photos.
+  for (let n = 17; n <= 24; n++) { expect(dec[`K-sb-${n}`]).toBe('remove'); expect(hold[`K-sb-${n}`]).toBeUndefined(); }
+  for (let n = 1; n <= 8; n++) { expect(dec[`K-sb-w${n}`]).toBe('approve'); expect(hold[`K-sb-w${n}`]).toContain('photo'); }
+  // The letter-review items stay on Jan 6 and 7.
+  for (const id of ['K-jp-1', 'K-jp-2', 'K-fc-0', 'K-fc-1']) expect(['2027-01-06', '2027-01-07']).toContain(questionTaughtDate(item(id)));
+});
+
+test('February batch: approved Feb 1 week items ship and load in every game; Kindergarten photo words do not', () => {
+  const dec = febApprovals.decisions as Record<string, string>, hold = febApprovals.held as Record<string, string>;
+  const jeopardy = pacedJeopardy.filter(q => q.packId === FEB), corners = pacedCorners.filter(q => q.packId === FEB);
+  const qs = [...jeopardy, ...corners];
+  expect(jeopardy.length).toBe(37);
+  expect(corners.length).toBe(25);
+  for (const q of qs) { expect(dec[q.batchItemId]).toBe('approve'); expect(hold[q.batchItemId]).toBeUndefined(); }
+  expect(new Set(qs.map(q => q.weekIntroduced))).toEqual(new Set(['2027-02-01']));
+  const words = pacingBank.filter(w => w.evidenceId.startsWith('paced-2027-02-'));
+  expect(words.length).toBe(48);
+  expect(words.some(w => w.grade === 'K')).toBe(false);
+  expect(Object.keys(hold).sort()).toEqual(Array.from({ length: 9 }, (_, n) => `K-sb-${n}`));
+  for (const v of Object.values(hold)) expect(v).toBe('Kindergarten photo not made yet (image generation)');
+  const loaded = new Set(classroomQuestions({}).map(q => q.id));
+  for (const q of jeopardy) expect(loaded.has(q.id)).toBe(true);
+  for (const q of corners) expect(cornerBank.some(c => c.id === q.id)).toBe(true);
+  for (const q of qs) {
+    expect(questionStatus(q, '2027-01-29')).toBeNull();
+    expect(questionStatus(q, questionTaughtDate(q)!)).toBe('current');
+  }
+  const engine = createQuestionEngine(classroomQuestions({}));
+  for (const grade of ['K', '1', '2', '3', '4', '5'] as const) {
+    expect(engine.getQuestions({ grade, range: 'current', asOf: '2027-02-05', unused: false }).some(q => q.packId === FEB)).toBe(true);
+    expect(eligible(grade, 'Mixed Academic', 'current', '2027-02-05').some(q => q.packId === FEB)).toBe(true);
+    if (grade !== 'K') expect(selectBank({ grade, mode: 'current', cutoff: '2027-02-05', priorGrade: false }).some(w => words.some(x => x.id === w.id))).toBe(true);
+  }
+});
+
 test('Four Corners answers are spread over the corners by the build, without changing any question', () => {
   const reviewed: Record<string, { rows: unknown; edits: unknown }> = {
     [OCT]: { rows: octReview, edits: approvals.edits }, [NOV]: { rows: novReview, edits: novApprovals.edits }, [DEC]: { rows: decReview, edits: decApprovals.edits }, [JAN]: { rows: janReview, edits: janApprovals.edits },
+    [FEB]: { rows: febReview, edits: febApprovals.edits },
   };
   type Item = { choices: string[]; correctIndex: number };
   for (const [pack, { rows, edits }] of Object.entries(reviewed)) {
