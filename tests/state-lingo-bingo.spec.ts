@@ -8,13 +8,13 @@ const sizes = [[1920, 1080], [1536, 864], [1280, 720]] as const;
 function seeded(seed = 7) { return () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
 async function saved(page: Page): Promise<BingoState> { return page.evaluate(k => JSON.parse(localStorage.getItem(k)!), key); }
 /** Build a game in Node and load it as this browser's active save. */
-async function inject(page: Page, patch: Partial<Settings>, moves = true, exercises = false): Promise<BingoState> {
+async function inject(page: Page, patch: Partial<Settings>, moves = true, exercises = false, marks = 2): Promise<BingoState> {
   const start = Date.now() - 60_000, at = (s: number) => new Date(start + s * 1000).toISOString();
   let s = beginGame({ ...freshSettings(), ...patch }, 'injected', at(0), seeded())!;
   if (moves) {
     const card = s.cards!['team-1'];
-    [0, 1].forEach(i => { s = judge(setTarget(s, 'team-1', card[i]!, at(i * 2 + 1)), 'team-1', 'correct', at(i * 2 + 2)); });
-    s = setTarget(s, 'team-1', card[2]!, at(10));
+    Array.from({ length: marks }, (_, i) => i).forEach(i => { s = judge(setTarget(s, 'team-1', card[i]!, at(i * 2 + 1)), 'team-1', 'correct', at(i * 2 + 2)); });
+    s = setTarget(s, 'team-1', card[marks]!, at(10));
     s = setTarget(s, 'team-2', s.cards!['team-2'][3]!, at(11));
   }
   if (exercises) s = rollAll(s, seeded(3));
@@ -311,6 +311,33 @@ test('Feedback stays inside each team’s card, lasts about a second, never bloc
       if (!(c.team === 'card-team-1' && c.kind === 'target')) expect(c.removed - c.added, `${c.team} ${c.kind} lasts about a second`).toBeGreaterThan(800);
     }
     expect(correct!.pointer).toBe('none');
+  }
+});
+
+test('The BINGO! flash never leaves its card at any point of its animation, for 2 to 10 teams at every board size', async ({ page }) => {
+  test.setTimeout(180_000);
+  for (const [width, height] of sizes) {
+    await page.setViewportSize({ width, height });
+    for (let count = 2; count <= 10; count++) {
+      await inject(page, { teamCount: count, size: 4 }, true, false, 3); // one square away from a bingo
+      await page.getByRole('button', { name: /^Team 1 / }).first().click();
+      await page.getByRole('button', { name: '✓ Correct capital' }).click();
+      await expect(page.locator('[data-testid=card-team-1] .slb-flash')).toHaveText('BINGO!');
+      // Step through the animation instead of sampling it in real time, so a brief overshoot cannot be missed.
+      const spills = await page.locator('[data-testid=card-team-1]').evaluate(card => {
+        const flash = card.querySelector('.slb-flash')!, [animation] = flash.getAnimations(), out: string[] = [];
+        if (!animation) return ['no animation'];
+        animation.pause();
+        const end = Number(animation.effect!.getComputedTiming().endTime);
+        for (let i = 0; i < 100; i++) {
+          animation.currentTime = end * i / 100;
+          const f = flash.getBoundingClientRect(), c = card.getBoundingClientRect();
+          if (f.left < c.left - .5 || f.right > c.right + .5 || f.top < c.top - .5 || f.bottom > c.bottom + .5 || card.scrollWidth > card.clientWidth + 1 || card.scrollHeight > card.clientHeight + 1) out.push(`${i}%`);
+        }
+        return out;
+      });
+      expect(spills, `${count} teams at ${width}×${height}`).toEqual([]);
+    }
   }
 });
 

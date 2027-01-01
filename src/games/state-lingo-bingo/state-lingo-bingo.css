@@ -40,7 +40,8 @@
 .slb-location{inset:4%;width:92%;height:92%;opacity:1}.slb-location .slb-us{fill:#ffffff26;stroke:#ffffff40;stroke-width:.5px}.slb-location .slb-shape-hl{fill:#ffda70}
 .slb-solo{opacity:.92;fill:#e6eeff}.slb-marked .slb-art{fill:#fff;opacity:.28}.slb-marked .slb-solo{opacity:.6}
 .slb-flash{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:min(18cqw,24cqh);font-weight:900;color:#ffda70;text-shadow:0 4px 24px #000,0 0 2px #000;background:#0b1630aa;border-radius:12px;pointer-events:none;animation:slb-flash 2.6s ease-out both;z-index:3}
-@keyframes slb-flash{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1.08)}30%,85%{transform:scale(1)}100%{opacity:0}}
+/* Never scales above 1: the flash fills its card, so anything larger spills onto the neighbouring cards. */
+@keyframes slb-flash{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1)}22%{transform:scale(.94)}30%,85%{transform:scale(1)}100%{opacity:0}}
 .slb-controls{flex-shrink:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;min-height:72px;padding:8px 14px;background:#182944;border:1px solid #52617e;border-radius:14px;font-size:19px}
 .slb-controls>p{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.slb-control-buttons{display:flex;gap:10px;flex-wrap:wrap}.slb-controls .primary{min-height:56px;padding:10px 24px;font-size:20px}.slb-wrong{background:#5b1f2a;border-color:#f87171}
 .slb-notice{flex-basis:100%;color:#ffe3a1;font-size:16px}

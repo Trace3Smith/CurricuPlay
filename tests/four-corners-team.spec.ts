@@ -111,7 +111,7 @@ for (const [grade, teams] of [['K', 6], ['1', 1], ['2', 8], ['3', 12], ['4', 6],
     await fits(page);
     const q = live.find(q => q.id === ids[i])!;
     await expect(page.locator('.fc-game h1')).toHaveText(q.question);
-    if ('visual' in q && q.visual) expect(await page.locator('.fc-prompt img').evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
+    if ('visual' in q && q.visual) await expect.poll(() => page.locator('.fc-prompt img').evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
     await page.getByRole('button', { name: 'Reveal Answer' }).click();
     await expect(page.locator('.fc-correct > span')).toHaveText(q.answer);
     await page.getByRole('button', { name: teamName(1, teams), exact: true }).click();
