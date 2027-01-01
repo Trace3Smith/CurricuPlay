@@ -1,10 +1,18 @@
 # CurricuPlay (ClassThread) — handoff to Claude Code
 
-Last updated December 31, 2026: the movement timer filename fix is live on `main` (47556fc, released Dec 31). Before that: the Dec 13 paced review (January now covers Jan 4, 11 and 18) and the Four Corners corner spread are live on `main` (aa0939e, released Dec 14). Before that: the Split It! Word of the Day words and new line rules (d384756, released Dec 7; "understanding" stays held back); the public Privacy and Terms pages (ca09fae, released Dec 1; "Last updated" changed to December 1 in 4527c68); the multi-segment API routing fix (db3d991, released Nov 30); the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
+Last updated December 31, 2026: the State Lingo Bingo flash fix and two flaky-test fixes are live on `main` (fe29120, released Dec 31). Before that: the movement timer filename fix (47556fc, released Dec 31). Before that: the Dec 13 paced review (January now covers Jan 4, 11 and 18) and the Four Corners corner spread are live on `main` (aa0939e, released Dec 14). Before that: the Split It! Word of the Day words and new line rules (d384756, released Dec 7; "understanding" stays held back); the public Privacy and Terms pages (ca09fae, released Dec 1; "Last updated" changed to December 1 in 4527c68); the multi-segment API routing fix (db3d991, released Nov 30); the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
 
 **Release flow (applies to every change):** work on a feature branch, push it for a GitHub/Vercel Preview, let Trace check the Preview, then fast-forward `main`. **A merge to `main` is a production release.** Never merge, force-push, or promote to production without Trace's explicit approval for that specific change. Approval for one release does not carry over to the next. Do not change other games' behavior, existing storage keys, security settings, or anything in FantasyEdge or Sideline Creator unless asked.
 
 Games are public at `/games/*` with no login: Quick Check, Jeopardy, Four Corners, Spelling Bee, and State Lingo Bingo. The Quick Check, State Lingo Bingo and paced content batch sections come first below. The Four Corners sections after it are the September 17 handoff, kept as written; their branch and test-count details are historical.
+
+## State Lingo Bingo flash and flaky tests (released Dec 31, 2026; `main` at fe29120)
+
+- **Bingo (a real layout problem):** the in-card "BINGO!" / "✓ Correct" flash (`@keyframes slb-flash` in `state-lingo-bingo.css`) scaled to 1.08. The flash fills its card, so for about 0.2 s it spilled up to about 36 px past the edge, and `state-lingo-bingo.spec.ts:52` failed when its layout check landed in that moment. It now pops .6 → 1 → .94 → 1 and never goes above 1. Timing, scoring and play are unchanged.
+- **New test:** "The BINGO! flash never leaves its card…" in `state-lingo-bingo.spec.ts` steps through the animation for 2–10 teams at all three board sizes. It fails on the old animation.
+- **Four Corners (test timing only):** `four-corners-team.spec.ts` now waits for the picture with `expect.poll`. The game is unchanged. `four-corners.spec.ts` lines 71 and 146 still check pictures without waiting; they have not been seen to fail.
+- **Tests before release:** typecheck clean; full suite 404 passed with `--workers=5` on a 10-core Mac, no timeouts. Repeated 25 times: the Four Corners team test passed 150 of 150 (6 grades), the Bingo play-through 25 of 25.
+- **Verified on the Preview:** with 10 teams, Team 1 was played to a bingo; no card overflowed at 1920×1080, 1536×864 or 1280×720.
 
 ## Movement timer filename fix (released Dec 31, 2026; `main` at 47556fc)
 
@@ -14,8 +22,8 @@ Games are public at `/games/*` with no login: Quick Check, Jeopardy, Four Corner
 
 **Tests:** typecheck clean; Split It! 20/20; full suite 401 of 403 passed on a 10-core Mac with `--workers=6`, using installed Google Chrome 159 because Playwright's Chromium was not installed. The two failures are intermittent and also happen without the rename:
 
-- `four-corners-team.spec.ts:101` (Team Mode, several grades) reads the picture's loaded state once without waiting. A scratch version using `expect.poll` passed 12 of 12. Not changed in the repo.
-- `state-lingo-bingo.spec.ts:52` (full play-through): the layout check at line 137 sometimes finds a team card's content overflowing its box. Repeated 24 times each: 4 failures without the rename, 2 with it. Not investigated; it may be a small real layout problem.
+- `four-corners-team.spec.ts:101` (Team Mode, several grades) reads the picture's loaded state once without waiting. A scratch version using `expect.poll` passed 12 of 12. Fixed in fe29120 (see the section above).
+- `state-lingo-bingo.spec.ts:52` (full play-through): the layout check at line 137 sometimes finds a team card's content overflowing its box. Repeated 24 times each: 4 failures without the rename, 2 with it. It was a real layout problem, fixed in fe29120 (see the section above).
 
 **Verified:** on the Preview, a Four Corners round started and the 10-second movement timer ran to TIME!. On production after release, the games hub and both the Four Corners and Split It! setup screens load; no game was played there.
 
