@@ -345,6 +345,10 @@ test('February batch: approved Feb 1 week items ship and load in every game; Kin
   expect(words.some(w => w.grade === 'K')).toBe(false);
   expect(Object.keys(hold).sort()).toEqual(Array.from({ length: 9 }, (_, n) => `K-sb-${n}`));
   for (const v of Object.values(hold)) expect(v).toBe('Kindergarten photo not made yet (image generation)');
+  // Trace's Jan 1 wording edit: Confederate raids reached the North after Gettysburg, so it was the last major invasion.
+  const gettysburg = corners.find(q => q.batchItemId === '4-fc-3')!;
+  expect(gettysburg.answer).toBe('The Union won, ending the last major Confederate invasion of the North');
+  expect(gettysburg.explanation).toContain('last major Confederate invasion');
   const loaded = new Set(classroomQuestions({}).map(q => q.id));
   for (const q of jeopardy) expect(loaded.has(q.id)).toBe(true);
   for (const q of corners) expect(cornerBank.some(c => c.id === q.id)).toBe(true);

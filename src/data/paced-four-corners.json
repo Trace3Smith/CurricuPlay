@@ -24394,15 +24394,15 @@
   "subject": "Social Studies",
   "difficulty": 3,
   "question": "Why is the Battle of Gettysburg called a turning point of the Civil War?",
-  "answer": "After the Union won, the Confederate army never again marched far into the North",
+  "answer": "The Union won, ending the last major Confederate invasion of the North",
   "choices": [
    "It was the very first battle of the war",
    "It ended slavery in every state",
-   "After the Union won, the Confederate army never again marched far into the North",
+   "The Union won, ending the last major Confederate invasion of the North",
    "It was fought deep in the South"
   ],
   "correctIndex": 2,
-  "explanation": "After losing at Gettysburg, the Confederacy could no longer invade the North, and the Union began to gain the advantage.",
+  "explanation": "Gettysburg was the last major Confederate invasion of the North. After it, the Union began to gain the advantage.",
   "standard": "SS4H5.b",
   "session": null,
   "questionType": "four-corners",
