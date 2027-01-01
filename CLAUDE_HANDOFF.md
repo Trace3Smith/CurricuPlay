@@ -1,6 +1,6 @@
 # CurricuPlay (ClassThread) — handoff to Claude Code
 
-Last updated December 31, 2026: the State Lingo Bingo flash fix and two flaky-test fixes are live on `main` (fe29120, released Dec 31). Before that: the movement timer filename fix (47556fc, released Dec 31). Before that: the Dec 13 paced review (January now covers Jan 4, 11 and 18) and the Four Corners corner spread are live on `main` (aa0939e, released Dec 14). Before that: the Split It! Word of the Day words and new line rules (d384756, released Dec 7; "understanding" stays held back); the public Privacy and Terms pages (ca09fae, released Dec 1; "Last updated" changed to December 1 in 4527c68); the multi-segment API routing fix (db3d991, released Nov 30); the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
+Last updated January 1, 2027: the Dec 27 paced review is live on `main` (43e94c6, released Jan 1): January now covers the Jan 25 week, and the new 2027-02 batch covers the Feb 1 week. Before that: the State Lingo Bingo flash fix and two flaky-test fixes are live on `main` (fe29120, released Dec 31). Before that: the movement timer filename fix (47556fc, released Dec 31). Before that: the Dec 13 paced review (January now covers Jan 4, 11 and 18) and the Four Corners corner spread are live on `main` (aa0939e, released Dec 14). Before that: the Split It! Word of the Day words and new line rules (d384756, released Dec 7; "understanding" stays held back); the public Privacy and Terms pages (ca09fae, released Dec 1; "Last updated" changed to December 1 in 4527c68); the multi-segment API routing fix (db3d991, released Nov 30); the Nov 23 paced review, the January batch and the Nov 29 re-check are live on `main` (3ddf46e). Split It! Phase 1 is on `main` too (2263b02, 0dfbfd7). Spoken sight words, the Topic setting and the decoding batch (76 items, including the 24 Grade 1–2 items added from the Nov 24b bundle) are live on `main` (5573d16). Work only in `/home/trace3smith/curricuplay/CurricuPlay`. Origin: `https://github.com/Trace3Smith/CurricuPlay.git`.
 
 **Release flow (applies to every change):** work on a feature branch, push it for a GitHub/Vercel Preview, let Trace check the Preview, then fast-forward `main`. **A merge to `main` is a production release.** Never merge, force-push, or promote to production without Trace's explicit approval for that specific change. Approval for one release does not carry over to the next. Do not change other games' behavior, existing storage keys, security settings, or anything in FantasyEdge or Sideline Creator unless asked.
 
@@ -308,6 +308,22 @@ District-paced Jeopardy, Four Corners and Spelling Bee items arrive in monthly b
   | 2027-01 | Jan 4, 11, 18 | 196 | 140 | 25 (Kindergarten photo words) |
 
 - **Tests after Dec 13:** `tests/paced-batch.spec.ts` has 13 tests. Full suite at release: 403 passed with `--workers=8`, no timeouts.
+
+- **Dec 27 review (bundle `classthread-batch-2027-01-04b.json`, released Jan 1, 2027, 43e94c6):** all 239 marks approved (238 by the auto-approve rule), no notes. It replaces the Dec 20 bundle, `classthread-batch-2027-01-04.json`, which was never applied, and carries its items. Do not apply that file.
+  - 4 changes, 235 new items, 15 source snapshots, plan evidence on 17 Grade 4 rows.
+  - Kindergarten moved to the class pace: "plan your story" from Jan 5 to the Jan 11 week (K-jp-w1, K-fc-w1); the -an/-ap/-at picture words from the Jan 18 to the Jan 25 week (K-sb-w1..w8, still held for photos). The letter-review items stay on Jan 6-7.
+  - Grade 1 "she's" (1-jp-1) removed from the Jan 4 week; the matching "he's" question (1-jp-16) is in the Jan 18 week.
+  - Trace's wording edit (Jan 1), in the 2027-02 `edits`: 4-fc-3 now says Gettysburg ended the last major Confederate invasion of the North.
+  - The app loaded the new 2027-02 pack with no code change.
+  - **Fix before releasing the February photo words:** the `alsoAccept` reasons of 2027-02 K-sb-0..8 (lock, clock, truck, brick, stick, lip, hill, fin, drill) are phrases ("a child may call it a 'padlock'"). `build-paced-batch.py` accepts only one lowercase word that starts with the letter ("padlock") and will stop once the holds come off. Add single-word `edits` first.
+- **Current state after the Dec 27 review** (October to December are unchanged from the table above):
+
+  | Batch | Weeks | Live questions | Live words | Held |
+  |---|---|---|---|---|
+  | 2027-01 | Jan 4, 11, 18, 25 | 257 | 184 | 25 (Kindergarten photo words) |
+  | 2027-02 | Feb 1 | 62 | 48 | 9 (Kindergarten photo words) |
+
+- **Tests after Dec 27:** `tests/paced-batch.spec.ts` has 15 tests. Full suite: 406 passed with `--workers=5`, using installed Google Chrome. It ran before the 4-fc-3 wording edit; after the edit, the validators, typecheck and `paced-batch.spec.ts` were rerun and passed.
 
 ## Four Corners — current feature and content (September 17 handoff)
 
