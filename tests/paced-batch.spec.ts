@@ -364,6 +364,25 @@ test('February batch: approved Feb 1 week items ship and load in every game; Kin
   }
 });
 
+test('January and February photo words on hold: every "also accept" reason is one word the build will take', () => {
+  type Accept = { letter: string; because: string };
+  for (const { rows, edits, hold, count } of [
+    { rows: janReview, edits: janApprovals.edits, hold: janApprovals.held, count: 25 },
+    { rows: febReview, edits: febApprovals.edits, hold: febApprovals.held, count: 9 },
+  ]) {
+    const held = (rows as { id: string; item: { word?: string; alsoAccept?: Accept[] } }[]).filter(r => r.id in hold);
+    expect(held).toHaveLength(count);
+    for (const r of held) {
+      const item = { ...r.item, ...(edits as Record<string, { alsoAccept?: Accept[] }>)[r.id] };
+      for (const a of item.alsoAccept ?? []) {
+        expect(a.because, r.id).toMatch(/^[a-z]{1,16}$/);
+        expect(a.because[0].toUpperCase(), r.id).toBe(a.letter);
+        expect(a.letter, r.id).not.toBe(item.word![0].toUpperCase());
+      }
+    }
+  }
+});
+
 test('Four Corners answers are spread over the corners by the build, without changing any question', () => {
   const reviewed: Record<string, { rows: unknown; edits: unknown }> = {
     [OCT]: { rows: octReview, edits: approvals.edits }, [NOV]: { rows: novReview, edits: novApprovals.edits }, [DEC]: { rows: decReview, edits: decApprovals.edits }, [JAN]: { rows: janReview, edits: janApprovals.edits },

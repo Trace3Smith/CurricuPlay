@@ -315,7 +315,7 @@ District-paced Jeopardy, Four Corners and Spelling Bee items arrive in monthly b
   - Grade 1 "she's" (1-jp-1) removed from the Jan 4 week; the matching "he's" question (1-jp-16) is in the Jan 18 week.
   - Trace's wording edit (Jan 1), in the 2027-02 `edits`: 4-fc-3 now says Gettysburg ended the last major Confederate invasion of the North.
   - The app loaded the new 2027-02 pack with no code change.
-  - **Fix before releasing the February photo words:** the `alsoAccept` reasons of 2027-02 K-sb-0..8 (lock, clock, truck, brick, stick, lip, hill, fin, drill) are phrases ("a child may call it a 'padlock'"). `build-paced-batch.py` accepts only one lowercase word that starts with the letter ("padlock") and will stop once the holds come off. Add single-word `edits` first.
+  - **February photo words:** the bundle's `alsoAccept` reasons for 2027-02 K-sb-0..8 were phrases, which the build refuses. They are now single words in the 2027-02 `edits` (lock: padlock, key; clock: watch; truck: car; brick: wall; stick: branch; lip: mouth; hill: mountain; fin: shark; drill: tool). The words stay held until their photos exist.
 - **Current state after the Dec 27 review** (October to December are unchanged from the table above):
 
   | Batch | Weeks | Live questions | Live words | Held |

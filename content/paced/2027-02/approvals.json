@@ -133,6 +133,82 @@
     "The Union won, ending the last major Confederate invasion of the North"
    ],
    "explanation": "Gettysburg was the last major Confederate invasion of the North. After it, the Union began to gain the advantage."
+  },
+  "K-sb-0": {
+   "alsoAccept": [
+    {
+     "letter": "P",
+     "because": "padlock"
+    },
+    {
+     "letter": "K",
+     "because": "key"
+    }
+   ]
+  },
+  "K-sb-1": {
+   "alsoAccept": [
+    {
+     "letter": "W",
+     "because": "watch"
+    }
+   ]
+  },
+  "K-sb-2": {
+   "alsoAccept": [
+    {
+     "letter": "C",
+     "because": "car"
+    }
+   ]
+  },
+  "K-sb-3": {
+   "alsoAccept": [
+    {
+     "letter": "W",
+     "because": "wall"
+    }
+   ]
+  },
+  "K-sb-4": {
+   "alsoAccept": [
+    {
+     "letter": "B",
+     "because": "branch"
+    }
+   ]
+  },
+  "K-sb-5": {
+   "alsoAccept": [
+    {
+     "letter": "M",
+     "because": "mouth"
+    }
+   ]
+  },
+  "K-sb-6": {
+   "alsoAccept": [
+    {
+     "letter": "M",
+     "because": "mountain"
+    }
+   ]
+  },
+  "K-sb-7": {
+   "alsoAccept": [
+    {
+     "letter": "S",
+     "because": "shark"
+    }
+   ]
+  },
+  "K-sb-8": {
+   "alsoAccept": [
+    {
+     "letter": "T",
+     "because": "tool"
+    }
+   ]
   }
  },
  "held": {
